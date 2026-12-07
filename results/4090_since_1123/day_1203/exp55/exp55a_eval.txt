@@ -1,0 +1,39 @@
+=== CR: TA fold 1, accuracy aligned windows / all windows
+   rx 8/10/11      n  3517 /  5800 | clean 83.0 / 79.1  kill7 83.5 / 79.2  att8 83.0 / 79.1  att16 83.1 / 79.3  kill54 83.0 / 79.2  kill754 83.3 / 79.1  kill3254 83.4 / 79.1
+   rx 12/14        n  2277 /  4000 | clean 97.1 / 91.0  kill7 97.0 / 91.0  att8 97.1 / 91.0  att16 97.1 / 91.0  kill54 97.1 / 91.0  kill754 97.0 / 90.6  kill3254 97.0 / 90.2
+   rx 15           n  1130 /  2000 | clean 91.1 / 84.1  kill7 91.2 / 83.7  att8 91.2 / 83.9  att16 91.2 / 83.7  kill54 91.2 / 84.0  kill754 91.2 / 83.9  kill3254 91.2 / 83.7
+   rx 9/13 (N210)  n  3395 /  4000 | clean 99.9 / 99.3  kill7 99.9 / 99.2  att8 99.9 / 99.3  att16 99.9 / 99.3  kill54 99.7 / 99.1  kill754 99.6 / 99.1  kill3254 99.7 / 99.1
+   rx 8/10/11      kill7   - clean  aligned +0.51 [-0.65, +1.69]  all +0.12 [-0.84, +1.12]  (29 cells)
+   rx 8/10/11      att16   - clean  aligned +0.14 [-0.53, +0.89]  all +0.14 [-0.60, +1.05]  (29 cells)
+   rx 8/10/11      att8    - clean  aligned -0.03 [-0.77, +0.63]  all -0.02 [-0.83, +0.72]  (29 cells)
+   rx 8/10/11      kill754 - clean  aligned +0.26 [-0.93, +1.41]  all -0.07 [-1.19, +0.97]  (29 cells)
+   rx 8/10/11      kill3254 - clean  aligned +0.37 [-0.92, +1.61]  all -0.07 [-1.33, +1.09]  (29 cells)
+   rx 12/14        kill7   - clean  aligned -0.09 [-0.40, +0.17]  all -0.07 [-0.80, +0.50]  (20 cells)
+   rx 15           kill7   - clean  aligned +0.09 [-0.21, +0.40]  all -0.45 [-1.65, +0.45]  (10 cells)
+   rx 9/13 (N210)  kill7   - clean  aligned -0.03 [-0.09, +0.00]  all -0.03 [-0.07, +0.00]  (18 cells)
+   rx 9/13 (N210)  kill54  - clean  aligned -0.15 [-0.44, +0.00]  all -0.23 [-0.50, -0.03]  (18 cells)
+   rx 9/13 (N210)  kill754 - kill54 aligned -0.09 [-0.23, +0.00]  all +0.00 [-0.15, +0.15]  (18 cells)
+   rx 9/13 (N210)  kill754 - clean  aligned -0.24 [-0.66, +0.00]  all -0.23 [-0.60, +0.00]  (18 cells)
+   dominated windows (n 983), all states: clean 21.2  kill7 21.0  att8 21.1  att16 21.3  kill54 21.2  kill754 18.8  kill3254 17.0
+   B210 windows not dominated (n 10817): clean 89.7  kill7 89.7  att8 89.7  att16 89.7  kill54 89.7  kill754 89.7  kill3254 89.7
+=== CRD: TA fold 1, accuracy aligned windows / all windows
+   rx 8/10/11      n  3252 /  5800 | clean 86.4 / 82.5  kill7 86.3 / 82.1  att8 86.2 / 82.3  att16 86.3 / 82.1  kill54 86.5 / 82.3  kill754 86.1 / 81.8  kill3254 86.3 / 81.8
+   rx 12/14        n  2359 /  4000 | clean 95.9 / 92.8  kill7 96.2 / 93.1  att8 96.1 / 92.9  att16 96.1 / 93.1  kill54 95.9 / 92.7  kill754 96.2 / 92.9  kill3254 96.3 / 93.0
+   rx 15           n  1189 /  2000 | clean 93.1 / 87.2  kill7 92.9 / 86.6  att8 93.0 / 87.0  att16 93.0 / 86.7  kill54 93.1 / 87.5  kill754 93.0 / 86.7  kill3254 92.9 / 86.5
+   rx 9/13 (N210)  n  3256 /  4000 | clean 100.0 / 99.6  kill7 100.0 / 99.5  att8 100.0 / 99.6  att16 100.0 / 99.5  kill54 100.0 / 99.5  kill754 99.9 / 99.5  kill3254 99.9 / 99.4
+   rx 8/10/11      kill7   - clean  aligned -0.12 [-1.32, +0.89]  all -0.43 [-1.76, +0.74]  (29 cells)
+   rx 8/10/11      att16   - clean  aligned -0.09 [-0.90, +0.49]  all -0.38 [-1.28, +0.29]  (29 cells)
+   rx 8/10/11      att8    - clean  aligned -0.22 [-0.95, +0.41]  all -0.21 [-0.93, +0.43]  (29 cells)
+   rx 8/10/11      kill754 - clean  aligned -0.31 [-1.55, +0.72]  all -0.69 [-2.16, +0.55]  (29 cells)
+   rx 8/10/11      kill3254 - clean  aligned -0.06 [-1.43, +1.11]  all -0.72 [-2.29, +0.62]  (29 cells)
+   rx 12/14        kill7   - clean  aligned +0.25 [+0.00, +0.65]  all +0.33 [-0.03, +0.68]  (19 cells)
+   rx 15           kill7   - clean  aligned -0.17 [-0.92, +0.22]  all -0.70 [-2.55, +0.35]  (10 cells)
+   rx 9/13 (N210)  kill7   - clean  aligned +0.00 [+0.00, +0.00]  all -0.03 [-0.10, +0.05]  (18 cells)
+   rx 9/13 (N210)  kill54  - clean  aligned +0.00 [+0.00, +0.00]  all -0.05 [-0.17, +0.05]  (18 cells)
+   rx 9/13 (N210)  kill754 - kill54 aligned -0.06 [-0.19, +0.00]  all -0.05 [-0.20, +0.10]  (18 cells)
+   rx 9/13 (N210)  kill754 - clean  aligned -0.06 [-0.19, +0.00]  all -0.10 [-0.23, +0.00]  (18 cells)
+   dominated windows (n 856), all states: clean 22.8  kill7 19.2  att8 21.6  att16 20.7  kill54 22.9  kill754 18.2  kill3254 18.7
+   B210 windows not dominated (n 10944): clean 91.8  kill7 91.8  att8 91.8  att16 91.8  kill54 91.7  kill754 91.7  kill3254 91.6
+=== reading (registered)
+   E1 (rx 8/10/11, aligned, kill7 - clean >= +5 with lower bound > 0 on CR and CRD): False  (CR +0.51 [-0.65, +1.69], CRD -0.12 [-1.32, +0.89])
+   -> E1 fails, both below +2: part B does not run

@@ -1,0 +1,15 @@
+=== experiment 83 (days [1, 2], 64 receiver-days, 62268 windows): V1 True (min cls agreement 1.0000, min D agreement 1.0000, labels equal True)
+=== Q1 absolute-phase consistency per link (aligned windows): B210: R_abs median 0.158, R_tim median 0.409 (129 links); others: R_abs median 0.102, R_tim median 0.471 (430 links)
+=== Q2 B2 accuracy by delta_phi quartile (aligned, snr0 >= 20): B210 [94.6, 92.4, 92.0, 93.0] (edges [0.503, 0.674, 0.853] rad, n 6077); others [98.4, 98.4, 98.2, 98.5] (n 34880); median delta_phi B210 0.678, others 0.681, N210 0.687, X310 0.671
+=== Q3 medians on aligned windows (X = in-band non-grid / out-of-band non-grid, dB; S_spec = tones / out-of-band, dB):
+   B210   X  10.77  S_spec  32.64  snr0  23.5  tone share 0.934  crest 2.62
+   others X  13.29  S_spec  36.50  snr0  28.3  tone share 0.931  crest 2.47
+   N210   X  13.60  S_spec  36.72  snr0  28.8  tone share 0.928  crest 2.48
+   X310   X  12.48  S_spec  36.13  snr0  27.4  tone share 0.936  crest 2.44
+   B2 accuracy by X quartile (aligned): B210 [92.5, 93.9, 94.5, 75.8] (edges [7.45, 10.77, 13.74]); others [97.8, 98.3, 99.2, 97.8]
+   median X by snr0 bin: B210: 10-15 11.3, 15-20 10.4, 20-25 10.5, 25-30 11.5, 30-35 10.3, 35-60 - | others: 10-15 -2.2, 15-20 4.5, 20-25 11.1, 25-30 13.4, 30-35 14.3, 35-60 14.2
+=== Q4 regrowth R_reg (dB, aligned): medians B210 -30.3, others -32.7, N210 -32.2, X310 -33.5; two-way (rx x tx, 5 receivers): sd rx 3.62, tx 3.50, inter 5.41, rho 0.29
+=== Q5 DC (dB re tones, aligned): B210 -13.2, others -13.9, N210 -13.7, X310 -14.7
+=== B2 accuracy on these aligned windows: B210 89.17, others 98.27, N210 98.06, X310 98.70
+=== readings (registered): D1 False; D2 False; D3 False
+   D4: none of D1-D3; report only, the candidates go back to the user

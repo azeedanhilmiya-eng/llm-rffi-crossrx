@@ -1,0 +1,25 @@
+# FAN / IB-RFF + blind LO alignment, ManyRx non-equalized, author protocol, 3 seeds (2026-11-08)
+AL_align_s2023_r0	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2023_r0.json
+AL_none_s2023_r0	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2023_r0.json
+AL_align_s2023_r1	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2023_r1.json
+AL_none_s2023_r1	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2023_r1.json
+AL_align_s2023_r2	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2023_r2.json
+AL_none_s2023_r2	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2023_r2.json
+AL_align_s2023_r3	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2023_r3.json
+AL_none_s2023_r3	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2023_r3.json
+AL_align_s2024_r0	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2024_r0.json
+AL_none_s2024_r0	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2024_r0.json
+AL_align_s2024_r1	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2024_r1.json
+AL_none_s2024_r1	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2024_r1.json
+AL_align_s2024_r2	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2024_r2.json
+AL_none_s2024_r2	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2024_r2.json
+AL_align_s2024_r3	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2024_r3.json
+AL_none_s2024_r3	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2024_r3.json
+AL_align_s2025_r0	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2025_r0.json
+AL_none_s2025_r0	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2025_r0.json
+AL_align_s2025_r1	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2025_r1.json
+AL_none_s2025_r1	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2025_r1.json
+AL_align_s2025_r2	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2025_r2.json
+AL_none_s2025_r2	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2025_r2.json
+AL_align_s2025_r3	run_chain.py D:\rffi\baselines\align_chains\AL_align_s2025_r3.json
+AL_none_s2025_r3	run_chain.py D:\rffi\baselines\align_chains\AL_none_s2025_r3.json

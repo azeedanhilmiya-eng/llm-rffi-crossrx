@@ -1,0 +1,27 @@
+nohup: 忽略输入
+== 2026年 11月 24日 星期二 10:57:40 CST start
+c46bb73d4a553420ea5a215a1826e9cd  pilot/aug_run.py
+60b7c3d29b5c5834c4d2d4a8a6bf0453  pilot/run_aug1124.sh
+f1bbe5dfddccfe88c9b5c37243755577  pilot/bl_fsr.py
+5037867fe701919e5b3265261d8b60f0  baselines/hook/cp_ckpt.py
+== 2026年 11月 24日 星期二 10:57:40 CST smoke (1 epoch, fold 0, seed 2023)
+[aug] p 0.5 |s| 3..20 seed 2023+7 code /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/ASKNet-RFF/WiSig argv ['--dataset_name', 'ManyRx', '--exp', 'CRD', '--test_round', '0', '--code_state', 'train_test', '--seed', '2023', '--gpu', '0', '--epochs', '1']
+[aug] epoch 1: 16284 of 32527 training packets shifted
+Test Accuracy: 0.6042
+== 2026年 11月 24日 星期二 10:57:52 CST AKaug s2023 r0
+== 2026年 11月 24日 星期二 11:05:36 CST AKaug s2023 r0 CR 96.41 CRD 91.41
+== 2026年 11月 24日 星期二 11:05:42 CST AKaug s2023 r1
+== 2026年 11月 24日 星期二 11:14:20 CST AKaug s2023 r1 CR 88.35 CRD 89.49
+== 2026年 11月 24日 星期二 11:14:26 CST AKaug s2023 r2
+== 2026年 11月 24日 星期二 11:21:58 CST AKaug s2023 r2 CR 96.54 CRD 93.85
+== 2026年 11月 24日 星期二 11:22:04 CST AKaug s2023 r3
+== 2026年 11月 24日 星期二 11:29:58 CST AKaug s2023 r3 CR 91.01 CRD 87.13
+== 2026年 11月 24日 星期二 11:30:04 CST AKaug s2024 r0
+== 2026年 11月 24日 星期二 11:38:23 CST AKaug s2024 r0 CR 96.40 CRD 90.29
+== 2026年 11月 24日 星期二 11:38:29 CST AKaug s2024 r1
+== 2026年 11月 24日 星期二 11:45:27 CST AKaug s2024 r1 CR 88.32 CRD 90.03
+== 2026年 11月 24日 星期二 11:45:33 CST AKaug s2024 r2
+== 2026年 11月 24日 星期二 11:51:40 CST AKaug s2024 r2 CR 96.59 CRD 93.82
+== 2026年 11月 24日 星期二 11:51:45 CST AKaug s2024 r3
+== 2026年 11月 24日 星期二 11:57:40 CST AKaug s2024 r3 CR 90.53 CRD 86.72
+== 2026年 11月 24日 星期二 11:57:45 CST AKaug s2025 r0

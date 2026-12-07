@@ -1,0 +1,95 @@
+== Part 1 (fold 0, good windows): similarity of token i and i - k after each layer (0 = input tokens)
+   mean over the non-period lags 1-4, 6-9; layers     0     1     2     3     4     6     8    10    12    16    20    24
+   keep-deltanet              R  1.21 |  0.01  0.21  0.26  0.40  0.44  0.51  0.53  0.55  0.55  0.53  0.38  0.32
+   keep-deltanet_first_half   R  1.16 |  0.02  0.18  0.30  0.34  0.36  0.40  0.43  0.45  0.46  0.49  0.50  0.35
+   keep-first_half            R  1.11 |  0.02  0.15  0.15  0.16  0.16  0.17  0.17  0.19  0.20  0.23  0.28  0.28
+   pretrained                 R  1.00 |  0.01  0.21  0.34  0.52  0.59  0.70  0.72  0.74  0.77  0.77  0.78  0.49
+   keep-full_attn             R  0.16 |  0.01  0.10  0.11  0.14  0.16  0.22  0.25  0.31  0.35  0.43  0.49  0.50
+   keep-second_half           R  0.04 |  0.01  0.11  0.12  0.14  0.18  0.24  0.28  0.34  0.40  0.61  0.77  0.57
+   keep-deltanet_second_half  R  0.01 |  0.02  0.09  0.09  0.10  0.14  0.16  0.18  0.20  0.22  0.31  0.37  0.41
+   shuffled                   R  0.00 |  0.02  0.11  0.12  0.14  0.16  0.19  0.21  0.24  0.26  0.33  0.40  0.44
+   keep-mlp                   R -0.47 |  0.02  0.04  0.06  0.10  0.14  0.21  0.24  0.29  0.31  0.36  0.40  0.41
+   lag 1 only
+   keep-deltanet              R  1.21 | -0.12  0.21  0.28  0.47  0.51  0.63  0.67  0.70  0.71  0.70  0.53  0.46
+   keep-deltanet_first_half   R  1.16 | -0.11  0.14  0.32  0.38  0.40  0.47  0.52  0.56  0.57  0.62  0.64  0.55
+   keep-first_half            R  1.11 | -0.11  0.11  0.12  0.12  0.13  0.16  0.15  0.19  0.21  0.25  0.32  0.37
+   pretrained                 R  1.00 | -0.12  0.19  0.34  0.52  0.60  0.71  0.74  0.77  0.80  0.83  0.85  0.68
+   keep-full_attn             R  0.16 | -0.12  0.06  0.08  0.12  0.14  0.21  0.26  0.35  0.40  0.50  0.59  0.65
+   keep-second_half           R  0.04 | -0.12  0.08  0.09  0.12  0.16  0.24  0.30  0.38  0.45  0.69  0.82  0.71
+   keep-deltanet_second_half  R  0.01 | -0.11  0.05  0.06  0.07  0.11  0.14  0.17  0.20  0.23  0.34  0.44  0.51
+   shuffled                   R  0.00 | -0.11  0.07  0.09  0.11  0.14  0.17  0.20  0.25  0.28  0.37  0.48  0.57
+   keep-mlp                   R -0.47 | -0.12 -0.02  0.01  0.06  0.11  0.19  0.25  0.32  0.34  0.41  0.47  0.53
+   separation (smallest of the recovered - largest of the not recovered), per layer 1..12, non-period mean:
+   L1:+0.042 L2:+0.029 L3:+0.014 L4:-0.018 L5:-0.045 L6:-0.066 L7:-0.096 L8:-0.114 L9:-0.141 L10:-0.151 L11:-0.176 L12:-0.198
+   same on the bad windows (hid_bad):
+   L1:+0.054 L2:+0.044 L3:+0.029 L4:+0.019 L5:-0.003 L6:-0.019 L7:-0.035 L8:-0.042 L9:-0.053 L10:-0.069 L11:-0.083 L12:-0.085
+   layer 1, non-period mean, good / bad windows:
+   keep-deltanet              recovered 0.209 / 0.193
+   keep-deltanet_first_half   recovered 0.181 / 0.175
+   keep-first_half            recovered 0.154 / 0.160
+   pretrained                 recovered 0.206 / 0.223
+   keep-full_attn             not       0.099 / 0.105
+   keep-second_half           not       0.112 / 0.094
+   keep-deltanet_second_half  not       0.089 / 0.081
+   shuffled                   not       0.108 / 0.106
+   keep-mlp                   not       0.045 / 0.058
+
+== Part 2 (CR, 4 folds, 62268 windows; share aligned 71.6 %, late 11.8 %, truncated 9.1 %, bad 7.5 %)
+   all transmitters: windows per state aligned 44556, late 7370, truncated 5661, bad 4681
+     pretrained                 89.55   90.34   89.86   54.86  | all  87.07
+     shuffled                   84.73   74.78   83.75   48.13  | all  80.71
+     random init                69.70   61.17   68.75   35.91  | all  66.07
+     keep deltanet_first_half   90.77   89.00   90.62   55.50  | all  87.89
+     keep deltanet              90.00   88.90   88.73   49.54  | all  86.72
+     keep first_half            89.29   87.31   89.01   54.56  | all  86.42
+   tx 9 only: windows per state aligned 340, late 5639, truncated 89, bad 332
+     pretrained                 71.76   96.06   65.17   24.70  | all  90.64
+     shuffled                   48.82   79.30   35.96   25.90  | all  74.31
+     random init                27.35   65.10   20.22   12.65  | all  59.75
+     keep deltanet_first_half   74.12   95.62   59.55   27.41  | all  90.44
+     keep deltanet              74.71   95.53   74.16   25.00  | all  90.47
+     keep first_half            79.41   95.18   83.15   35.24  | all  91.06
+   all but tx 9: windows per state aligned 44216, late 1731, truncated 5572, bad 4349
+     pretrained                 89.69   71.69   90.25   57.16  | all  86.66
+     shuffled                   85.01   60.02   84.51   49.83  | all  81.44
+     random init                70.03   48.35   69.53   37.69  | all  66.79
+     keep deltanet_first_half   90.90   67.42   91.12   57.65  | all  87.60
+     keep deltanet              90.12   67.30   88.96   51.41  | all  86.29
+     keep first_half            89.36   61.70   89.11   56.04  | all  85.89
+== Part 3 (CR): errors in % of all windows, far (CFO gap > 11 kHz) / near; per-transmitter accuracy tx 0..9
+     pretrained                 far  3.13  near  9.80 |  90.2  90.2  76.2  89.5  88.6  71.0  89.7  90.7  93.8  90.6
+     shuffled                   far  3.75  near 15.54 |  86.4  87.0  78.9  85.6  72.1  58.9  85.9  87.8  91.2  74.3
+     random init                far 14.38  near 19.56 |  68.0  76.4  59.5  70.1  52.1  44.0  75.2  77.4  79.1  59.8
+     keep deltanet_first_half   far  2.96  near  9.14 |  90.2  88.7  84.4  90.1  87.2  72.8  89.2  92.3  93.9  90.4
+     keep deltanet              far  3.31  near  9.97 |  88.8  86.9  85.5  87.7  86.5  70.8  88.6  89.2  93.1  90.5
+     keep first_half            far  3.30  near 10.28 |  87.8  89.6  81.6  90.7  84.7  68.5  88.8  88.4  93.1  91.1
+
+== Part 2 (CRD, 4 folds, 62775 windows; share aligned 70.6 %, late 11.8 %, truncated 9.4 %, bad 8.2 %)
+   all transmitters: windows per state aligned 44294, late 7405, truncated 5929, bad 5147
+     pretrained                 88.86   88.21   90.59   55.95  | all  86.25
+     shuffled                   81.96   73.32   81.99   46.65  | all  78.05
+     random init                67.30   60.81   69.88   36.91  | all  64.29
+     keep deltanet_first_half   90.11   87.17   90.45   55.47  | all  86.96
+     keep deltanet              89.04   86.06   89.85   49.68  | all  85.54
+     keep first_half            88.13   84.48   87.59   52.30  | all  84.71
+   tx 9 only: windows per state aligned 409, late 5571, truncated 92, bad 328
+     pretrained                 66.75   96.10   56.52   25.30  | all  90.03
+     shuffled                   54.28   79.77   43.48   25.30  | all  74.83
+     random init                28.36   65.95   13.04   15.24  | all  60.19
+     keep deltanet_first_half   80.44   95.60   60.87   25.61  | all  90.55
+     keep deltanet              80.44   94.11   86.96   24.39  | all  89.56
+     keep first_half            82.40   93.56   75.00   26.22  | all  89.12
+   all but tx 9: windows per state aligned 43885, late 1834, truncated 5837, bad 4819
+     pretrained                 89.06   64.23   91.13   58.04  | all  85.82
+     shuffled                   82.22   53.71   82.59   48.10  | all  78.41
+     random init                67.67   45.20   70.77   38.39  | all  64.75
+     keep deltanet_first_half   90.20   61.56   90.92   57.50  | all  86.55
+     keep deltanet              89.12   61.61   89.89   51.40  | all  85.08
+     keep first_half            88.19   56.92   87.78   54.08  | all  84.21
+== Part 3 (CRD): errors in % of all windows, far (CFO gap > 11 kHz) / near; per-transmitter accuracy tx 0..9
+     pretrained                 far  3.08  near 10.67 |  88.4  95.0  80.0  92.5  74.9  73.3  84.6  90.6  93.5  90.0
+     shuffled                   far  3.75  near 18.20 |  84.7  92.5  78.0  88.8  48.7  57.5  78.3  87.1  91.3  74.8
+     random init                far 14.09  near 21.62 |  72.4  81.6  61.8  73.6  28.6  43.4  69.7  77.6  75.3  60.2
+     keep deltanet_first_half   far  3.03  near 10.02 |  88.9  94.7  85.2  92.7  80.5  68.9  83.2  91.6  93.7  90.5
+     keep deltanet              far  3.42  near 11.04 |  87.2  92.5  86.0  92.1  74.4  70.0  81.9  89.0  93.3  89.6
+     keep first_half            far  3.42  near 11.87 |  87.0  94.6  81.2  92.7  70.6  68.7  82.0  88.8  92.9  89.1

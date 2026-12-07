@@ -1,0 +1,73 @@
+== 2026年 12月 07日 星期一 16:34:44 CST exp83 start
+c6b2812ff2b442826a74e76bd7319761  pilot/q1205_08_exp83.sh
+9033b41c4f23a7bb68376063a61a6938  pilot/exp83_measure.py
+c4523e8f5119a8552f63e26926eb55f7  pilot/resync_eval.py
+0cfac08b72fe3ca0854f62295fe744ef  pilot/fresh_data2.py
+day 1 rx 0 1-1: 1000 windows, 0s
+day 1 rx 1 1-19: 1000 windows, 0s
+day 1 rx 2 1-20: 1000 windows, 0s
+day 1 rx 3 2-1: 1000 windows, 0s
+day 1 rx 4 2-19: 1000 windows, 0s
+day 1 rx 5 3-19: 1000 windows, 0s
+day 1 rx 6 7-7: 1000 windows, 0s
+day 1 rx 7 7-14: 900 windows, 0s
+day 1 rx 8 8-7: 1000 windows, 0s
+day 1 rx 9 8-8: 1000 windows, 0s
+day 1 rx 10 8-14: 1000 windows, 0s
+day 1 rx 11 13-7: 900 windows, 0s
+day 1 rx 12 13-14: 1000 windows, 0s
+day 1 rx 13 14-7: 1000 windows, 0s
+day 1 rx 14 18-2: 1000 windows, 0s
+day 1 rx 15 18-19: 1000 windows, 0s
+day 1 rx 16 19-1: 1000 windows, 0s
+day 1 rx 17 19-2: 1000 windows, 0s
+day 1 rx 18 19-19: 900 windows, 0s
+day 1 rx 19 19-20: 900 windows, 0s
+day 1 rx 20 20-1: 1000 windows, 0s
+day 1 rx 21 20-19: 1000 windows, 0s
+day 1 rx 22 20-20: 1000 windows, 0s
+day 1 rx 23 23-1: 1000 windows, 0s
+day 1 rx 24 23-3: 1000 windows, 0s
+day 1 rx 25 23-5: 900 windows, 0s
+day 1 rx 26 23-6: 1000 windows, 0s
+day 1 rx 27 23-7: 900 windows, 1s
+day 1 rx 28 24-5: 900 windows, 1s
+day 1 rx 29 24-6: 900 windows, 1s
+day 1 rx 30 24-13: 1000 windows, 1s
+day 1 rx 31 24-16: 900 windows, 1s
+saved runs/exp83/exp83_day1.npz
+day 2 rx 0 1-1: 1000 windows, 1s
+day 2 rx 1 1-19: 1000 windows, 1s
+day 2 rx 2 1-20: 1000 windows, 1s
+day 2 rx 3 2-1: 1000 windows, 1s
+day 2 rx 4 2-19: 1000 windows, 1s
+day 2 rx 5 3-19: 1000 windows, 1s
+day 2 rx 6 7-7: 1000 windows, 1s
+day 2 rx 7 7-14: 900 windows, 1s
+day 2 rx 8 8-7: 1000 windows, 1s
+day 2 rx 9 8-8: 1000 windows, 1s
+day 2 rx 10 8-14: 1000 windows, 1s
+day 2 rx 11 13-7: 900 windows, 1s
+day 2 rx 12 13-14: 1000 windows, 1s
+day 2 rx 13 14-7: 1000 windows, 1s
+day 2 rx 14 18-2: 1000 windows, 1s
+day 2 rx 15 18-19: 1000 windows, 1s
+day 2 rx 16 19-1: 1000 windows, 1s
+day 2 rx 17 19-2: 1000 windows, 1s
+day 2 rx 18 19-19: 900 windows, 1s
+day 2 rx 19 19-20: 900 windows, 1s
+day 2 rx 20 20-1: 1000 windows, 1s
+day 2 rx 21 20-19: 1000 windows, 1s
+day 2 rx 22 20-20: 1000 windows, 1s
+day 2 rx 23 23-1: 1000 windows, 1s
+day 2 rx 24 23-3: 900 windows, 1s
+day 2 rx 25 23-5: 900 windows, 1s
+day 2 rx 26 23-6: 900 windows, 1s
+day 2 rx 27 23-7: 1000 windows, 1s
+day 2 rx 28 24-5: 900 windows, 1s
+day 2 rx 29 24-6: 968 windows, 1s
+day 2 rx 30 24-13: 1000 windows, 1s
+day 2 rx 31 24-16: 1000 windows, 1s
+saved runs/exp83/exp83_day2.npz
+EXP83_MEASURE_DONE
+== 2026年 12月 07日 星期一 16:34:46 CST EXP83_DONE

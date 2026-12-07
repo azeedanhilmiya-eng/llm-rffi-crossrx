@@ -1,0 +1,24 @@
+=== experiment 66 stage A (ManyRx seed 2023, 4 folds); candidates with 4 folds: ['OPM', 'OPW']
+   model  CR all (aligned / late / truncated / weak / no L-STF)        CRD all   | CR clean / shift 8 / shift 16 (fold means)
+   OPM     92.60 (96.4 / 93.5 / 96.0 / 64.5 / 46.6)   91.77   | 92.61 / 92.05 / 89.79  epochs [38, 30, 35, 34]
+   OPW     92.95 (96.1 / 93.4 / 95.8 / 75.7 / 52.4)   92.12   | 92.96 / 92.09 / 90.09  epochs [27, 23, 34, 23]
+   OPSR    93.80 (96.8 / 93.9 / 96.6 / 79.0 / 56.1)   92.92   | 93.81 / 93.34 / 91.89  epochs [42, 40, 43, 42]
+   TAR     93.62 (97.1 / 93.3 / 96.7 / 72.8 / 52.0)   92.46   | 93.62 / 93.37 / 92.82  epochs [65, 97, 77, 76]
+--- OPM
+   OPM - OPSR all     CR -1.19 [-1.76, -0.63]  CRD -1.15 [-1.92, -0.42]
+   OPM - OPSR hard    CR -10.79 [-13.08, -8.48]  CRD -9.72 [-11.79, -7.20]
+   OPM - TAR aligned CR -0.72 [-1.33, -0.21]  CRD -0.18 [-1.00, +0.61]
+   weight entropy / log 9 by state (CR): 0.448 / 0.566 / 0.415 / 0.359 / 0.423; max weight: 0.542 / 0.483 / 0.574 / 0.698 / 0.655; no L-STF - aligned -0.02 [-0.04, -0.01]
+   weight entropy / log 9 by state (CRD): 0.444 / 0.550 / 0.411 / 0.355 / 0.433; max weight: 0.547 / 0.498 / 0.580 / 0.699 / 0.644; no L-STF - aligned -0.01 [-0.02, +0.00]
+   corr(E_w[s], D) on CR cls-1 windows with |D| <= 20 (n 11616): -0.883
+   P1 False  P2 False  P3a False  P3b True
+--- OPW
+   OPW - OPSR all     CR -0.85 [-1.32, -0.48]  CRD -0.80 [-1.60, -0.13]
+   OPW - OPSR hard    CR -3.62 [-5.20, -2.16]  CRD -2.55 [-5.12, -0.14]
+   OPW - TAR aligned CR -0.96 [-1.61, -0.41]  CRD -0.44 [-1.24, +0.30]
+   weight entropy / log 9 by state (CR): 0.845 / 0.894 / 0.851 / 0.810 / 0.820; max weight: 0.310 / 0.247 / 0.306 / 0.325 / 0.336; no L-STF - aligned -0.03 [-0.07, +0.02]
+   weight entropy / log 9 by state (CRD): 0.841 / 0.889 / 0.854 / 0.815 / 0.824; max weight: 0.313 / 0.255 / 0.305 / 0.322 / 0.334; no L-STF - aligned -0.02 [-0.06, +0.02]
+   corr(E_w[s], D) on CR cls-1 windows with |D| <= 20 (n 11616): -0.058
+   P1 False  P2 False  P3a False  P3b False
+=== readings (registered)
+   no candidate passes all of P1-P3; no candidate passes P1: posterior weighting did not repair shift robustness (prediction 1 rejected); OPM: weights do not follow the acquisition state (prediction 3 rejected for OPM); OPW: weights do not follow the acquisition state (prediction 3 rejected for OPW)

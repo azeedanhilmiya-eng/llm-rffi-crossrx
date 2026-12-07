@@ -1,0 +1,129 @@
+=== stage A, ManyRx seed 2023; folds present {'T0': 4, 'TA': 4, 'TK': 4, 'TAc': 4, 'OP9': 4, 'OPS': 4, 'OPC': 4, 'OPD': 4, 'OPR': 4}
+   fold 0 (T0 93.42 / 91.22, TA 96.35 / 95.10): OPS 95.84 / 93.54; OPC 94.46 / 93.22; OPD 95.28 / 92.69
+   accuracy (4 folds pooled), all | aligned / late / truncated / weak / no L-STF
+   seen_same T0    93.72 |  98.31   92.39   97.48   55.67   46.74
+   seen_same TA    95.92 |  98.49   94.39   99.31   81.47   66.45
+   seen_same TK    95.45 |  98.46   94.33   99.09   79.24   59.97
+   seen_same TAc   96.07 |  98.53   94.29   99.27   83.54   68.20
+   seen_same OP9   95.51 |  98.42   93.86   98.88   80.40   62.23
+   seen_same OPS   96.29 |  98.47   94.24   99.31   86.44   71.67
+   seen_same OPC   96.51 |  98.48   94.33   99.31   87.84   74.85
+   seen_same OPD   96.27 |  98.49   94.32   99.07   86.85   71.22
+   seen_same OPR   96.28 |  98.54   94.30   99.19   85.94   70.94
+   seen_d34  T0    90.19 |  95.34   89.67   95.14   46.72   39.42
+   seen_d34  TA    94.16 |  97.73   92.93   98.38   75.31   56.08
+   seen_d34  TK    93.50 |  97.33   92.37   97.41   74.61   52.75
+   seen_d34  TAc   93.98 |  97.30   92.91   98.03   76.64   58.08
+   seen_d34  OP9   93.46 |  97.27   92.43   97.87   72.52   52.57
+   seen_d34  OPS   94.44 |  97.54   93.08   97.96   79.40   61.54
+   seen_d34  OPC   94.84 |  97.76   93.21   98.10   80.89   64.65
+   seen_d34  OPD   94.29 |  97.42   93.18   98.02   79.51   60.23
+   seen_d34  OPR   94.41 |  97.62   92.89   97.98   78.48   60.78
+   CR        T0    90.63 |  96.38   87.63   93.68   43.37   34.81 | receivers min 70.0 p10 81.1 median 92.6
+   CR        TA    93.52 |  97.07   93.19   96.80   72.17   50.69 | receivers min 72.2 p10 83.2 median 96.6
+   CR        TK    92.54 |  96.46   91.04   96.39   69.65   47.11 | receivers min 71.5 p10 81.7 median 95.6
+   CR        TAc   93.28 |  96.65   93.01   96.58   74.37   51.82 | receivers min 71.1 p10 83.4 median 95.8
+   CR        OP9   92.64 |  96.46   93.04   95.81   68.84   45.78 | receivers min 72.2 p10 82.9 median 95.3
+   CR        OPS   93.78 |  96.80   93.68   96.50   77.14   56.50 | receivers min 71.3 p10 83.5 median 96.5
+   CR        OPC   93.34 |  96.27   93.45   96.62   76.89   55.86 | receivers min 69.3 p10 83.8 median 96.2
+   CR        OPD   93.50 |  96.47   93.89   96.60   77.05   55.29 | receivers min 72.2 p10 83.9 median 96.1
+   CR        OPR   93.51 |  96.77   93.46   96.20   75.02   53.81 | receivers min 74.0 p10 83.9 median 96.2
+   CRD       T0    88.11 |  93.82   85.81   93.85   38.78   35.17 | receivers min 58.1 p10 79.1 median 90.5
+   CRD       TA    92.53 |  96.44   92.32   97.73   70.24   48.25 | receivers min 73.5 p10 83.0 median 94.3
+   CRD       TK    91.67 |  95.99   89.13   97.14   69.43   46.63 | receivers min 71.0 p10 81.3 median 93.5
+   CRD       TAc   92.37 |  96.32   90.94   97.31   71.87   49.77 | receivers min 73.1 p10 84.5 median 93.7
+   CRD       OP9   91.30 |  95.55   90.52   96.37   68.62   44.42 | receivers min 72.4 p10 82.8 median 92.2
+   CRD       OPS   92.51 |  96.05   92.60   97.51   73.98   50.91 | receivers min 73.0 p10 85.2 median 94.2
+   CRD       OPC   92.46 |  95.93   92.07   97.31   75.04   52.41 | receivers min 72.0 p10 84.6 median 94.5
+   CRD       OPD   92.17 |  95.48   92.76   96.98   74.39   52.18 | receivers min 74.8 p10 84.9 median 94.2
+   CRD       OPR   92.50 |  96.00   92.22   97.41   75.45   51.70 | receivers min 73.3 p10 85.1 median 94.2
+   differences on CR / CRD (bootstrap over 32 receivers)
+   OPS - TA  all      CR +0.26 [-0.11, +0.61]  CRD -0.02 [-0.59, +0.56]
+   OPS - TA  aligned  CR -0.27 [-0.62, +0.01]  CRD -0.39 [-0.90, +0.08]
+   OPS - TA  late     CR +0.49 [+0.07, +0.91]  CRD +0.28 [-0.38, +1.07]
+   OPS - TA  no L-STF CR +5.81 [+2.47, +9.58]  CRD +2.66 [-2.39, +8.42]
+   OPS - T0  all      CR +3.15 [+2.30, +3.96]  CRD +4.40 [+3.00, +5.75]
+   OPS - T0  aligned  CR +0.43 [-0.16, +0.96]  CRD +2.23 [+0.66, +3.81]
+   OPS - T0  late     CR +6.05 [+2.85, +9.50]  CRD +6.79 [+3.65, +10.18]
+   OPS - T0  no L-STF CR +21.69 [+17.47, +26.51]  CRD +15.74 [+11.38, +20.28]
+   OPC - TA  all      CR -0.18 [-0.93, +0.45]  CRD -0.07 [-0.78, +0.56]
+   OPC - TA  aligned  CR -0.81 [-1.71, -0.07]  CRD -0.51 [-1.33, +0.16]
+   OPC - TA  late     CR +0.26 [-0.08, +0.58]  CRD -0.24 [-1.06, +0.50]
+   OPC - TA  no L-STF CR +5.17 [+1.43, +9.16]  CRD +4.16 [-0.03, +8.82]
+   OPC - T0  all      CR +2.71 [+1.73, +3.62]  CRD +4.34 [+2.96, +5.69]
+   OPC - T0  aligned  CR -0.11 [-0.93, +0.61]  CRD +2.11 [+0.53, +3.69]
+   OPC - T0  late     CR +5.82 [+2.74, +9.09]  CRD +6.27 [+3.77, +8.95]
+   OPC - T0  no L-STF CR +21.06 [+16.88, +25.77]  CRD +17.23 [+14.09, +20.78]
+   OPD - TA  all      CR -0.02 [-0.47, +0.39]  CRD -0.36 [-1.04, +0.27]
+   OPD - TA  aligned  CR -0.61 [-1.09, -0.22]  CRD -0.95 [-1.73, -0.25]
+   OPD - TA  late     CR +0.71 [+0.24, +1.18]  CRD +0.45 [-0.36, +1.30]
+   OPD - TA  no L-STF CR +4.59 [+2.29, +7.34]  CRD +3.93 [+0.98, +6.91]
+   OPD - T0  all      CR +2.87 [+1.97, +3.72]  CRD +4.05 [+2.55, +5.56]
+   OPD - T0  aligned  CR +0.09 [-0.55, +0.62]  CRD +1.66 [+0.02, +3.26]
+   OPD - T0  late     CR +6.27 [+3.06, +9.74]  CRD +6.95 [+3.75, +10.41]
+   OPD - T0  no L-STF CR +20.48 [+16.45, +24.49]  CRD +17.00 [+13.69, +20.31]
+   TA  - T0  all      CR +2.89 [+2.24, +3.56]  CRD +4.42 [+3.25, +5.64]
+   TA  - T0  aligned  CR +0.70 [+0.22, +1.23]  CRD +2.61 [+1.23, +4.08]
+   TA  - T0  late     CR +5.56 [+2.62, +8.72]  CRD +6.51 [+3.83, +9.26]
+   TA  - T0  no L-STF CR +15.89 [+12.73, +19.03]  CRD +13.08 [+9.32, +16.74]
+   OPS - TK  all      CR +1.24 [+0.65, +1.79]  CRD +0.84 [-0.20, +1.82]
+   OPS - TK  aligned  CR +0.35 [-0.23, +0.92]  CRD +0.06 [-1.08, +1.14]
+   OPS - TK  late     CR +2.63 [+0.99, +4.47]  CRD +3.47 [+1.31, +6.03]
+   OPS - TK  no L-STF CR +9.39 [+7.84, +11.24]  CRD +4.28 [+0.53, +8.16]
+   OPC - TK  all      CR +0.80 [-0.25, +1.70]  CRD +0.79 [-0.35, +1.85]
+   OPC - TK  aligned  CR -0.19 [-1.39, +0.86]  CRD -0.07 [-1.35, +1.16]
+   OPC - TK  late     CR +2.40 [+0.78, +4.15]  CRD +2.94 [+1.35, +4.67]
+   OPC - TK  no L-STF CR +8.75 [+6.63, +11.24]  CRD +5.78 [+2.99, +8.87]
+   OPD - TK  all      CR +0.96 [+0.23, +1.62]  CRD +0.50 [-0.71, +1.65]
+   OPD - TK  aligned  CR +0.01 [-0.77, +0.71]  CRD -0.51 [-1.84, +0.78]
+   OPD - TK  late     CR +2.85 [+1.26, +4.69]  CRD +3.63 [+1.45, +6.17]
+   OPD - TK  no L-STF CR +8.17 [+6.26, +9.82]  CRD +5.55 [+2.78, +7.92]
+   OPS - TAc all      CR +0.49 [+0.18, +0.79]  CRD +0.14 [-0.34, +0.60]
+   OPS - TAc aligned  CR +0.15 [-0.24, +0.52]  CRD -0.27 [-0.78, +0.19]
+   OPS - TAc late     CR +0.66 [+0.10, +1.36]  CRD +1.66 [+0.13, +3.56]
+   OPS - TAc no L-STF CR +4.68 [+2.34, +7.16]  CRD +1.14 [-1.83, +4.09]
+   OPC - TAc all      CR +0.05 [-0.46, +0.49]  CRD +0.09 [-0.45, +0.54]
+   OPC - TAc aligned  CR -0.38 [-1.03, +0.15]  CRD -0.39 [-0.97, +0.09]
+   OPC - TAc late     CR +0.43 [+0.05, +0.88]  CRD +1.13 [+0.38, +1.99]
+   OPC - TAc no L-STF CR +4.04 [+1.34, +6.73]  CRD +2.64 [+0.11, +5.27]
+   OPD - TAc all      CR +0.22 [-0.10, +0.51]  CRD -0.21 [-0.82, +0.39]
+   OPD - TAc aligned  CR -0.18 [-0.56, +0.14]  CRD -0.84 [-1.50, -0.26]
+   OPD - TAc late     CR +0.88 [+0.20, +1.72]  CRD +1.82 [+0.08, +3.91]
+   OPD - TAc no L-STF CR +3.47 [+1.75, +5.16]  CRD +2.41 [+0.58, +4.14]
+   OPS - OP9 all      CR +1.14 [+0.73, +1.55]  CRD +1.21 [+0.46, +1.96]
+   OPS - OP9 aligned  CR +0.34 [-0.11, +0.85]  CRD +0.49 [-0.41, +1.49]
+   OPS - OP9 late     CR +0.64 [+0.12, +1.15]  CRD +2.08 [+0.81, +3.54]
+   OPS - OP9 no L-STF CR +10.72 [+7.70, +13.92]  CRD +6.49 [+3.28, +9.72]
+   OPC - OP9 all      CR +0.70 [+0.11, +1.25]  CRD +1.16 [+0.52, +1.80]
+   OPC - OP9 aligned  CR -0.20 [-0.80, +0.33]  CRD +0.37 [-0.37, +1.13]
+   OPC - OP9 late     CR +0.41 [-0.24, +0.97]  CRD +1.55 [+0.68, +2.68]
+   OPC - OP9 no L-STF CR +10.08 [+6.58, +13.63]  CRD +7.98 [+5.22, +11.15]
+   OPD - OP9 all      CR +0.87 [+0.43, +1.27]  CRD +0.87 [+0.11, +1.58]
+   OPD - OP9 aligned  CR +0.00 [-0.38, +0.38]  CRD -0.07 [-0.97, +0.79]
+   OPD - OP9 late     CR +0.85 [+0.34, +1.39]  CRD +2.24 [+0.87, +3.74]
+   OPD - OP9 no L-STF CR +9.50 [+6.56, +12.18]  CRD +7.75 [+5.24, +10.15]
+   OPR - OP9 all      CR +0.87 [+0.55, +1.19]  CRD +1.20 [+0.46, +1.93]
+   OPR - OP9 aligned  CR +0.30 [+0.04, +0.65]  CRD +0.44 [-0.43, +1.35]
+   OPR - OP9 late     CR +0.42 [-0.10, +0.91]  CRD +1.70 [+0.84, +2.75]
+   OPR - OP9 no L-STF CR +8.03 [+4.43, +11.35]  CRD +7.27 [+5.37, +9.73]
+   OPR - TA  all      CR -0.01 [-0.46, +0.38]  CRD -0.03 [-0.59, +0.51]
+   OPR - TA  aligned  CR -0.31 [-0.79, +0.09]  CRD -0.44 [-1.04, +0.10]
+   OPR - TA  late     CR +0.27 [-0.08, +0.63]  CRD -0.09 [-0.64, +0.58]
+   OPR - TA  no L-STF CR +3.12 [+0.24, +6.62]  CRD +3.45 [+0.21, +7.26]
+   late windows by detector offset D (1-10 / 11-20 / > 20), accuracy:
+   CR : T0 76.8 / 91.9 / 81.9; TA 79.7 / 96.2 / 93.0; TK 75.8 / 94.2 / 91.9; TAc 79.1 / 95.7 / 94.3; OP9 79.2 / 96.2 / 92.7; OPS 79.4 / 96.5 / 94.8; OPC 79.2 / 96.2 / 94.7; OPD 80.2 / 96.6 / 95.0; OPR 79.3 / 96.2 / 94.6
+   CRD: T0 76.3 / 91.8 / 71.2; TA 79.3 / 96.4 / 88.6; TK 74.8 / 93.2 / 86.9; TAc 77.8 / 94.6 / 88.9; OP9 76.2 / 95.4 / 85.0; OPS 79.6 / 96.7 / 88.8; OPC 78.6 / 95.9 / 89.8; OPD 79.4 / 96.8 / 89.6; OPR 78.6 / 96.3 / 89.2
+   CR clean / zero-padded shift 8 / 16 (mean over folds): T0 90.63 / 82.70 / 50.50; TA 93.52 / 93.31 / 92.61; TK 92.54 / 91.27 / 83.70; TAc 93.29 / 92.48 / 90.65; OP9 92.65 / 91.49 / 87.70; OPS 93.79 / 93.17 / 91.43; OPC 93.35 / 92.83 / 91.38; OPD 93.51 / 93.01 / 91.30; OPR 93.52 / 93.04 / 90.88
+   OPS per fold (CR / CRD / shift 16; epochs/best): r0 95.84 / 93.54 / 91.44 (30/20); r1 88.19 / 90.33 / 85.70 (37/27); r2 97.46 / 96.60 / 96.48 (34/24); r3 93.66 / 89.48 / 92.08 (30/20)
+      start-up self-check, fold 0: {'orbit_loss': 'sup', 'orbit_lambda': 1.0, 'orbit_drop': 0, 'wd': 0.0, 'label_smooth': 0.0}
+   OPC per fold (CR / CRD / shift 16; epochs/best): r0 94.46 / 93.22 / 91.91 (37/27); r1 88.15 / 90.50 / 85.95 (45/35); r2 97.17 / 96.89 / 95.97 (42/32); r3 93.63 / 89.13 / 91.68 (30/20)
+      start-up self-check, fold 0: {'orbit_loss': 'cons', 'orbit_lambda': 1.0, 'orbit_drop': 0, 'wd': 0.0, 'label_smooth': 0.0}
+   OPD per fold (CR / CRD / shift 16; epochs/best): r0 95.28 / 92.69 / 91.04 (33/23); r1 88.23 / 90.37 / 86.42 (38/28); r2 97.29 / 97.01 / 95.92 (41/31); r3 93.24 / 88.50 / 91.80 (44/34)
+      start-up self-check, fold 0: {'orbit_loss': 'none', 'orbit_lambda': 1.0, 'orbit_drop': 3, 'wd': 0.0, 'label_smooth': 0.0, 'drop_check': {'row_sum_maxerr': 0.0, 'nonzero': [3]}}
+   OPR per fold (CR / CRD / shift 16; epochs/best): r0 95.22 / 93.54 / 91.36 (41/31); r1 87.99 / 89.99 / 85.30 (40/30); r2 97.44 / 96.53 / 95.08 (49/39); r3 93.42 / 89.86 / 91.79 (43/33)
+      start-up self-check, fold 0: {'orbit_loss': 'none', 'orbit_lambda': 1.0, 'orbit_drop': 0, 'wd': 0.0001, 'label_smooth': 0.1}
+=== readings (registered)
+   OPS: X1 accuracy part True, shift part False (need >= 92.79) -> X1 False; X2 True; recovered (S - T0) / (TA - T0): CR 1.09, CRD 1.00 -> X2
+   OPC: X1 accuracy part True, shift part False (need >= 92.35) -> X1 False; X2 True; recovered (S - T0) / (TA - T0): CR 0.94, CRD 0.98 -> X2
+   OPD: X1 accuracy part False, shift part False (need >= 92.51) -> X1 False; X2 True; recovered (S - T0) / (TA - T0): CR 0.99, CRD 0.92 -> X2
+   S* (best X1 candidate): None

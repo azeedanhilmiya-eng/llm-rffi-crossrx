@@ -1,0 +1,28 @@
+{
+ "cwd": "D:\\rffi\\baselines\\train\\WaveMLP-RFF",
+ "env": {
+  "PYTHONUTF8": "1"
+ },
+ "steps": [
+  [
+   "D:\\rffi\\runs\\baselines\\train\\WaveMLP_CRD_r3.log",
+   "main.py",
+   "--dataset_name",
+   "ManyRx",
+   "--exp",
+   "CRD",
+   "--test_round",
+   "3",
+   "--wavelet_levels",
+   "5",
+   "--wavelet_kernel_size",
+   "32",
+   "--code_state",
+   "train_test",
+   "--seed",
+   "2023",
+   "--gpu",
+   "0"
+  ]
+ ]
+}

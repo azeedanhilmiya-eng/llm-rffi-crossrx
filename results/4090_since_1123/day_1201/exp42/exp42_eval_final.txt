@@ -1,0 +1,53 @@
+== A0 weight interpolation, ManyRx, pretrained init (seeds 2023-2025; s2024 r0 missing)
+   a* per checkpoint: s2023 r0 0.7, s2023 r1 0.9, s2023 r2 0.7, s2023 r3 0.7, s2024 r1 0.7, s2024 r2 0.6, s2024 r3 0.7, s2025 r0 0.7, s2025 r1 0.7, s2025 r2 0.7, s2025 r3 0.7
+-- registered criterion, main (seeds available per receiver): bad windows, P(a*) - P(a=1), pp [95% CI] (receivers +/-/n)
+   CR: -1.24 [-2.53, +0.15] (10+/17-/32)
+   CRD: -1.23 [-2.42, +0.10] (11+/18-/32)
+-- registered criterion, sensitivity (seeds 2023 + 2025): bad windows, P(a*) - P(a=1), pp [95% CI] (receivers +/-/n)
+   CR: -0.34 [-1.53, +0.89] (11+/17-/32)
+   CRD: -0.87 [-1.94, +0.34] (11+/17-/32)
+   H-A0 NOT established (needs CR and CRD lower bounds > 0 in both versions: main fail, sensitivity fail)
+-- report only (main version)
+   CR P alone, all windows, P(a*) - P(1): -0.46 [-0.90, -0.02] (11+/21-/32)
+   CR complete reading with P(a*) - with original P-aug, all windows: -0.13 [-0.21, -0.05] (5+/23-/32)
+   CR complete reading with P(a*) - with original P-aug, bad windows: -1.67 [-2.42, -0.86] (5+/23-/32)
+   CRD P alone, all windows, P(a*) - P(1): -0.18 [-0.64, +0.27] (15+/17-/32)
+   CRD complete reading with P(a*) - with original P-aug, all windows: -0.12 [-0.20, -0.04] (6+/22-/32)
+   CRD complete reading with P(a*) - with original P-aug, bad windows: -1.42 [-2.10, -0.61] (6+/22-/32)
+-- Delta(a) = P(a) - P(1) on bad windows, main version (pp)
+   pretrained CR : a=0.95 -0.04  a=0.9 +0.00  a=0.8 -0.29  a=0.7 -0.99  a=0.6 -2.15  a=0.5 -4.59
+   pretrained CRD: a=0.95 +0.07  a=0.9 +0.03  a=0.8 -0.34  a=0.7 -1.03  a=0.6 -2.18  a=0.5 -4.36
+   shuffled   CR : a=0.95 +0.00  a=0.9 +0.09  a=0.8 -0.43  a=0.7 -1.99  a=0.6 -3.70  a=0.5 -6.96
+   shuffled   CRD: a=0.95 +0.14  a=0.9 -0.06  a=0.8 -0.64  a=0.7 -1.61  a=0.6 -3.24  a=0.5 -5.81
+-- shuffled-init control (seed 2023, 4 folds; report only)
+   CR bad windows, P(a*) - P(1): -1.99 [-3.63, -0.36] (5+/22-/32)
+   CR all windows, P(a*) - P(1): -2.14 [-2.96, -1.40] (4+/28-/32)
+   CR complete reading P(a*) - P(1), all windows: -0.07 [-0.13, -0.01] (6+/17-/32)
+   CRD bad windows, P(a*) - P(1): -1.61 [-3.18, +0.23] (9+/18-/32)
+   CRD all windows, P(a*) - P(1): -1.33 [-2.08, -0.59] (9+/23-/32)
+   CRD complete reading P(a*) - P(1), all windows: -0.04 [-0.07, +0.00] (6+/20-/32)
+   a*: r0 0.7, r1 0.7, r2 0.7, r3 0.7
+
+== A1 fine-tuning arms, fold 0, seed 2023 (control: experiment-33 P-aug fold 0)
+-- frz: (i) bad windows CR+CRD pooled (n=1136): arm 55.55 vs P-aug 70.42 -> -14.88 pp (needs >= +2.0): fail
+   (ii) complete reading: CR 94.13 vs 94.36 (-0.23); CRD 93.07 vs 93.33 (-0.26) (needs >= -0.2 each): fail
+   -> do not expand
+   P alone: CR 81.45 vs P-aug 86.14; CRD 74.29 vs P-aug 84.53
+   by state CR (share | P arm / P-aug | complete arm / P-aug): aligned 77.0% | 81.1/85.2 | 94.7/94.7; late 11.1% | 94.1/97.5 | 98.7/98.7; truncated 8.1% | 80.4/88.9 | 95.8/95.8; bad 3.8% | 54.0/66.1 | 64.8/70.9; bad, no L-STF run 2.1% | 41.3/54.6 | 45.1/54.9
+   by state CRD (share | P arm / P-aug | complete arm / P-aug): aligned 78.3% | 73.4/83.3 | 93.1/93.1; late 11.0% | 91.1/94.6 | 97.4/97.4; truncated 7.3% | 66.1/86.7 | 96.3/96.3; bad 3.4% | 57.3/75.3 | 71.8/79.5; bad, no L-STF run 1.8% | 51.9/63.9 | 57.4/67.0
+-- lpft: (i) bad windows CR+CRD pooled (n=1136): arm 69.98 vs P-aug 70.42 -> -0.44 pp (needs >= +2.0): fail
+   (ii) complete reading: CR 94.40 vs 94.36 (+0.04); CRD 93.34 vs 93.33 (+0.01) (needs >= -0.2 each): pass
+   -> do not expand
+   P alone: CR 87.64 vs P-aug 86.14; CRD 85.30 vs P-aug 84.53
+   by state CR (share | P arm / P-aug | complete arm / P-aug): aligned 77.0% | 86.8/85.2 | 94.7/94.7; late 11.1% | 98.3/97.5 | 98.7/98.7; truncated 8.1% | 90.7/88.9 | 95.8/95.8; bad 3.8% | 67.4/66.1 | 71.9/70.9; bad, no L-STF run 2.1% | 56.3/54.6 | 55.5/54.9
+   by state CRD (share | P arm / P-aug | complete arm / P-aug): aligned 78.3% | 84.1/83.3 | 93.1/93.1; late 11.0% | 96.1/94.6 | 97.4/97.4; truncated 7.3% | 87.2/86.7 | 96.3/96.3; bad 3.4% | 72.9/75.3 | 79.8/79.5; bad, no L-STF run 1.8% | 61.9/63.9 | 66.7/67.0
+
+== B1 relative weight change (descriptive)
+   pretrained mean over layers and folds: full_attn 0.366  deltanet 0.335  mlp 0.396  norm 0.051
+   shuffled   mean over layers and folds: full_attn 0.528  deltanet 0.481  mlp 0.706  norm 0.064
+   random     mean over layers and folds: full_attn 0.317  deltanet 0.387  mlp 0.257  norm 0.071
+   full_attn by layer (pretrained / shuffled): L3 0.30/0.46  L7 0.39/0.58  L11 0.41/0.59  L15 0.36/0.53  L19 0.36/0.51  L23 0.38/0.50
+   deltanet by layer (pretrained / shuffled): L0 0.36/0.46  L1 0.37/0.45  L2 0.37/0.47  L4 0.31/0.47  L5 0.32/0.51  L6 0.33/0.54  L8 0.36/0.55  L9 0.37/0.57  L10 0.37/0.57  L12 0.33/0.49  L13 0.37/0.54  L14 0.39/0.52  L16 0.34/0.44  L17 0.30/0.42  L18 0.27/0.41  L20 0.29/0.40  L21 0.27/0.41  L22 0.32/0.43
+   mlp by layer (pretrained / shuffled): L0 0.49/0.59  L1 0.47/0.65  L2 0.42/0.64  L3 0.40/0.67  L4 0.40/0.71  L5 0.39/0.73  L6 0.40/0.75  L7 0.43/0.80  L8 0.45/0.84  L9 0.46/0.87  L10 0.44/0.86  L11 0.45/0.86  L12 0.44/0.83  L13 0.43/0.81  L14 0.40/0.77  L15 0.40/0.73  L16 0.38/0.70  L17 0.37/0.66  L18 0.35/0.63  L19 0.35/0.64  L20 0.34/0.63  L21 0.32/0.60  L22 0.27/0.50  L23 0.26/0.48
+
+missing: ['A0 pretrained s2024 r0']

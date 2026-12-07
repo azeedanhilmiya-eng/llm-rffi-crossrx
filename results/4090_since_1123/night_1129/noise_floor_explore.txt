@@ -1,0 +1,26 @@
+ManyRx s2023 CR: cls2 5.56% of 62268 | on cls2: B 31.9  P0 40.7  P-aug 47.4
+ManyRx s2023 CRD: cls2 6.29% of 62775 | on cls2: B 33.7  P0 41.7  P-aug 49.1
+ManyRx s2024 CR: cls2 5.56% of 62268 | on cls2: B 35.2  P0 39.1
+ManyRx s2024 CRD: cls2 6.29% of 62775 | on cls2: B 35.8  P0 41.0
+ManyRx s2025 CR: cls2 5.56% of 62268 | on cls2: B 39.2  P0 39.1
+ManyRx s2025 CRD: cls2 6.29% of 62775 | on cls2: B 37.0  P0 38.9
+ManySig s2023 CR: cls2 1.47% of 14400 | on cls2: B 25.6  P0 20.9  P-aug 40.3
+ManySig s2023 CRD: cls2 1.22% of 14400 | on cls2: B 29.5  P0 27.3  P-aug 27.8
+ManySig s2024 CR: cls2 1.47% of 14400 | on cls2: B 23.2  P0 20.9  P-aug 42.2
+ManySig s2024 CRD: cls2 1.22% of 14400 | on cls2: B 27.8  P0 27.3  P-aug 43.2
+ManySig s2025 CR: cls2 1.47% of 14400 | on cls2: B 21.8  P0 20.9  P-aug 37.9
+ManySig s2025 CRD: cls2 1.22% of 14400 | on cls2: B 27.3  P0 27.3  P-aug 27.8
+
+clean(B,P0) seed vs seed, per-receiver paired bootstrap (true method difference = 0; only training noise):
+  ManyRx CR s2023-s2024: +0.29 [-0.35, +0.96]  half-width 0.66  n_rx 32
+  ManyRx CR s2023-s2025: -0.13 [-0.62, +0.35]  half-width 0.49  n_rx 32
+  ManyRx CR s2024-s2025: -0.42 [-1.06, +0.06]  half-width 0.56  n_rx 32
+  ManyRx CRD s2023-s2024: +0.10 [-0.67, +0.91]  half-width 0.79  n_rx 32
+  ManyRx CRD s2023-s2025: +0.27 [-0.34, +0.88]  half-width 0.61  n_rx 32
+  ManyRx CRD s2024-s2025: +0.17 [-0.79, +1.07]  half-width 0.93  n_rx 32
+  ManySig CR s2023-s2024: -0.53 [-1.66, +0.59]  half-width 1.12  n_rx 12
+  ManySig CR s2023-s2025: -0.31 [-1.80, +1.22]  half-width 1.51  n_rx 12
+  ManySig CR s2024-s2025: +0.22 [-1.51, +1.97]  half-width 1.74  n_rx 12
+  ManySig CRD s2023-s2024: -0.63 [-2.04, +0.65]  half-width 1.34  n_rx 12
+  ManySig CRD s2023-s2025: -1.18 [-2.74, +0.22]  half-width 1.48  n_rx 12
+  ManySig CRD s2024-s2025: -0.55 [-2.00, +1.03]  half-width 1.52  n_rx 12

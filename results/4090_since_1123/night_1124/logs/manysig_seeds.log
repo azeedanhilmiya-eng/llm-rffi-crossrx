@@ -1,0 +1,934 @@
+nohup: 忽略输入
+== 2026年 11月 23日 星期一 14:37:42 CST start
+072c9ac9326f9d4ca1c353334e20c0cd  pilot/run_manysig_seeds.sh
+f1bbe5dfddccfe88c9b5c37243755577  pilot/bl_fsr.py
+b03046b202cc411fede634f565992bf6  pilot/qwen_lm_v10.py
+67a4d7553b574e5f2727a7f478193cd3  pilot/qwen_lm_v12.py
+8cdb3368fd650064b980b04f8203df4e  pilot/fair_report.py
+79c7637928370823ba290f96e8eed616  pilot/seeds_report.py
+/dev/sdb1       1.9T  264G  1.5T   15% /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5
+6419 MiB, 24564 MiB
+== 2026年 11月 23日 星期一 14:38:17 CST FAN s2024 r0 CR 90.44 CRD 85.25
+== 2026年 11月 23日 星期一 14:39:33 CST IB-RFF s2024 r0 CR (alpha 0.1) 94.75
+== 2026年 11月 23日 星期一 14:40:42 CST IB-RFF s2024 r0 CRD (alpha 0.04) 95.08
+== 2026年 11月 23日 星期一 14:41:16 CST WM s2024 r0 CR 87.67 CRD 84.08
+== 2026年 11月 23日 星期一 14:41:52 CST AK s2024 r0 CR 94.31 CRD 92.50
+== 2026年 11月 23日 星期一 14:42:43 CST FAN s2024 r1 CR 90.19 CRD 91.92
+== 2026年 11月 23日 星期一 14:43:00 CST IB-RFF s2024 r1 CR (alpha 0.004) 91.64
+== 2026年 11月 23日 星期一 14:43:17 CST IB-RFF s2024 r1 CRD (alpha 0.001) 92.47
+== 2026年 11月 23日 星期一 14:43:49 CST WM s2024 r1 CR 92.50 CRD 88.94
+== 2026年 11月 23日 星期一 14:44:21 CST AK s2024 r1 CR 94.89 CRD 90.50
+== 2026年 11月 23日 星期一 14:45:19 CST FAN s2024 r2 CR 97.72 CRD 97.25
+== 2026年 11月 23日 星期一 14:46:37 CST IB-RFF s2024 r2 CR (alpha 0.08) 96.67
+== 2026年 11月 23日 星期一 14:47:56 CST IB-RFF s2024 r2 CRD (alpha 0.08) 96.94
+== 2026年 11月 23日 星期一 14:48:28 CST WM s2024 r2 CR 93.42 CRD 92.14
+== 2026年 11月 23日 星期一 14:49:11 CST AK s2024 r2 CR 94.86 CRD 96.17
+== 2026年 11月 23日 星期一 14:50:09 CST FAN s2024 r3 CR 90.33 CRD 89.78
+== 2026年 11月 23日 星期一 14:51:31 CST IB-RFF s2024 r3 CR (alpha 0.1) 92.75
+== 2026年 11月 23日 星期一 14:53:15 CST IB-RFF s2024 r3 CRD (alpha 0.1) 93.42
+== 2026年 11月 23日 星期一 14:53:58 CST WM s2024 r3 CR 95.83 CRD 95.69
+== 2026年 11月 23日 星期一 14:54:53 CST AK s2024 r3 CR 94.69 CRD 94.81
+== 2026年 11月 23日 星期一 14:55:45 CST FAN s2025 r0 CR 91.67 CRD 90.53
+== 2026年 11月 23日 星期一 14:56:56 CST IB-RFF s2025 r0 CR (alpha 0.1) 92.14
+== 2026年 11月 23日 星期一 14:57:13 CST IB-RFF s2025 r0 CRD (alpha 0.04) 89.92
+== 2026年 11月 23日 星期一 14:57:42 CST WM s2025 r0 CR 87.19 CRD 85.36
+== 2026年 11月 23日 星期一 14:58:25 CST AK s2025 r0 CR 93.14 CRD 93.00
+== 2026年 11月 23日 星期一 14:59:38 CST FAN s2025 r1 CR 89.69 CRD 89.78
+== 2026年 11月 23日 星期一 14:59:55 CST IB-RFF s2025 r1 CR (alpha 0.004) 89.47
+== 2026年 11月 23日 星期一 15:00:12 CST IB-RFF s2025 r1 CRD (alpha 0.001) 89.56
+== 2026年 11月 23日 星期一 15:01:02 CST WM s2025 r1 CR 95.67 CRD 92.19
+== 2026年 11月 23日 星期一 15:01:55 CST AK s2025 r1 CR 93.64 CRD 90.53
+== 2026年 11月 23日 星期一 15:03:06 CST FAN s2025 r2 CR 93.08 CRD 88.61
+== 2026年 11月 23日 星期一 15:04:48 CST IB-RFF s2025 r2 CR (alpha 0.08) 96.08
+== 2026年 11月 23日 星期一 15:06:31 CST IB-RFF s2025 r2 CRD (alpha 0.08) 91.94
+== 2026年 11月 23日 星期一 15:07:17 CST WM s2025 r2 CR 94.42 CRD 94.64
+== 2026年 11月 23日 星期一 15:08:07 CST AK s2025 r2 CR 94.06 CRD 95.94
+== 2026年 11月 23日 星期一 15:09:03 CST FAN s2025 r3 CR 74.50 CRD 77.89
+== 2026年 11月 23日 星期一 15:09:21 CST IB-RFF s2025 r3 CR (alpha 0.1) 73.89
+== 2026年 11月 23日 星期一 15:09:38 CST IB-RFF s2025 r3 CRD (alpha 0.1) 75.44
+== 2026年 11月 23日 星期一 15:10:38 CST WM s2025 r3 CR 95.81 CRD 95.86
+== 2026年 11月 23日 星期一 15:11:28 CST AK s2025 r3 CR 94.53 CRD 94.69
+== 2026年 11月 23日 星期一 15:11:38 CST PART1_BASELINES_DONE
+== 2026年 11月 23日 星期一 15:11:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:16:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:21:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:26:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:31:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:36:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:41:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:46:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:51:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 15:56:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:01:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:06:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:11:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:16:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:21:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:26:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:31:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:36:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:41:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:46:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:51:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 16:56:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:01:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:06:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:11:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:16:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:21:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:26:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:31:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:36:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:41:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:46:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:51:38 CST waiting for run_exp20.sh
+== 2026年 11月 23日 星期一 17:56:38 CST B ManySig s2024 r0
+[qwen_lm lm_freq_sft_selacc_r0_s2024       0s] train rx [3, 4, 5, 6, 7, 8, 9, 10, 11]
+  test rx [0, 1, 2]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_sft_selacc_r0_s2024       0s] units all: rxA [3, 6, 7, 8, 9, 11] rxB [4, 5, 10]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_sft_selacc_r0_s2024       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_sft_selacc_r0_s2024       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_sft_selacc_r0_s2024       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5155.33it/s]
+[qwen_lm lm_freq_sft_selacc_r0_s2024       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_sft_selacc_r0_s2024      21s] base (untrained) seen_same: n 4000 acc 15.83 free 15.06 loss 1.186
+[qwen_lm lm_freq_sft_selacc_r0_s2024      27s] base (untrained) CR: n 4000 acc 16.42 free 15.53 loss 1.182
+[qwen_lm lm_freq_sft_selacc_r0_s2024      34s]   step 1 loss 1.1832 7.30 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024      35s]   step 2 loss 1.1358 4.07 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024      36s]   step 3 loss 1.0971 3.01 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024      95s] ep 1 train 0.8352 / 27.05%  val 0.5641 / 53.61% (free 53.61)  lr 3.00e-05  67s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2024     131s]   step 100 loss 0.4115 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     154s] ep 2 train 0.3502 / 71.69%  val 0.2469 / 83.58% (free 83.58)  lr 6.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2024     212s] ep 3 train 0.1379 / 91.73%  val 0.0973 / 93.55% (free 93.55)  lr 9.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2024     229s]   step 200 loss 0.0980 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     270s] ep 4 train 0.0899 / 94.55%  val 0.0824 / 94.97% (free 94.97)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2024     322s]   step 300 loss 0.0523 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     327s] ep 5 train 0.0523 / 96.93%  val 0.0952 / 95.19% (free 95.19)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r0_s2024     385s] ep 6 train 0.0428 / 97.49%  val 0.0795 / 96.20% (free 96.20)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2024     420s]   step 400 loss 0.0337 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     442s] ep 7 train 0.0318 / 98.19%  val 0.1142 / 96.02% (free 96.02)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     500s] ep 8 train 0.0278 / 98.53%  val 0.0706 / 96.54% (free 96.54)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2024     518s]   step 500 loss 0.0073 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     558s] ep 9 train 0.0155 / 99.03%  val 0.0891 / 97.38% (free 97.38)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r0_s2024     610s]   step 600 loss 0.0135 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     615s] ep 10 train 0.0135 / 99.25%  val 0.0677 / 96.98% (free 96.98)  lr 1.00e-04  57s  mem 14.3 GB  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2024     672s] ep 11 train 0.0134 / 99.19%  val 0.0923 / 96.20% (free 96.20)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     708s]   step 700 loss 0.0082 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     729s] ep 12 train 0.0107 / 99.43%  val 0.1168 / 97.01% (free 97.01)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     787s] ep 13 train 0.0107 / 99.34%  val 0.0735 / 96.70% (free 96.70)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     804s]   step 800 loss 0.0073 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     844s] ep 14 train 0.0092 / 99.54%  val 0.0715 / 97.44% (free 97.44)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r0_s2024     896s]   step 900 loss 0.0086 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     901s] ep 15 train 0.0086 / 99.55%  val 0.0918 / 96.91% (free 96.91)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024     959s] ep 16 train 0.0067 / 99.71%  val 0.0663 / 97.16% (free 97.16)  lr 1.00e-04  57s  mem 14.3 GB  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2024     994s]   step 1000 loss 0.0060 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1016s] ep 17 train 0.0059 / 99.62%  val 0.1014 / 96.60% (free 96.60)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1073s] ep 18 train 0.0098 / 99.43%  val 0.0792 / 96.98% (free 96.98)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1091s]   step 1100 loss 0.0052 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1130s] ep 19 train 0.0056 / 99.79%  val 0.0741 / 96.98% (free 96.98)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1182s]   step 1200 loss 0.0047 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1187s] ep 20 train 0.0047 / 99.76%  val 0.0940 / 96.60% (free 96.60)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1244s] ep 21 train 0.0096 / 99.63%  val 0.0731 / 97.25% (free 97.25)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1280s]   step 1300 loss 0.0019 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1302s] ep 22 train 0.0026 / 99.85%  val 0.1508 / 95.09% (free 95.09)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1359s] ep 23 train 0.0104 / 99.71%  val 0.0777 / 97.25% (free 97.25)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1376s]   step 1400 loss 0.0001 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1416s] ep 24 train 0.0001 / 100.00%  val 0.0771 / 97.31% (free 97.31)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1416s] stop at epoch 24 (early stopping), best 97.4383 at epoch 14
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1449s] eval loss-best (epoch 16) seen_same 97.16(free 97.16) seen_d34 95.37(free 95.37) CR 90.00(free 90.00) CRD 88.78(free 88.78)
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1481s] eval best (epoch 14, select acc) seen_same 97.44(free 97.44) seen_d34 96.11(free 96.11) CR 92.08(free 92.08) CRD 89.53(free 89.53)
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1482s] saved best (epoch 14) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r0_s2024.pt (bf16)
+[qwen_lm lm_freq_sft_selacc_r0_s2024    1482s] DONE
+== 2026年 11月 23日 星期一 18:21:23 CST B ManySig fresh s2024 r0
+[qwen_lm lm_freq_fresh_r0_s2024       0s] train rx [3, 4, 5, 6, 7, 8, 9, 10, 11]
+  test rx [0, 1, 2]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_fresh_r0_s2024       0s] units all: rxA [3, 6, 7, 8, 9, 11] rxB [4, 5, 10]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_fresh_r0_s2024       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_fresh_r0_s2024       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_fresh_r0_s2024       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5159.54it/s]
+[qwen_lm lm_freq_fresh_r0_s2024       3s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r0_s2024.pt (epoch 14)
+[qwen_lm lm_freq_fresh_r0_s2024       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[qwen_lm lm_freq_fresh_r0_s2024       3s] fresh: modules {'fresh_data': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/fresh_data2.py', '0cfac08b72fe3ca0854f62295fe744ef'], 'resync_eval': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/resync_eval.py', 'c4523e8f5119a8552f63e26926eb55f7'], 'diag_fan_errors': '/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/diag_fan_errors.py'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_fresh_r0_s2024      21s] fresh check seen_same: acc 97.4383 (json 97.43827160493828)
+[qwen_lm lm_freq_fresh_r0_s2024      38s] fresh check seen_d34: acc 96.1111 (json 96.11111111111111)
+[qwen_lm lm_freq_fresh_r0_s2024      44s] fresh check CR: acc 92.0833 (json 92.08333333333333)
+[qwen_lm lm_freq_fresh_r0_s2024      49s] fresh check CRD: acc 89.5278 (json 89.52777777777777)
+[qwen_lm lm_freq_fresh_r0_s2024      50s] fresh: loader replica bit-identical on 12 test units; protocol packets 7200, fresh packets 7200 (no repeats)
+[qwen_lm lm_freq_fresh_r0_s2024      52s] fresh seen_same: {"n": 3240, "flagged": 108, "cls": [2254, 921, 65], "shifted_flagged": 42, "acc": 97.43827160493828, "acc_flagged": 47.22222222222222, "acc_unflagged": 99.1698595146871, "acc_shifted": 96.09120521172639, "acc_shifted_resync": 85.01628664495115}
+[qwen_lm lm_freq_fresh_r0_s2024      57s] fresh seen_d34: {"n": 10800, "flagged": 341, "cls": [7553, 3092, 155], "shifted_flagged": 192, "acc": 96.11111111111111, "acc_flagged": 47.50733137829912, "acc_unflagged": 97.69576441342384, "acc_shifted": 95.3751617076326, "acc_shifted_resync": 83.86157826649418}
+[qwen_lm lm_freq_fresh_r0_s2024      61s] fresh CR: {"n": 3600, "flagged": 54, "cls": [2719, 865, 16], "shifted_flagged": 38, "acc": 92.08333333333333, "acc_flagged": 29.629629629629626, "acc_unflagged": 93.03440496333897, "acc_shifted": 91.67630057803468, "acc_shifted_resync": 57.80346820809249}
+[qwen_lm lm_freq_fresh_r0_s2024      63s] fresh CRD: {"n": 3600, "flagged": 49, "cls": [2764, 815, 21], "shifted_flagged": 28, "acc": 89.52777777777777, "acc_flagged": 28.57142857142857, "acc_unflagged": 90.36891016615039, "acc_shifted": 93.74233128834356, "acc_shifted_resync": 48.71165644171779}
+[qwen_lm lm_freq_fresh_r0_s2024      70s] fresh CRf: {"n": 3600, "flagged": 43, "cls": [2773, 806, 21], "shifted_flagged": 23, "acc": 91.91666666666667, "acc_flagged": 23.25581395348837, "acc_unflagged": 92.74669665448411, "acc_shifted": 92.80397022332507, "acc_shifted_resync": 53.59801488833747}
+[qwen_lm lm_freq_fresh_r0_s2024      77s] fresh CRDf: {"n": 3600, "flagged": 56, "cls": [2747, 828, 25], "shifted_flagged": 32, "acc": 89.36111111111111, "acc_flagged": 28.57142857142857, "acc_unflagged": 90.32167042889391, "acc_shifted": 92.27053140096618, "acc_shifted_resync": 50.72463768115942}
+[qwen_lm lm_freq_fresh_r0_s2024      77s] fresh -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/manysig/fresh_B_s2024_r0.npz
+[qwen_lm lm_freq_fresh_r0_s2024      77s] DONE
+== 2026年 11月 23日 星期一 18:22:42 CST B ManySig s2024 r1
+[qwen_lm lm_freq_sft_selacc_r1_s2024       0s] train rx [0, 1, 2, 6, 7, 8, 9, 10, 11]
+  test rx [3, 4, 5]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_sft_selacc_r1_s2024       0s] units all: rxA [0, 1, 6, 7, 9, 10, 11] rxB [2, 8]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_sft_selacc_r1_s2024       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_sft_selacc_r1_s2024       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_sft_selacc_r1_s2024       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5470.72it/s]
+[qwen_lm lm_freq_sft_selacc_r1_s2024       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_sft_selacc_r1_s2024      21s] base (untrained) seen_same: n 4000 acc 15.83 free 14.91 loss 1.186
+[qwen_lm lm_freq_sft_selacc_r1_s2024      27s] base (untrained) CR: n 4000 acc 16.75 free 15.86 loss 1.188
+[qwen_lm lm_freq_sft_selacc_r1_s2024      34s]   step 1 loss 1.1650 7.29 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024      35s]   step 2 loss 1.1254 4.06 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024      36s]   step 3 loss 1.0913 3.00 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024      95s] ep 1 train 0.8792 / 23.17%  val 0.7361 / 35.22% (free 35.22)  lr 3.00e-05  67s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2024     131s]   step 100 loss 0.3719 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     154s] ep 2 train 0.3247 / 75.61%  val 0.4112 / 79.57% (free 79.57)  lr 6.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2024     212s] ep 3 train 0.1270 / 91.89%  val 0.1230 / 92.31% (free 92.31)  lr 9.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2024     229s]   step 200 loss 0.0751 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     269s] ep 4 train 0.0842 / 95.00%  val 0.1305 / 93.27% (free 93.27)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r1_s2024     321s]   step 300 loss 0.0463 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     327s] ep 5 train 0.0463 / 97.10%  val 0.1054 / 94.91% (free 94.91)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2024     385s] ep 6 train 0.0372 / 97.87%  val 0.0801 / 95.83% (free 95.83)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2024     420s]   step 400 loss 0.0280 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     443s] ep 7 train 0.0267 / 98.56%  val 0.0716 / 96.45% (free 96.45)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2024     500s] ep 8 train 0.0199 / 98.81%  val 0.1039 / 95.65% (free 95.65)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     518s]   step 500 loss 0.0201 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     558s] ep 9 train 0.0174 / 99.11%  val 0.0647 / 97.19% (free 97.19)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2024     610s]   step 600 loss 0.0159 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     615s] ep 10 train 0.0159 / 99.30%  val 0.0744 / 96.08% (free 96.08)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     672s] ep 11 train 0.0185 / 98.99%  val 0.1040 / 96.36% (free 96.36)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     708s]   step 700 loss 0.0150 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     729s] ep 12 train 0.0161 / 99.11%  val 0.0856 / 96.57% (free 96.57)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     787s] ep 13 train 0.0072 / 99.62%  val 0.0838 / 96.82% (free 96.82)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     804s]   step 800 loss 0.0050 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     844s] ep 14 train 0.0078 / 99.54%  val 0.0924 / 97.16% (free 97.16)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     896s]   step 900 loss 0.0075 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     901s] ep 15 train 0.0075 / 99.60%  val 0.0979 / 96.79% (free 96.79)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024     959s] ep 16 train 0.0030 / 99.80%  val 0.0814 / 97.22% (free 97.22)  lr 1.00e-05  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r1_s2024     994s]   step 1000 loss 0.0004 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1016s] ep 17 train 0.0003 / 99.97%  val 0.0814 / 97.16% (free 97.16)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1073s] ep 18 train 0.0000 / 100.00%  val 0.0827 / 97.19% (free 97.19)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1090s]   step 1100 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1130s] ep 19 train 0.0000 / 100.00%  val 0.0835 / 97.19% (free 97.19)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1182s]   step 1200 loss 0.0000 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1187s] ep 20 train 0.0000 / 100.00%  val 0.0842 / 97.19% (free 97.19)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1244s] ep 21 train 0.0000 / 100.00%  val 0.0849 / 97.19% (free 97.19)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1280s]   step 1300 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1302s] ep 22 train 0.0000 / 100.00%  val 0.0850 / 97.19% (free 97.19)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1359s] ep 23 train 0.0000 / 100.00%  val 0.0850 / 97.19% (free 97.19)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1376s]   step 1400 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1416s] ep 24 train 0.0000 / 100.00%  val 0.0850 / 97.19% (free 97.19)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1468s]   step 1500 loss 0.0000 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1473s] ep 25 train 0.0000 / 100.00%  val 0.0850 / 97.19% (free 97.19)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1530s] ep 26 train 0.0000 / 100.00%  val 0.0852 / 97.19% (free 97.19)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1530s] stop at epoch 26 (early stopping), best 97.2222 at epoch 16
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1563s] eval loss-best (epoch 9) seen_same 97.19(free 97.19) seen_d34 96.26(free 96.26) CR 92.08(free 92.08) CRD 91.06(free 91.06)
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1596s] eval best (epoch 16, select acc) seen_same 97.22(free 97.22) seen_d34 97.25(free 97.25) CR 94.75(free 94.75) CRD 92.39(free 92.39)
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1596s] saved best (epoch 16) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r1_s2024.pt (bf16)
+[qwen_lm lm_freq_sft_selacc_r1_s2024    1596s] DONE
+== 2026年 11月 23日 星期一 18:49:21 CST B ManySig fresh s2024 r1
+[qwen_lm lm_freq_fresh_r1_s2024       0s] train rx [0, 1, 2, 6, 7, 8, 9, 10, 11]
+  test rx [3, 4, 5]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_fresh_r1_s2024       0s] units all: rxA [0, 1, 6, 7, 9, 10, 11] rxB [2, 8]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_fresh_r1_s2024       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_fresh_r1_s2024       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_fresh_r1_s2024       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5184.72it/s]
+[qwen_lm lm_freq_fresh_r1_s2024       3s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r1_s2024.pt (epoch 16)
+[qwen_lm lm_freq_fresh_r1_s2024       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[qwen_lm lm_freq_fresh_r1_s2024       3s] fresh: modules {'fresh_data': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/fresh_data2.py', '0cfac08b72fe3ca0854f62295fe744ef'], 'resync_eval': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/resync_eval.py', 'c4523e8f5119a8552f63e26926eb55f7'], 'diag_fan_errors': '/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/diag_fan_errors.py'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_fresh_r1_s2024      21s] fresh check seen_same: acc 97.2222 (json 97.22222222222221)
+[qwen_lm lm_freq_fresh_r1_s2024      38s] fresh check seen_d34: acc 97.2500 (json 97.25)
+[qwen_lm lm_freq_fresh_r1_s2024      44s] fresh check CR: acc 94.7500 (json 94.75)
+[qwen_lm lm_freq_fresh_r1_s2024      49s] fresh check CRD: acc 92.3889 (json 92.38888888888889)
+[qwen_lm lm_freq_fresh_r1_s2024      50s] fresh: loader replica bit-identical on 12 test units; protocol packets 7200, fresh packets 7200 (no repeats)
+[qwen_lm lm_freq_fresh_r1_s2024      54s] fresh seen_same: {"n": 3240, "flagged": 97, "cls": [2312, 873, 55], "shifted_flagged": 41, "acc": 97.22222222222221, "acc_flagged": 34.02061855670103, "acc_unflagged": 99.17276487432389, "acc_shifted": 95.07445589919816, "acc_shifted_resync": 81.32875143184421}
+[qwen_lm lm_freq_fresh_r1_s2024      59s] fresh seen_d34: {"n": 10800, "flagged": 215, "cls": [7925, 2788, 87], "shifted_flagged": 129, "acc": 97.25, "acc_flagged": 40.93023255813954, "acc_unflagged": 98.39395370807746, "acc_shifted": 94.83500717360116, "acc_shifted_resync": 78.44332855093256}
+[qwen_lm lm_freq_fresh_r1_s2024      61s] fresh CR: {"n": 3600, "flagged": 102, "cls": [2506, 1033, 61], "shifted_flagged": 41, "acc": 94.75, "acc_flagged": 29.411764705882355, "acc_unflagged": 96.65523156089193, "acc_shifted": 92.73959341723138, "acc_shifted_resync": 80.05808325266214}
+[qwen_lm lm_freq_fresh_r1_s2024      63s] fresh CRD: {"n": 3600, "flagged": 175, "cls": [2392, 1119, 89], "shifted_flagged": 91, "acc": 92.38888888888889, "acc_flagged": 34.85714285714286, "acc_unflagged": 95.32846715328466, "acc_shifted": 88.73994638069705, "acc_shifted_resync": 75.15638963360144}
+[qwen_lm lm_freq_fresh_r1_s2024      70s] fresh CRf: {"n": 3600, "flagged": 111, "cls": [2500, 1033, 67], "shifted_flagged": 46, "acc": 95.58333333333333, "acc_flagged": 41.44144144144144, "acc_unflagged": 97.30581828604184, "acc_shifted": 94.19167473378509, "acc_shifted_resync": 82.38141335914811}
+[qwen_lm lm_freq_fresh_r1_s2024      78s] fresh CRDf: {"n": 3600, "flagged": 148, "cls": [2387, 1143, 70], "shifted_flagged": 85, "acc": 92.77777777777779, "acc_flagged": 26.351351351351347, "acc_unflagged": 95.62572421784473, "acc_shifted": 90.4636920384952, "acc_shifted_resync": 75.94050743657043}
+[qwen_lm lm_freq_fresh_r1_s2024      78s] fresh -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/manysig/fresh_B_s2024_r1.npz
+[qwen_lm lm_freq_fresh_r1_s2024      78s] DONE
+== 2026年 11月 23日 星期一 18:50:41 CST B ManySig s2024 r2
+[qwen_lm lm_freq_sft_selacc_r2_s2024       0s] train rx [0, 1, 2, 3, 4, 5, 9, 10, 11]
+  test rx [6, 7, 8]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_sft_selacc_r2_s2024       0s] units all: rxA [0, 3, 4, 5, 10, 11] rxB [1, 2, 9]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_sft_selacc_r2_s2024       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_sft_selacc_r2_s2024       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_sft_selacc_r2_s2024       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5136.43it/s]
+[qwen_lm lm_freq_sft_selacc_r2_s2024       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_sft_selacc_r2_s2024      21s] base (untrained) seen_same: n 4000 acc 15.83 free 14.69 loss 1.188
+[qwen_lm lm_freq_sft_selacc_r2_s2024      27s] base (untrained) CR: n 4000 acc 16.58 free 16.06 loss 1.175
+[qwen_lm lm_freq_sft_selacc_r2_s2024      34s]   step 1 loss 1.1555 7.29 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024      35s]   step 2 loss 1.1315 4.07 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024      36s]   step 3 loss 1.0943 3.00 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024      95s] ep 1 train 0.9048 / 24.84%  val 0.6179 / 56.36% (free 56.36)  lr 3.00e-05  67s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2024     131s]   step 100 loss 0.3333 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     153s] ep 2 train 0.2917 / 78.37%  val 0.7749 / 54.85% (free 54.85)  lr 6.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     211s] ep 3 train 0.1525 / 89.64%  val 0.1639 / 91.70% (free 91.70)  lr 9.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2024     228s]   step 200 loss 0.0917 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     268s] ep 4 train 0.0945 / 94.10%  val 0.1562 / 89.78% (free 89.78)  lr 1.00e-04  57s  mem 14.3 GB  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2024     321s]   step 300 loss 0.0857 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     326s] ep 5 train 0.0857 / 94.23%  val 0.0856 / 94.48% (free 94.48)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2024     384s] ep 6 train 0.0537 / 96.63%  val 0.0881 / 95.37% (free 95.37)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r2_s2024     419s]   step 400 loss 0.0458 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     442s] ep 7 train 0.0414 / 97.69%  val 0.0578 / 97.16% (free 97.16)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2024     499s] ep 8 train 0.0277 / 98.40%  val 0.0930 / 96.08% (free 96.08)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     516s]   step 500 loss 0.0162 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     556s] ep 9 train 0.0181 / 98.99%  val 0.0641 / 97.16% (free 97.16)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     608s]   step 600 loss 0.0199 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     613s] ep 10 train 0.0199 / 98.81%  val 0.0733 / 96.36% (free 96.36)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     671s] ep 11 train 0.0138 / 99.26%  val 0.0516 / 97.35% (free 97.35)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2024     706s]   step 700 loss 0.0142 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     728s] ep 12 train 0.0146 / 99.39%  val 0.0590 / 97.31% (free 97.31)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     786s] ep 13 train 0.0172 / 99.10%  val 0.0902 / 96.30% (free 96.30)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     803s]   step 800 loss 0.0130 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     843s] ep 14 train 0.0113 / 99.46%  val 0.0743 / 97.35% (free 97.35)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     895s]   step 900 loss 0.0074 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     900s] ep 15 train 0.0074 / 99.54%  val 0.1004 / 96.39% (free 96.39)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     957s] ep 16 train 0.0052 / 99.78%  val 0.0749 / 97.35% (free 97.35)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024     992s]   step 1000 loss 0.0046 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1014s] ep 17 train 0.0061 / 99.67%  val 0.0723 / 97.19% (free 97.19)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1072s] ep 18 train 0.0007 / 99.97%  val 0.0748 / 97.38% (free 97.38)  lr 1.00e-05  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1089s]   step 1100 loss 0.0002 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1129s] ep 19 train 0.0002 / 99.99%  val 0.0759 / 97.31% (free 97.31)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1181s]   step 1200 loss 0.0001 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1186s] ep 20 train 0.0001 / 100.00%  val 0.0776 / 97.28% (free 97.28)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1243s] ep 21 train 0.0001 / 100.00%  val 0.0791 / 97.28% (free 97.28)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1278s]   step 1300 loss 0.0001 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1300s] ep 22 train 0.0001 / 100.00%  val 0.0805 / 97.28% (free 97.28)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1357s] ep 23 train 0.0000 / 100.00%  val 0.0815 / 97.28% (free 97.28)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1375s]   step 1400 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1414s] ep 24 train 0.0000 / 100.00%  val 0.0816 / 97.28% (free 97.28)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1467s]   step 1500 loss 0.0000 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1472s] ep 25 train 0.0000 / 100.00%  val 0.0817 / 97.28% (free 97.28)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1529s] ep 26 train 0.0000 / 100.00%  val 0.0817 / 97.28% (free 97.28)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1564s]   step 1600 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1586s] ep 27 train 0.0000 / 100.00%  val 0.0820 / 97.28% (free 97.28)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1643s] ep 28 train 0.0000 / 100.00%  val 0.0821 / 97.28% (free 97.28)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1643s] stop at epoch 28 (early stopping), best 97.3765 at epoch 18
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1676s] eval loss-best (epoch 11) seen_same 97.35(free 97.35) seen_d34 95.81(free 95.81) CR 93.53(free 93.53) CRD 94.22(free 94.22)
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1708s] eval best (epoch 18, select acc) seen_same 97.38(free 97.38) seen_d34 95.96(free 95.96) CR 96.47(free 96.47) CRD 95.81(free 95.81)
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1709s] saved best (epoch 18) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r2_s2024.pt (bf16)
+[qwen_lm lm_freq_sft_selacc_r2_s2024    1709s] DONE
+== 2026年 11月 23日 星期一 19:19:13 CST B ManySig fresh s2024 r2
+[qwen_lm lm_freq_fresh_r2_s2024       0s] train rx [0, 1, 2, 3, 4, 5, 9, 10, 11]
+  test rx [6, 7, 8]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_fresh_r2_s2024       0s] units all: rxA [0, 3, 4, 5, 10, 11] rxB [1, 2, 9]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_fresh_r2_s2024       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_fresh_r2_s2024       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_fresh_r2_s2024       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5030.77it/s]
+[qwen_lm lm_freq_fresh_r2_s2024       3s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r2_s2024.pt (epoch 18)
+[qwen_lm lm_freq_fresh_r2_s2024       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[qwen_lm lm_freq_fresh_r2_s2024       3s] fresh: modules {'fresh_data': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/fresh_data2.py', '0cfac08b72fe3ca0854f62295fe744ef'], 'resync_eval': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/resync_eval.py', 'c4523e8f5119a8552f63e26926eb55f7'], 'diag_fan_errors': '/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/diag_fan_errors.py'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_fresh_r2_s2024      21s] fresh check seen_same: acc 97.3765 (json 97.37654320987654)
+[qwen_lm lm_freq_fresh_r2_s2024      38s] fresh check seen_d34: acc 95.9630 (json 95.96296296296296)
+[qwen_lm lm_freq_fresh_r2_s2024      44s] fresh check CR: acc 96.4722 (json 96.47222222222223)
+[qwen_lm lm_freq_fresh_r2_s2024      50s] fresh check CRD: acc 95.8056 (json 95.80555555555556)
+[qwen_lm lm_freq_fresh_r2_s2024      50s] fresh: loader replica bit-identical on 12 test units; protocol packets 7200, fresh packets 7200 (no repeats)
+[qwen_lm lm_freq_fresh_r2_s2024      52s] fresh seen_same: {"n": 3240, "flagged": 114, "cls": [2240, 940, 60], "shifted_flagged": 53, "acc": 97.37654320987654, "acc_flagged": 46.49122807017544, "acc_unflagged": 99.23224568138195, "acc_shifted": 95.85106382978724, "acc_shifted_resync": 80.42553191489363}
+[qwen_lm lm_freq_fresh_r2_s2024      57s] fresh seen_d34: {"n": 10800, "flagged": 378, "cls": [7526, 3103, 171], "shifted_flagged": 213, "acc": 95.96296296296296, "acc_flagged": 53.17460317460318, "acc_unflagged": 97.5148723853387, "acc_shifted": 94.1669352239768, "acc_shifted_resync": 76.60328714147599}
+[qwen_lm lm_freq_fresh_r2_s2024      59s] fresh CR: {"n": 3600, "flagged": 36, "cls": [2793, 780, 27], "shifted_flagged": 9, "acc": 96.47222222222223, "acc_flagged": 19.444444444444446, "acc_unflagged": 97.25028058361391, "acc_shifted": 97.82051282051282, "acc_shifted_resync": 85.76923076923076}
+[qwen_lm lm_freq_fresh_r2_s2024      60s] fresh CRD: {"n": 3600, "flagged": 12, "cls": [2791, 804, 5], "shifted_flagged": 7, "acc": 95.80555555555556, "acc_flagged": 41.66666666666667, "acc_unflagged": 95.9866220735786, "acc_shifted": 97.76119402985076, "acc_shifted_resync": 80.84577114427861}
+[qwen_lm lm_freq_fresh_r2_s2024      67s] fresh CRf: {"n": 3600, "flagged": 13, "cls": [2832, 761, 7], "shifted_flagged": 6, "acc": 96.80555555555556, "acc_flagged": 46.15384615384615, "acc_unflagged": 96.98912740451631, "acc_shifted": 97.89750328515112, "acc_shifted_resync": 82.78580814717476}
+[qwen_lm lm_freq_fresh_r2_s2024      75s] fresh CRDf: {"n": 3600, "flagged": 17, "cls": [2779, 815, 6], "shifted_flagged": 11, "acc": 95.86111111111111, "acc_flagged": 47.05882352941176, "acc_unflagged": 96.09265978230533, "acc_shifted": 97.17791411042946, "acc_shifted_resync": 81.59509202453987}
+[qwen_lm lm_freq_fresh_r2_s2024      75s] fresh -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/manysig/fresh_B_s2024_r2.npz
+[qwen_lm lm_freq_fresh_r2_s2024      75s] DONE
+== 2026年 11月 23日 星期一 19:20:30 CST B ManySig s2024 r3
+[qwen_lm lm_freq_sft_selacc_r3_s2024       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  test rx [9, 10, 11]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_sft_selacc_r3_s2024       0s] units all: rxA [0, 2, 3, 4, 5, 6, 7] rxB [1, 8]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_sft_selacc_r3_s2024       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_sft_selacc_r3_s2024       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_sft_selacc_r3_s2024       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5155.36it/s]
+[qwen_lm lm_freq_sft_selacc_r3_s2024       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_sft_selacc_r3_s2024      21s] base (untrained) seen_same: n 4000 acc 15.93 free 15.06 loss 1.184
+[qwen_lm lm_freq_sft_selacc_r3_s2024      27s] base (untrained) CR: n 4000 acc 16.72 free 15.31 loss 1.188
+[qwen_lm lm_freq_sft_selacc_r3_s2024      34s]   step 1 loss 1.1507 7.30 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024      35s]   step 2 loss 1.1265 4.07 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024      36s]   step 3 loss 1.0887 3.01 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024      95s] ep 1 train 0.7857 / 32.55%  val 0.4843 / 63.12% (free 63.12)  lr 3.00e-05  67s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2024     131s]   step 100 loss 0.2424 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     154s] ep 2 train 0.2136 / 84.72%  val 0.0993 / 93.12% (free 93.12)  lr 6.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2024     211s] ep 3 train 0.1145 / 92.79%  val 0.0984 / 93.70% (free 93.70)  lr 9.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2024     229s]   step 200 loss 0.0948 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     269s] ep 4 train 0.0908 / 94.59%  val 0.1017 / 94.44% (free 94.44)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r3_s2024     321s]   step 300 loss 0.0595 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     327s] ep 5 train 0.0595 / 96.52%  val 0.0761 / 96.39% (free 96.39)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2024     384s] ep 6 train 0.0356 / 98.06%  val 0.0431 / 97.19% (free 97.19)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2024     420s]   step 400 loss 0.0194 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     442s] ep 7 train 0.0233 / 98.56%  val 0.0546 / 96.23% (free 96.23)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     499s] ep 8 train 0.0241 / 98.53%  val 0.0513 / 96.98% (free 96.98)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     516s]   step 500 loss 0.0110 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     556s] ep 9 train 0.0215 / 98.84%  val 0.0613 / 96.33% (free 96.33)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     608s]   step 600 loss 0.0210 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     613s] ep 10 train 0.0210 / 98.82%  val 0.0466 / 98.24% (free 98.24)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r3_s2024     671s] ep 11 train 0.0108 / 99.35%  val 0.0373 / 98.30% (free 98.30)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2024     706s]   step 700 loss 0.0051 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     728s] ep 12 train 0.0053 / 99.74%  val 0.0435 / 98.06% (free 98.06)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     785s] ep 13 train 0.0031 / 99.83%  val 0.0480 / 98.46% (free 98.46)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r3_s2024     803s]   step 800 loss 0.0026 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     843s] ep 14 train 0.0045 / 99.71%  val 0.0438 / 98.49% (free 98.49)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r3_s2024     895s]   step 900 loss 0.0071 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     900s] ep 15 train 0.0071 / 99.68%  val 0.0621 / 98.02% (free 98.02)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     957s] ep 16 train 0.0084 / 99.55%  val 0.0461 / 98.33% (free 98.33)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024     992s]   step 1000 loss 0.0027 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1014s] ep 17 train 0.0024 / 99.85%  val 0.0549 / 98.21% (free 98.21)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1071s] ep 18 train 0.0003 / 99.99%  val 0.0542 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1089s]   step 1100 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1128s] ep 19 train 0.0000 / 100.00%  val 0.0542 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1180s]   step 1200 loss 0.0000 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1185s] ep 20 train 0.0000 / 100.00%  val 0.0545 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1243s] ep 21 train 0.0000 / 100.00%  val 0.0545 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1278s]   step 1300 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1300s] ep 22 train 0.0000 / 100.00%  val 0.0547 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1357s] ep 23 train 0.0000 / 100.00%  val 0.0547 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1374s]   step 1400 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1414s] ep 24 train 0.0000 / 100.00%  val 0.0548 / 98.27% (free 98.27)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1414s] stop at epoch 24 (early stopping), best 98.4877 at epoch 14
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1447s] eval loss-best (epoch 11) seen_same 98.33(free 98.33) seen_d34 97.14(free 97.14) CR 92.81(free 92.81) CRD 93.36(free 93.36)
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1479s] eval best (epoch 14, select acc) seen_same 98.49(free 98.49) seen_d34 96.76(free 96.76) CR 94.08(free 94.08) CRD 93.83(free 93.83)
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1480s] saved best (epoch 14) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r3_s2024.pt (bf16)
+[qwen_lm lm_freq_sft_selacc_r3_s2024    1480s] DONE
+== 2026年 11月 23日 星期一 19:45:13 CST B ManySig fresh s2024 r3
+[qwen_lm lm_freq_fresh_r3_s2024       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  test rx [9, 10, 11]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_fresh_r3_s2024       0s] units all: rxA [0, 2, 3, 4, 5, 6, 7] rxB [1, 8]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_fresh_r3_s2024       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_fresh_r3_s2024       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_fresh_r3_s2024       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4988.52it/s]
+[qwen_lm lm_freq_fresh_r3_s2024       3s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r3_s2024.pt (epoch 14)
+[qwen_lm lm_freq_fresh_r3_s2024       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[qwen_lm lm_freq_fresh_r3_s2024       3s] fresh: modules {'fresh_data': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/fresh_data2.py', '0cfac08b72fe3ca0854f62295fe744ef'], 'resync_eval': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/resync_eval.py', 'c4523e8f5119a8552f63e26926eb55f7'], 'diag_fan_errors': '/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/diag_fan_errors.py'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_fresh_r3_s2024      21s] fresh check seen_same: acc 98.4877 (json 98.48765432098764)
+[qwen_lm lm_freq_fresh_r3_s2024      38s] fresh check seen_d34: acc 96.7593 (json 96.75925925925925)
+[qwen_lm lm_freq_fresh_r3_s2024      44s] fresh check CR: acc 94.0833 (json 94.08333333333333)
+[qwen_lm lm_freq_fresh_r3_s2024      49s] fresh check CRD: acc 93.8333 (json 93.83333333333333)
+[qwen_lm lm_freq_fresh_r3_s2024      50s] fresh: loader replica bit-identical on 12 test units; protocol packets 7200, fresh packets 7200 (no repeats)
+[qwen_lm lm_freq_fresh_r3_s2024      54s] fresh seen_same: {"n": 3240, "flagged": 51, "cls": [2371, 841, 28], "shifted_flagged": 23, "acc": 98.48765432098764, "acc_flagged": 41.17647058823529, "acc_unflagged": 99.40420194418313, "acc_shifted": 97.02734839476813, "acc_shifted_resync": 68.96551724137932}
+[qwen_lm lm_freq_fresh_r3_s2024      59s] fresh seen_d34: {"n": 10800, "flagged": 236, "cls": [7947, 2738, 115], "shifted_flagged": 126, "acc": 96.75925925925925, "acc_flagged": 37.28813559322034, "acc_unflagged": 98.08784551306323, "acc_shifted": 94.48502556610666, "acc_shifted_resync": 65.70489408327246}
+[qwen_lm lm_freq_fresh_r3_s2024      61s] fresh CR: {"n": 3600, "flagged": 217, "cls": [2358, 1135, 107], "shifted_flagged": 107, "acc": 94.08333333333333, "acc_flagged": 35.02304147465438, "acc_unflagged": 97.87171149866982, "acc_shifted": 90.9251101321586, "acc_shifted_resync": 66.69603524229075}
+[qwen_lm lm_freq_fresh_r3_s2024      63s] fresh CRD: {"n": 3600, "flagged": 154, "cls": [2370, 1169, 61], "shifted_flagged": 94, "acc": 93.83333333333333, "acc_flagged": 31.818181818181817, "acc_unflagged": 96.60475914103309, "acc_shifted": 91.27459366980325, "acc_shifted_resync": 61.1633875106929}
+[qwen_lm lm_freq_fresh_r3_s2024      71s] fresh CRf: {"n": 3600, "flagged": 221, "cls": [2405, 1095, 100], "shifted_flagged": 106, "acc": 93.61111111111111, "acc_flagged": 34.38914027149321, "acc_unflagged": 97.48446285883398, "acc_shifted": 91.5068493150685, "acc_shifted_resync": 65.75342465753424}
+[qwen_lm lm_freq_fresh_r3_s2024      79s] fresh CRDf: {"n": 3600, "flagged": 174, "cls": [2360, 1170, 70], "shifted_flagged": 107, "acc": 93.55555555555556, "acc_flagged": 25.862068965517242, "acc_unflagged": 96.99357851722125, "acc_shifted": 89.57264957264958, "acc_shifted_resync": 63.24786324786324}
+[qwen_lm lm_freq_fresh_r3_s2024      79s] fresh -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/manysig/fresh_B_s2024_r3.npz
+[qwen_lm lm_freq_fresh_r3_s2024      79s] DONE
+== exp 21 ManySig seed 2024 (P = ManySig P seed 2023: +3 columns not judged): 4-fold mean accuracy (folds [0, 1, 2, 3]); readings: X = plain, +2 = read twice (shifted), +3 = x P on flagged, +2+3 = FSR
+  CR    B: 94.35 / 94.49 / 94.45 / 94.53  fan: 92.17 / 91.22 / 92.25 / 91.19  ibrff: 93.95 / 93.81 / 93.89 / 93.60  wavemlp: 92.35 / 90.63 / 92.30 / 90.50  asknet: 94.69 / 94.89 / 94.59 / 94.69
+  CRD   B: 92.89 / 92.86 / 92.94 / 92.93  fan: 91.05 / 89.49 / 90.90 / 89.41  ibrff: 94.48 / 94.06 / 94.33 / 93.89  wavemlp: 90.22 / 88.33 / 89.97 / 88.25  asknet: 93.49 / 93.40 / 93.19 / 93.12
+== 2026年 11月 23日 星期一 19:46:38 CST B ManySig s2025 r0
+[qwen_lm lm_freq_sft_selacc_r0_s2025       0s] train rx [3, 4, 5, 6, 7, 8, 9, 10, 11]
+  test rx [0, 1, 2]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_sft_selacc_r0_s2025       0s] units all: rxA [3, 4, 6, 7, 8, 11] rxB [5, 9, 10]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_sft_selacc_r0_s2025       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_sft_selacc_r0_s2025       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_sft_selacc_r0_s2025       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5388.87it/s]
+[qwen_lm lm_freq_sft_selacc_r0_s2025       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_sft_selacc_r0_s2025      21s] base (untrained) seen_same: n 4000 acc 15.86 free 9.44 loss 1.534
+[qwen_lm lm_freq_sft_selacc_r0_s2025      27s] base (untrained) CR: n 4000 acc 16.64 free 9.36 loss 1.533
+[qwen_lm lm_freq_sft_selacc_r0_s2025      34s]   step 1 loss 1.5384 7.27 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025      35s]   step 2 loss 1.4821 4.05 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025      36s]   step 3 loss 1.3714 3.00 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025      95s] ep 1 train 0.9361 / 20.86%  val 0.9892 / 19.48% (free 19.48)  lr 3.00e-05  67s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2025     131s]   step 100 loss 0.5620 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     154s] ep 2 train 0.5183 / 56.90%  val 0.3033 / 76.98% (free 76.98)  lr 6.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2025     212s] ep 3 train 0.2381 / 83.24%  val 0.1778 / 89.75% (free 89.75)  lr 9.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2025     229s]   step 200 loss 0.1522 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     270s] ep 4 train 0.1349 / 91.98%  val 0.0825 / 94.78% (free 94.78)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2025     322s]   step 300 loss 0.0873 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     327s] ep 5 train 0.0873 / 95.62%  val 0.1210 / 94.17% (free 94.17)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     385s] ep 6 train 0.0667 / 96.31%  val 0.0499 / 97.10% (free 97.10)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2025     420s]   step 400 loss 0.0401 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     442s] ep 7 train 0.0427 / 97.65%  val 0.0649 / 96.30% (free 96.30)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     499s] ep 8 train 0.0351 / 98.21%  val 0.0609 / 97.41% (free 97.41)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r0_s2025     517s]   step 500 loss 0.0252 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     558s] ep 9 train 0.0293 / 98.43%  val 0.0445 / 97.87% (free 97.87)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2025     610s]   step 600 loss 0.0240 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     615s] ep 10 train 0.0240 / 98.78%  val 0.0670 / 96.67% (free 96.67)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     672s] ep 11 train 0.0213 / 98.76%  val 0.0872 / 96.64% (free 96.64)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     707s]   step 700 loss 0.0218 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     729s] ep 12 train 0.0184 / 99.05%  val 0.0641 / 97.53% (free 97.53)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     786s] ep 13 train 0.0114 / 99.46%  val 0.0723 / 97.81% (free 97.81)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     804s]   step 800 loss 0.0102 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     843s] ep 14 train 0.0100 / 99.54%  val 0.0528 / 97.78% (free 97.78)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     895s]   step 900 loss 0.0121 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     900s] ep 15 train 0.0121 / 99.48%  val 0.0596 / 97.19% (free 97.19)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025     959s] ep 16 train 0.0027 / 99.85%  val 0.0425 / 97.96% (free 97.96)  lr 1.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r0_s2025     994s]   step 1000 loss 0.0009 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1016s] ep 17 train 0.0008 / 99.96%  val 0.0440 / 97.96% (free 97.96)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1073s] ep 18 train 0.0005 / 99.96%  val 0.0455 / 97.96% (free 97.96)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1091s]   step 1100 loss 0.0002 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1131s] ep 19 train 0.0005 / 99.97%  val 0.0445 / 98.06% (free 98.06)  lr 1.00e-05  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1183s]   step 1200 loss 0.0003 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1188s] ep 20 train 0.0003 / 99.99%  val 0.0455 / 98.02% (free 98.02)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1245s] ep 21 train 0.0002 / 99.99%  val 0.0463 / 98.02% (free 98.02)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1280s]   step 1300 loss 0.0002 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1302s] ep 22 train 0.0002 / 99.99%  val 0.0470 / 98.06% (free 98.06)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1359s] ep 23 train 0.0001 / 100.00%  val 0.0470 / 98.06% (free 98.06)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1377s]   step 1400 loss 0.0002 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1416s] ep 24 train 0.0001 / 100.00%  val 0.0472 / 98.06% (free 98.06)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1469s]   step 1500 loss 0.0001 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1474s] ep 25 train 0.0001 / 100.00%  val 0.0473 / 98.06% (free 98.06)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1531s] ep 26 train 0.0001 / 100.00%  val 0.0473 / 98.06% (free 98.06)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1566s]   step 1600 loss 0.0002 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1588s] ep 27 train 0.0001 / 100.00%  val 0.0473 / 98.06% (free 98.06)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1645s] ep 28 train 0.0001 / 100.00%  val 0.0474 / 98.06% (free 98.06)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1663s]   step 1700 loss 0.0002 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1702s] ep 29 train 0.0001 / 100.00%  val 0.0474 / 98.06% (free 98.06)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1702s] stop at epoch 29 (early stopping), best 98.0556 at epoch 19
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1735s] eval loss-best (epoch 16) seen_same 97.96(free 97.96) seen_d34 96.38(free 96.38) CR 91.39(free 91.39) CRD 88.75(free 88.75)
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1768s] eval best (epoch 19, select acc) seen_same 98.02(free 98.02) seen_d34 96.40(free 96.40) CR 91.97(free 91.97) CRD 89.94(free 89.94)
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1768s] saved best (epoch 19) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r0_s2025.pt (bf16)
+[qwen_lm lm_freq_sft_selacc_r0_s2025    1768s] DONE
+== 2026年 11月 23日 星期一 20:16:09 CST B ManySig fresh s2025 r0
+[qwen_lm lm_freq_fresh_r0_s2025       0s] train rx [3, 4, 5, 6, 7, 8, 9, 10, 11]
+  test rx [0, 1, 2]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_fresh_r0_s2025       0s] units all: rxA [3, 4, 6, 7, 8, 11] rxB [5, 9, 10]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_fresh_r0_s2025       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_fresh_r0_s2025       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_fresh_r0_s2025       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5156.42it/s]
+[qwen_lm lm_freq_fresh_r0_s2025       3s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r0_s2025.pt (epoch 19)
+[qwen_lm lm_freq_fresh_r0_s2025       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[qwen_lm lm_freq_fresh_r0_s2025       3s] fresh: modules {'fresh_data': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/fresh_data2.py', '0cfac08b72fe3ca0854f62295fe744ef'], 'resync_eval': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/resync_eval.py', 'c4523e8f5119a8552f63e26926eb55f7'], 'diag_fan_errors': '/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/diag_fan_errors.py'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_fresh_r0_s2025      21s] fresh check seen_same: acc 98.0556 (json 98.0246913580247)
+[qwen_lm lm_freq_fresh_r0_s2025      38s] fresh check seen_d34: acc 96.3981 (json 96.39814814814814)
+[qwen_lm lm_freq_fresh_r0_s2025      44s] fresh check CR: acc 91.9722 (json 91.97222222222223)
+[qwen_lm lm_freq_fresh_r0_s2025      49s] fresh check CRD: acc 89.9444 (json 89.94444444444444)
+[qwen_lm lm_freq_fresh_r0_s2025      50s] fresh: loader replica bit-identical on 12 test units; protocol packets 7200, fresh packets 7200 (no repeats)
+[qwen_lm lm_freq_fresh_r0_s2025      54s] fresh seen_same: {"n": 3240, "flagged": 96, "cls": [2311, 877, 52], "shifted_flagged": 41, "acc": 98.05555555555556, "acc_flagged": 58.333333333333336, "acc_unflagged": 99.26844783715013, "acc_shifted": 97.37742303306727, "acc_shifted_resync": 92.24629418472064}
+[qwen_lm lm_freq_fresh_r0_s2025      59s] fresh seen_d34: {"n": 10800, "flagged": 341, "cls": [7553, 3092, 155], "shifted_flagged": 192, "acc": 96.39814814814814, "acc_flagged": 47.50733137829912, "acc_unflagged": 97.99215986231954, "acc_shifted": 93.75808538163001, "acc_shifted_resync": 86.80465717981889}
+[qwen_lm lm_freq_fresh_r0_s2025      61s] fresh CR: {"n": 3600, "flagged": 54, "cls": [2719, 865, 16], "shifted_flagged": 38, "acc": 91.97222222222223, "acc_flagged": 33.33333333333333, "acc_unflagged": 92.86520022560632, "acc_shifted": 88.67052023121387, "acc_shifted_resync": 64.39306358381502}
+[qwen_lm lm_freq_fresh_r0_s2025      63s] fresh CRD: {"n": 3600, "flagged": 49, "cls": [2764, 815, 21], "shifted_flagged": 28, "acc": 89.94444444444444, "acc_flagged": 46.93877551020408, "acc_unflagged": 90.53787665446353, "acc_shifted": 91.77914110429448, "acc_shifted_resync": 56.07361963190184}
+[qwen_lm lm_freq_fresh_r0_s2025      70s] fresh CRf: {"n": 3600, "flagged": 43, "cls": [2773, 806, 21], "shifted_flagged": 23, "acc": 93.0, "acc_flagged": 27.906976744186046, "acc_unflagged": 93.7868990722519, "acc_shifted": 91.93548387096774, "acc_shifted_resync": 63.27543424317618}
+[qwen_lm lm_freq_fresh_r0_s2025      77s] fresh CRDf: {"n": 3600, "flagged": 56, "cls": [2747, 828, 25], "shifted_flagged": 32, "acc": 89.86111111111111, "acc_flagged": 35.714285714285715, "acc_unflagged": 90.71670428893906, "acc_shifted": 88.40579710144928, "acc_shifted_resync": 62.19806763285024}
+[qwen_lm lm_freq_fresh_r0_s2025      77s] fresh -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/manysig/fresh_B_s2025_r0.npz
+[qwen_lm lm_freq_fresh_r0_s2025      77s] DONE
+== 2026年 11月 23日 星期一 20:17:29 CST B ManySig s2025 r1
+[qwen_lm lm_freq_sft_selacc_r1_s2025       0s] train rx [0, 1, 2, 6, 7, 8, 9, 10, 11]
+  test rx [3, 4, 5]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_sft_selacc_r1_s2025       0s] units all: rxA [0, 1, 6, 7, 8, 9, 10] rxB [2, 11]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_sft_selacc_r1_s2025       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_sft_selacc_r1_s2025       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_sft_selacc_r1_s2025       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5247.62it/s]
+[qwen_lm lm_freq_sft_selacc_r1_s2025       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_sft_selacc_r1_s2025      21s] base (untrained) seen_same: n 4000 acc 15.86 free 9.10 loss 1.536
+[qwen_lm lm_freq_sft_selacc_r1_s2025      27s] base (untrained) CR: n 4000 acc 16.69 free 10.44 loss 1.528
+[qwen_lm lm_freq_sft_selacc_r1_s2025      34s]   step 1 loss 1.5434 7.29 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025      35s]   step 2 loss 1.4811 4.06 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025      36s]   step 3 loss 1.3740 3.00 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025      95s] ep 1 train 0.8459 / 27.26%  val 0.6243 / 45.28% (free 45.28)  lr 3.00e-05  67s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2025     131s]   step 100 loss 0.5280 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     154s] ep 2 train 0.5782 / 55.98%  val 0.4321 / 64.26% (free 64.26)  lr 6.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2025     212s] ep 3 train 0.2415 / 82.42%  val 0.1974 / 89.10% (free 89.10)  lr 9.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2025     229s]   step 200 loss 0.1810 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     269s] ep 4 train 0.1433 / 91.71%  val 0.1341 / 92.75% (free 92.75)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2025     322s]   step 300 loss 0.0845 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     327s] ep 5 train 0.0845 / 95.53%  val 0.0623 / 96.51% (free 96.51)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2025     385s] ep 6 train 0.0521 / 96.79%  val 0.0585 / 96.23% (free 96.23)  lr 1.00e-04  57s  mem 14.3 GB  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2025     420s]   step 400 loss 0.0411 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     443s] ep 7 train 0.0440 / 97.82%  val 0.0514 / 96.91% (free 96.91)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2025     500s] ep 8 train 0.0292 / 98.36%  val 0.0634 / 96.57% (free 96.57)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     518s]   step 500 loss 0.0208 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     557s] ep 9 train 0.0288 / 98.45%  val 0.0706 / 96.36% (free 96.36)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     609s]   step 600 loss 0.0248 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     615s] ep 10 train 0.0248 / 98.77%  val 0.0656 / 97.01% (free 97.01)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r1_s2025     672s] ep 11 train 0.0172 / 99.02%  val 0.0499 / 97.90% (free 97.90)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r1_s2025     708s]   step 700 loss 0.0126 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     730s] ep 12 train 0.0127 / 99.31%  val 0.1196 / 96.39% (free 96.39)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     787s] ep 13 train 0.0137 / 99.35%  val 0.1214 / 97.10% (free 97.10)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     804s]   step 800 loss 0.0166 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     844s] ep 14 train 0.0134 / 99.38%  val 0.0533 / 97.72% (free 97.72)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     896s]   step 900 loss 0.0075 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     901s] ep 15 train 0.0075 / 99.64%  val 0.0925 / 97.19% (free 97.19)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     958s] ep 16 train 0.0104 / 99.52%  val 0.0581 / 97.75% (free 97.75)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025     993s]   step 1000 loss 0.0038 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1015s] ep 17 train 0.0051 / 99.76%  val 0.0795 / 97.07% (free 97.07)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1073s] ep 18 train 0.0019 / 99.91%  val 0.0546 / 97.87% (free 97.87)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1090s]   step 1100 loss 0.0003 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1130s] ep 19 train 0.0002 / 99.97%  val 0.0538 / 97.93% (free 97.93)  lr 1.00e-05  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1182s]   step 1200 loss 0.0002 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1187s] ep 20 train 0.0002 / 99.99%  val 0.0546 / 97.93% (free 97.93)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1244s] ep 21 train 0.0002 / 99.99%  val 0.0550 / 97.93% (free 97.93)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1279s]   step 1300 loss 0.0002 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1301s] ep 22 train 0.0001 / 100.00%  val 0.0557 / 97.93% (free 97.93)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1359s] ep 23 train 0.0001 / 100.00%  val 0.0564 / 97.90% (free 97.90)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1376s]   step 1400 loss 0.0001 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1416s] ep 24 train 0.0001 / 100.00%  val 0.0565 / 97.90% (free 97.90)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1468s]   step 1500 loss 0.0001 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1473s] ep 25 train 0.0001 / 100.00%  val 0.0566 / 97.90% (free 97.90)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1530s] ep 26 train 0.0001 / 100.00%  val 0.0566 / 97.90% (free 97.90)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1565s]   step 1600 loss 0.0001 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1587s] ep 27 train 0.0001 / 100.00%  val 0.0568 / 97.90% (free 97.90)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1644s] ep 28 train 0.0001 / 100.00%  val 0.0568 / 97.93% (free 97.93)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1662s]   step 1700 loss 0.0001 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1701s] ep 29 train 0.0001 / 100.00%  val 0.0569 / 97.93% (free 97.93)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1701s] stop at epoch 29 (early stopping), best 97.9321 at epoch 19
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1734s] eval loss-best (epoch 11) seen_same 97.90(free 97.90) seen_d34 96.80(free 96.80) CR 89.42(free 89.42) CRD 88.53(free 88.53)
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1767s] eval best (epoch 19, select acc) seen_same 97.93(free 97.93) seen_d34 97.31(free 97.31) CR 90.83(free 90.83) CRD 90.31(free 90.31)
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1767s] saved best (epoch 19) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r1_s2025.pt (bf16)
+[qwen_lm lm_freq_sft_selacc_r1_s2025    1767s] DONE
+== 2026年 11月 23日 星期一 20:46:59 CST B ManySig fresh s2025 r1
+[qwen_lm lm_freq_fresh_r1_s2025       0s] train rx [0, 1, 2, 6, 7, 8, 9, 10, 11]
+  test rx [3, 4, 5]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_fresh_r1_s2025       0s] units all: rxA [0, 1, 6, 7, 8, 9, 10] rxB [2, 11]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_fresh_r1_s2025       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_fresh_r1_s2025       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_fresh_r1_s2025       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5256.24it/s]
+[qwen_lm lm_freq_fresh_r1_s2025       3s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r1_s2025.pt (epoch 19)
+[qwen_lm lm_freq_fresh_r1_s2025       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[qwen_lm lm_freq_fresh_r1_s2025       3s] fresh: modules {'fresh_data': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/fresh_data2.py', '0cfac08b72fe3ca0854f62295fe744ef'], 'resync_eval': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/resync_eval.py', 'c4523e8f5119a8552f63e26926eb55f7'], 'diag_fan_errors': '/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/diag_fan_errors.py'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_fresh_r1_s2025      21s] fresh check seen_same: acc 97.9321 (json 97.9320987654321)
+[qwen_lm lm_freq_fresh_r1_s2025      38s] fresh check seen_d34: acc 97.3056 (json 97.30555555555556)
+[qwen_lm lm_freq_fresh_r1_s2025      44s] fresh check CR: acc 90.8333 (json 90.83333333333333)
+[qwen_lm lm_freq_fresh_r1_s2025      49s] fresh check CRD: acc 90.3333 (json 90.30555555555554)
+[qwen_lm lm_freq_fresh_r1_s2025      50s] fresh: loader replica bit-identical on 12 test units; protocol packets 7200, fresh packets 7200 (no repeats)
+[qwen_lm lm_freq_fresh_r1_s2025      54s] fresh seen_same: {"n": 3240, "flagged": 87, "cls": [2363, 839, 38], "shifted_flagged": 46, "acc": 97.9320987654321, "acc_flagged": 45.97701149425287, "acc_unflagged": 99.36568347605456, "acc_shifted": 95.70917759237187, "acc_shifted_resync": 75.32777115613825}
+[qwen_lm lm_freq_fresh_r1_s2025      59s] fresh seen_d34: {"n": 10800, "flagged": 215, "cls": [7925, 2788, 87], "shifted_flagged": 129, "acc": 97.30555555555556, "acc_flagged": 43.25581395348837, "acc_unflagged": 98.40340103920643, "acc_shifted": 94.9426111908178, "acc_shifted_resync": 68.7948350071736}
+[qwen_lm lm_freq_fresh_r1_s2025      61s] fresh CR: {"n": 3600, "flagged": 102, "cls": [2506, 1033, 61], "shifted_flagged": 41, "acc": 90.83333333333333, "acc_flagged": 30.392156862745097, "acc_unflagged": 92.59576901086335, "acc_shifted": 90.70667957405615, "acc_shifted_resync": 64.47241045498548}
+[qwen_lm lm_freq_fresh_r1_s2025      63s] fresh CRD: {"n": 3600, "flagged": 175, "cls": [2392, 1119, 89], "shifted_flagged": 91, "acc": 90.33333333333333, "acc_flagged": 32.0, "acc_unflagged": 93.31386861313868, "acc_shifted": 89.45487042001787, "acc_shifted_resync": 62.019660411081325}
+[qwen_lm lm_freq_fresh_r1_s2025      70s] fresh CRf: {"n": 3600, "flagged": 111, "cls": [2500, 1033, 67], "shifted_flagged": 46, "acc": 91.36111111111111, "acc_flagged": 35.13513513513514, "acc_unflagged": 93.14989968472341, "acc_shifted": 92.25556631171345, "acc_shifted_resync": 66.89254598257503}
+[qwen_lm lm_freq_fresh_r1_s2025      78s] fresh CRDf: {"n": 3600, "flagged": 148, "cls": [2387, 1143, 70], "shifted_flagged": 85, "acc": 91.0, "acc_flagged": 22.972972972972975, "acc_unflagged": 93.91657010428737, "acc_shifted": 90.4636920384952, "acc_shifted_resync": 64.2169728783902}
+[qwen_lm lm_freq_fresh_r1_s2025      78s] fresh -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/manysig/fresh_B_s2025_r1.npz
+[qwen_lm lm_freq_fresh_r1_s2025      78s] DONE
+== 2026年 11月 23日 星期一 20:48:19 CST B ManySig s2025 r2
+[qwen_lm lm_freq_sft_selacc_r2_s2025       0s] train rx [0, 1, 2, 3, 4, 5, 9, 10, 11]
+  test rx [6, 7, 8]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_sft_selacc_r2_s2025       0s] units all: rxA [0, 1, 2, 3, 9, 10] rxB [4, 5, 11]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_sft_selacc_r2_s2025       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_sft_selacc_r2_s2025       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_sft_selacc_r2_s2025       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5120.10it/s]
+[qwen_lm lm_freq_sft_selacc_r2_s2025       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_sft_selacc_r2_s2025      21s] base (untrained) seen_same: n 4000 acc 15.86 free 9.57 loss 1.540
+[qwen_lm lm_freq_sft_selacc_r2_s2025      27s] base (untrained) CR: n 4000 acc 16.67 free 9.03 loss 1.516
+[qwen_lm lm_freq_sft_selacc_r2_s2025      34s]   step 1 loss 1.5721 7.29 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025      35s]   step 2 loss 1.4898 4.07 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025      36s]   step 3 loss 1.3819 3.00 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025      95s] ep 1 train 0.9106 / 21.20%  val 0.7923 / 31.64% (free 31.64)  lr 3.00e-05  67s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2025     131s]   step 100 loss 0.5257 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     154s] ep 2 train 0.4615 / 61.04%  val 0.5662 / 45.93% (free 45.93)  lr 6.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2025     211s] ep 3 train 0.2378 / 83.29%  val 0.1630 / 89.07% (free 89.07)  lr 9.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2025     229s]   step 200 loss 0.1223 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     269s] ep 4 train 0.1450 / 91.22%  val 0.1617 / 91.08% (free 91.08)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2025     322s]   step 300 loss 0.0872 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     328s] ep 5 train 0.0872 / 94.81%  val 0.0972 / 94.20% (free 94.20)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2025     385s] ep 6 train 0.0709 / 96.39%  val 0.1962 / 89.63% (free 89.63)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     420s]   step 400 loss 0.0583 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     443s] ep 7 train 0.0533 / 97.02%  val 0.0749 / 96.39% (free 96.39)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2025     500s] ep 8 train 0.0389 / 97.88%  val 0.1069 / 94.91% (free 94.91)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     518s]   step 500 loss 0.0329 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     558s] ep 9 train 0.0276 / 98.64%  val 0.0517 / 97.22% (free 97.22)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r2_s2025     610s]   step 600 loss 0.0150 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     615s] ep 10 train 0.0150 / 99.11%  val 0.0687 / 96.30% (free 96.30)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     672s] ep 11 train 0.0173 / 98.99%  val 0.0766 / 97.10% (free 97.10)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     708s]   step 700 loss 0.0120 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     730s] ep 12 train 0.0139 / 99.31%  val 0.1075 / 96.54% (free 96.54)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     787s] ep 13 train 0.0146 / 99.22%  val 0.0909 / 96.73% (free 96.73)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     804s]   step 800 loss 0.0106 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     844s] ep 14 train 0.0096 / 99.47%  val 0.0808 / 97.22% (free 97.22)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     896s]   step 900 loss 0.0081 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025     902s] ep 15 train 0.0081 / 99.55%  val 0.0631 / 97.38% (free 97.38)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r2_s2025     959s] ep 16 train 0.0058 / 99.72%  val 0.0546 / 97.78% (free 97.78)  lr 1.00e-05  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r2_s2025     995s]   step 1000 loss 0.0012 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1017s] ep 17 train 0.0011 / 99.96%  val 0.0551 / 97.87% (free 97.87)  lr 1.00e-05  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1074s] ep 18 train 0.0007 / 99.99%  val 0.0569 / 97.87% (free 97.87)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1092s]   step 1100 loss 0.0015 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1131s] ep 19 train 0.0006 / 99.99%  val 0.0586 / 97.87% (free 97.87)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1183s]   step 1200 loss 0.0004 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1188s] ep 20 train 0.0004 / 99.99%  val 0.0604 / 97.78% (free 97.78)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1245s] ep 21 train 0.0003 / 99.99%  val 0.0611 / 97.84% (free 97.84)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1281s]   step 1300 loss 0.0001 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1302s] ep 22 train 0.0001 / 100.00%  val 0.0611 / 97.84% (free 97.84)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1360s] ep 23 train 0.0001 / 100.00%  val 0.0613 / 97.84% (free 97.84)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1377s]   step 1400 loss 0.0001 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1417s] ep 24 train 0.0001 / 100.00%  val 0.0614 / 97.84% (free 97.84)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1469s]   step 1500 loss 0.0001 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1474s] ep 25 train 0.0001 / 100.00%  val 0.0614 / 97.84% (free 97.84)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1531s] ep 26 train 0.0001 / 100.00%  val 0.0616 / 97.81% (free 97.81)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1566s]   step 1600 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1588s] ep 27 train 0.0000 / 100.00%  val 0.0617 / 97.81% (free 97.81)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1588s] stop at epoch 27 (early stopping), best 97.8704 at epoch 17
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1621s] eval loss-best (epoch 9) seen_same 97.22(free 97.22) seen_d34 95.97(free 95.97) CR 94.83(free 94.83) CRD 93.50(free 93.50)
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1653s] eval best (epoch 17, select acc) seen_same 97.90(free 97.90) seen_d34 96.85(free 96.85) CR 98.11(free 98.11) CRD 97.28(free 97.28)
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1654s] saved best (epoch 17) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r2_s2025.pt (bf16)
+[qwen_lm lm_freq_sft_selacc_r2_s2025    1654s] DONE
+== 2026年 11月 23日 星期一 21:15:56 CST B ManySig fresh s2025 r2
+[qwen_lm lm_freq_fresh_r2_s2025       0s] train rx [0, 1, 2, 3, 4, 5, 9, 10, 11]
+  test rx [6, 7, 8]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_fresh_r2_s2025       0s] units all: rxA [0, 1, 2, 3, 9, 10] rxB [4, 5, 11]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_fresh_r2_s2025       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_fresh_r2_s2025       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_fresh_r2_s2025       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5100.42it/s]
+[qwen_lm lm_freq_fresh_r2_s2025       3s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r2_s2025.pt (epoch 17)
+[qwen_lm lm_freq_fresh_r2_s2025       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[qwen_lm lm_freq_fresh_r2_s2025       3s] fresh: modules {'fresh_data': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/fresh_data2.py', '0cfac08b72fe3ca0854f62295fe744ef'], 'resync_eval': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/resync_eval.py', 'c4523e8f5119a8552f63e26926eb55f7'], 'diag_fan_errors': '/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/diag_fan_errors.py'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_fresh_r2_s2025      21s] fresh check seen_same: acc 97.9012 (json 97.90123456790123)
+[qwen_lm lm_freq_fresh_r2_s2025      38s] fresh check seen_d34: acc 96.8519 (json 96.85185185185186)
+[qwen_lm lm_freq_fresh_r2_s2025      44s] fresh check CR: acc 98.1111 (json 98.11111111111111)
+[qwen_lm lm_freq_fresh_r2_s2025      49s] fresh check CRD: acc 97.2500 (json 97.27777777777777)
+[qwen_lm lm_freq_fresh_r2_s2025      50s] fresh: loader replica bit-identical on 12 test units; protocol packets 7200, fresh packets 7200 (no repeats)
+[qwen_lm lm_freq_fresh_r2_s2025      51s] fresh seen_same: {"n": 3240, "flagged": 115, "cls": [2282, 908, 50], "shifted_flagged": 62, "acc": 97.90123456790123, "acc_flagged": 53.04347826086957, "acc_unflagged": 99.55199999999999, "acc_shifted": 96.1453744493392, "acc_shifted_resync": 92.18061674008811}
+[qwen_lm lm_freq_fresh_r2_s2025      57s] fresh seen_d34: {"n": 10800, "flagged": 378, "cls": [7526, 3103, 171], "shifted_flagged": 213, "acc": 96.85185185185186, "acc_flagged": 46.2962962962963, "acc_unflagged": 98.68547303780464, "acc_shifted": 95.00483403158235, "acc_shifted_resync": 88.14050918466}
+[qwen_lm lm_freq_fresh_r2_s2025      58s] fresh CR: {"n": 3600, "flagged": 36, "cls": [2793, 780, 27], "shifted_flagged": 9, "acc": 98.11111111111111, "acc_flagged": 13.88888888888889, "acc_unflagged": 98.96184062850729, "acc_shifted": 95.64102564102565, "acc_shifted_resync": 97.43589743589743}
+[qwen_lm lm_freq_fresh_r2_s2025      60s] fresh CRD: {"n": 3600, "flagged": 12, "cls": [2791, 804, 5], "shifted_flagged": 7, "acc": 97.25, "acc_flagged": 8.333333333333332, "acc_unflagged": 97.54738015607582, "acc_shifted": 95.02487562189054, "acc_shifted_resync": 98.2587064676617}
+[qwen_lm lm_freq_fresh_r2_s2025      67s] fresh CRf: {"n": 3600, "flagged": 13, "cls": [2832, 761, 7], "shifted_flagged": 6, "acc": 98.91666666666666, "acc_flagged": 38.46153846153847, "acc_unflagged": 99.13576805129635, "acc_shifted": 97.63469119579501, "acc_shifted_resync": 98.02890932982918}
+[qwen_lm lm_freq_fresh_r2_s2025      74s] fresh CRDf: {"n": 3600, "flagged": 17, "cls": [2779, 815, 6], "shifted_flagged": 11, "acc": 97.22222222222221, "acc_flagged": 11.76470588235294, "acc_unflagged": 97.62768629639966, "acc_shifted": 94.96932515337423, "acc_shifted_resync": 97.79141104294479}
+[qwen_lm lm_freq_fresh_r2_s2025      74s] fresh -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/manysig/fresh_B_s2025_r2.npz
+[qwen_lm lm_freq_fresh_r2_s2025      74s] DONE
+== 2026年 11月 23日 星期一 21:17:12 CST B ManySig s2025 r3
+[qwen_lm lm_freq_sft_selacc_r3_s2025       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  test rx [9, 10, 11]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_sft_selacc_r3_s2025       0s] units all: rxA [0, 1, 3, 4, 6, 7, 8] rxB [2, 5]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_sft_selacc_r3_s2025       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_sft_selacc_r3_s2025       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_sft_selacc_r3_s2025       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5263.68it/s]
+[qwen_lm lm_freq_sft_selacc_r3_s2025       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_sft_selacc_r3_s2025      21s] base (untrained) seen_same: n 4000 acc 15.86 free 9.26 loss 1.536
+[qwen_lm lm_freq_sft_selacc_r3_s2025      27s] base (untrained) CR: n 4000 acc 16.67 free 10.03 loss 1.545
+[qwen_lm lm_freq_sft_selacc_r3_s2025      34s]   step 1 loss 1.5348 7.29 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025      35s]   step 2 loss 1.4664 4.06 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025      36s]   step 3 loss 1.3642 3.00 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025      95s] ep 1 train 0.8653 / 26.27%  val 1.0108 / 30.74% (free 30.74)  lr 3.00e-05  67s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2025     131s]   step 100 loss 0.5202 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     153s] ep 2 train 0.4548 / 62.53%  val 0.2240 / 84.51% (free 84.51)  lr 6.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2025     211s] ep 3 train 0.1689 / 88.92%  val 0.3362 / 78.70% (free 78.70)  lr 9.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     228s]   step 200 loss 0.1273 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     268s] ep 4 train 0.1091 / 93.39%  val 0.1162 / 93.02% (free 93.02)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2025     321s]   step 300 loss 0.0758 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     326s] ep 5 train 0.0758 / 95.73%  val 0.0546 / 97.19% (free 97.19)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2025     383s] ep 6 train 0.0492 / 97.33%  val 0.0781 / 96.08% (free 96.08)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     419s]   step 400 loss 0.0477 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     441s] ep 7 train 0.0406 / 97.78%  val 0.0529 / 97.69% (free 97.69)  lr 1.00e-04  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2025     499s] ep 8 train 0.0223 / 98.89%  val 0.0580 / 97.44% (free 97.44)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     516s]   step 500 loss 0.0152 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     556s] ep 9 train 0.0191 / 98.90%  val 0.0545 / 97.96% (free 97.96)  lr 1.00e-04  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r3_s2025     608s]   step 600 loss 0.0190 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     613s] ep 10 train 0.0190 / 98.94%  val 0.0846 / 96.88% (free 96.88)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     670s] ep 11 train 0.0123 / 99.43%  val 0.0869 / 97.56% (free 97.56)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     706s]   step 700 loss 0.0062 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     727s] ep 12 train 0.0078 / 99.56%  val 0.0666 / 97.78% (free 97.78)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     785s] ep 13 train 0.0104 / 99.52%  val 0.0842 / 97.16% (free 97.16)  lr 1.00e-04  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     802s]   step 800 loss 0.0037 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     842s] ep 14 train 0.0024 / 99.89%  val 0.0511 / 98.24% (free 98.24)  lr 1.00e-05  57s  mem 14.3 GB  * best  (loss-best)
+[qwen_lm lm_freq_sft_selacc_r3_s2025     894s]   step 900 loss 0.0001 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     900s] ep 15 train 0.0001 / 100.00%  val 0.0520 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB  * best
+[qwen_lm lm_freq_sft_selacc_r3_s2025     957s] ep 16 train 0.0000 / 100.00%  val 0.0527 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025     992s]   step 1000 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1014s] ep 17 train 0.0000 / 100.00%  val 0.0532 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1071s] ep 18 train 0.0000 / 100.00%  val 0.0537 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1089s]   step 1100 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1128s] ep 19 train 0.0000 / 100.00%  val 0.0543 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1180s]   step 1200 loss 0.0000 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1185s] ep 20 train 0.0000 / 100.00%  val 0.0547 / 98.27% (free 98.27)  lr 1.00e-05  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1242s] ep 21 train 0.0000 / 100.00%  val 0.0548 / 98.27% (free 98.27)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1277s]   step 1300 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1299s] ep 22 train 0.0000 / 100.00%  val 0.0548 / 98.27% (free 98.27)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1356s] ep 23 train 0.0000 / 100.00%  val 0.0548 / 98.27% (free 98.27)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1374s]   step 1400 loss 0.0000 0.88 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1413s] ep 24 train 0.0000 / 100.00%  val 0.0549 / 98.27% (free 98.27)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1466s]   step 1500 loss 0.0000 0.87 s/step mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1471s] ep 25 train 0.0000 / 100.00%  val 0.0550 / 98.27% (free 98.27)  lr 1.00e-06  57s  mem 14.3 GB
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1471s] stop at epoch 25 (early stopping), best 98.2716 at epoch 15
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1504s] eval loss-best (epoch 14) seen_same 98.24(free 98.24) seen_d34 96.40(free 96.40) CR 93.08(free 93.08) CRD 93.39(free 93.39)
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1536s] eval best (epoch 15, select acc) seen_same 98.27(free 98.27) seen_d34 96.48(free 96.48) CR 93.06(free 93.06) CRD 93.44(free 93.44)
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1537s] saved best (epoch 15) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r3_s2025.pt (bf16)
+[qwen_lm lm_freq_sft_selacc_r3_s2025    1537s] DONE
+== 2026年 11月 23日 星期一 21:42:51 CST B ManySig fresh s2025 r3
+[qwen_lm lm_freq_fresh_r3_s2025       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  test rx [9, 10, 11]
+  train (7560, 2, 256) val (3240, 2, 256)
+[qwen_lm lm_freq_fresh_r3_s2025       0s] units all: rxA [0, 1, 3, 4, 6, 7, 8] rxB [2, 5]; this stage trains on 7560 packets, selects on 3240
+[qwen_lm lm_freq_fresh_r3_s2025       1s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-5) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_fresh_r3_s2025       1s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20] eos 248046
+[qwen_lm lm_freq_fresh_r3_s2025       1s] data ready (1s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5289.75it/s]
+[qwen_lm lm_freq_fresh_r3_s2025       3s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v10_manysig/weights/lm_freq_sft_selacc_r3_s2025.pt (epoch 15)
+[qwen_lm lm_freq_fresh_r3_s2025       3s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[qwen_lm lm_freq_fresh_r3_s2025       3s] fresh: modules {'fresh_data': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/fresh_data2.py', '0cfac08b72fe3ca0854f62295fe744ef'], 'resync_eval': ['/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/resync_eval.py', 'c4523e8f5119a8552f63e26926eb55f7'], 'diag_fan_errors': '/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/diag_fan_errors.py'}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_fresh_r3_s2025      21s] fresh check seen_same: acc 98.2716 (json 98.27160493827161)
+[qwen_lm lm_freq_fresh_r3_s2025      38s] fresh check seen_d34: acc 96.4815 (json 96.48148148148148)
+[qwen_lm lm_freq_fresh_r3_s2025      44s] fresh check CR: acc 93.0556 (json 93.05555555555556)
+[qwen_lm lm_freq_fresh_r3_s2025      49s] fresh check CRD: acc 93.4444 (json 93.44444444444444)
+[qwen_lm lm_freq_fresh_r3_s2025      50s] fresh: loader replica bit-identical on 12 test units; protocol packets 7200, fresh packets 7200 (no repeats)
+[qwen_lm lm_freq_fresh_r3_s2025      51s] fresh seen_same: {"n": 3240, "flagged": 63, "cls": [2411, 801, 28], "shifted_flagged": 35, "acc": 98.27160493827161, "acc_flagged": 38.095238095238095, "acc_unflagged": 99.4649039974819, "acc_shifted": 95.75530586766541, "acc_shifted_resync": 68.91385767790263}
+[qwen_lm lm_freq_fresh_r3_s2025      56s] fresh seen_d34: {"n": 10800, "flagged": 236, "cls": [7947, 2738, 115], "shifted_flagged": 126, "acc": 96.48148148148148, "acc_flagged": 32.20338983050847, "acc_unflagged": 97.91745550927679, "acc_shifted": 93.93718042366692, "acc_shifted_resync": 63.1117604090577}
+[qwen_lm lm_freq_fresh_r3_s2025      61s] fresh CR: {"n": 3600, "flagged": 217, "cls": [2358, 1135, 107], "shifted_flagged": 107, "acc": 93.05555555555556, "acc_flagged": 27.64976958525346, "acc_unflagged": 97.25096068578185, "acc_shifted": 90.57268722466961, "acc_shifted_resync": 71.71806167400881}
+[qwen_lm lm_freq_fresh_r3_s2025      63s] fresh CRD: {"n": 3600, "flagged": 154, "cls": [2370, 1169, 61], "shifted_flagged": 94, "acc": 93.44444444444444, "acc_flagged": 26.623376623376622, "acc_unflagged": 96.43064422518862, "acc_shifted": 89.99144568006844, "acc_shifted_resync": 63.729683490162536}
+[qwen_lm lm_freq_fresh_r3_s2025      71s] fresh CRf: {"n": 3600, "flagged": 221, "cls": [2405, 1095, 100], "shifted_flagged": 106, "acc": 92.97222222222223, "acc_flagged": 29.86425339366516, "acc_unflagged": 97.09973364900858, "acc_shifted": 90.95890410958904, "acc_shifted_resync": 70.41095890410959}
+[qwen_lm lm_freq_fresh_r3_s2025      78s] fresh CRDf: {"n": 3600, "flagged": 174, "cls": [2360, 1170, 70], "shifted_flagged": 107, "acc": 93.66666666666667, "acc_flagged": 30.45977011494253, "acc_unflagged": 96.87682428488033, "acc_shifted": 89.57264957264958, "acc_shifted_resync": 64.1025641025641}
+[qwen_lm lm_freq_fresh_r3_s2025      79s] fresh -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/manysig/fresh_B_s2025_r3.npz
+[qwen_lm lm_freq_fresh_r3_s2025      79s] DONE
+== exp 21 ManySig seed 2025 (P = ManySig P seed 2023: +3 columns not judged): 4-fold mean accuracy (folds [0, 1, 2, 3]); readings: X = plain, +2 = read twice (shifted), +3 = x P on flagged, +2+3 = FSR
+  CR    B: 93.49 / 94.36 / 93.59 / 94.38  fan: 87.24 / 87.30 / 87.23 / 87.34  ibrff: 87.90 / 86.73 / 87.78 / 86.67  wavemlp: 93.27 / 91.28 / 93.20 / 91.24  asknet: 93.84 / 93.84 / 93.74 / 93.72
+  CRD   B: 92.74 / 93.61 / 92.76 / 93.55  fan: 86.70 / 87.17 / 86.70 / 87.04  ibrff: 86.72 / 86.57 / 86.71 / 86.40  wavemlp: 92.01 / 90.01 / 91.88 / 89.90  asknet: 93.54 / 93.20 / 93.38 / 93.03
+seeds: ['manysig_s2023', 'manysig_s2024', 'manysig_s2025']
+model | reading | set : mean over seeds (s.d., n seeds) [per seed]
+  B|X+2+3|CR                    94.28 (0.32, n=3)  [93.92 94.53 94.38]
+  B|X+2+3|CRD                   92.94 (0.60, n=3)  [92.34 92.93 93.55]
+  B|X+2+3|CRDf                  93.14 (0.81, n=3)  [92.24 93.38 93.79]
+  B|X+2+3|CRf                   94.50 (0.40, n=3)  [94.06 94.61 94.83]
+  B|X+2|CR                      94.26 (0.29, n=3)  [93.93 94.49 94.36]
+  B|X+2|CRD                     92.97 (0.60, n=3)  [92.43 92.86 93.61]
+  B|X+2|CRDf                    93.12 (0.86, n=3)  [92.20 93.28 93.89]
+  B|X+2|CRf                     94.49 (0.35, n=3)  [94.11 94.57 94.80]
+  B|X+3|CR                      93.90 (0.48, n=3)  [93.65 94.45 93.59]
+  B|X+3|CRD                     92.56 (0.50, n=3)  [91.99 92.94 92.76]
+  B|X+3|CRDf                    92.72 (0.62, n=3)  [92.01 93.10 93.07]
+  B|X+3|CRf                     94.23 (0.29, n=3)  [94.02 94.56 94.11]
+  B|X|CR                        93.81 (0.47, n=3)  [93.58 94.35 93.49]
+  B|X|CRD                       92.58 (0.41, n=3)  [92.12 92.89 92.74]
+  B|X|CRDf                      92.59 (0.57, n=3)  [91.93 92.89 92.94]
+  B|X|CRf                       94.19 (0.26, n=3)  [94.01 94.48 94.06]
+  asknet|X+2+3|CR               94.18 (0.49, n=3)  [94.11 94.69 93.72]
+  asknet|X+2+3|CRD              92.96 (0.21, n=3)  [92.73 93.12 93.03]
+  asknet|X+2+3|CRDf             93.42 (0.16, n=3)  [93.24 93.48 93.54]
+  asknet|X+2+3|CRf              94.30 (0.39, n=3)  [94.18 94.74 93.99]
+  asknet|X+2|CR                 94.34 (0.53, n=3)  [94.28 94.89 93.84]
+  asknet|X+2|CRD                93.17 (0.24, n=3)  [92.92 93.40 93.20]
+  asknet|X+2|CRDf               93.59 (0.15, n=3)  [93.42 93.65 93.70]
+  asknet|X+2|CRf                94.43 (0.43, n=3)  [94.30 94.92 94.08]
+  asknet|X+3|CR                 94.22 (0.44, n=3)  [94.34 94.59 93.74]
+  asknet|X+3|CRD                93.27 (0.10, n=3)  [93.25 93.19 93.38]
+  asknet|X+3|CRDf               93.74 (0.25, n=3)  [94.00 93.50 93.73]
+  asknet|X+3|CRf                94.34 (0.31, n=3)  [94.28 94.68 94.08]
+  asknet|X|CR                   94.32 (0.43, n=3)  [94.43 94.69 93.84]
+  asknet|X|CRD                  93.50 (0.03, n=3)  [93.48 93.49 93.54]
+  asknet|X|CRDf                 93.90 (0.22, n=3)  [94.13 93.70 93.87]
+  asknet|X|CRf                  94.43 (0.30, n=3)  [94.40 94.74 94.15]
+  fan|X+2+3|CR                  90.22 (2.54, n=3)  [92.12 91.19 87.34]
+  fan|X+2+3|CRD                 88.99 (1.77, n=3)  [90.51 89.41 87.04]
+  fan|X+2+3|CRDf                88.90 (2.03, n=3)  [90.62 89.42 86.67]
+  fan|X+2+3|CRf                 90.43 (2.56, n=3)  [92.35 91.41 87.52]
+  fan|X+2|CR                    90.25 (2.60, n=3)  [92.22 91.22 87.30]
+  fan|X+2|CRD                   89.07 (1.73, n=3)  [90.56 89.49 87.17]
+  fan|X+2|CRDf                  88.92 (2.05, n=3)  [90.65 89.46 86.65]
+  fan|X+2|CRf                   90.38 (2.63, n=3)  [92.33 91.41 87.39]
+  fan|X+3|CR                    90.79 (3.10, n=3)  [92.90 92.25 87.23]
+  fan|X+3|CRD                   89.54 (2.46, n=3)  [91.02 90.90 86.70]
+  fan|X+3|CRDf                  89.69 (2.69, n=3)  [91.43 91.03 86.59]
+  fan|X+3|CRf                   91.16 (2.92, n=3)  [93.17 92.50 87.81]
+  fan|X|CR                      90.78 (3.10, n=3)  [92.94 92.17 87.24]
+  fan|X|CRD                     89.60 (2.51, n=3)  [91.06 91.05 86.70]
+  fan|X|CRDf                    89.67 (2.69, n=3)  [91.33 91.12 86.57]
+  fan|X|CRf                     91.09 (2.97, n=3)  [93.09 92.51 87.69]
+  ibrff|X+2+3|CR                91.29 (4.00, n=3)  [93.58 93.60 86.67]
+  ibrff|X+2+3|CRD               91.19 (4.16, n=3)  [93.29 93.89 86.40]
+  ibrff|X+2+3|CRDf              91.15 (4.78, n=3)  [93.45 94.34 85.65]
+  ibrff|X+2+3|CRf               91.54 (4.09, n=3)  [93.65 94.14 86.83]
+  ibrff|X+2|CR                  91.42 (4.07, n=3)  [93.74 93.81 86.73]
+  ibrff|X+2|CRD                 91.37 (4.16, n=3)  [93.47 94.06 86.57]
+  ibrff|X+2|CRDf                91.29 (4.79, n=3)  [93.61 94.49 85.78]
+  ibrff|X+2|CRf                 91.50 (4.15, n=3)  [93.61 94.18 86.72]
+  ibrff|X+3|CR                  92.02 (3.68, n=3)  [94.40 93.89 87.78]
+  ibrff|X+3|CRD                 91.64 (4.28, n=3)  [93.88 94.33 86.71]
+  ibrff|X+3|CRDf                91.74 (4.54, n=3)  [93.93 94.76 86.52]
+  ibrff|X+3|CRf                 92.36 (3.57, n=3)  [94.65 94.18 88.24]
+  ibrff|X|CR                    92.16 (3.70, n=3)  [94.62 93.95 87.90]
+  ibrff|X|CRD                   91.75 (4.37, n=3)  [94.06 94.48 86.72]
+  ibrff|X|CRDf                  91.80 (4.60, n=3)  [93.98 94.91 86.52]
+  ibrff|X|CRf                   92.36 (3.69, n=3)  [94.75 94.22 88.12]
+  wavemlp|X+2+3|CR              91.35 (0.91, n=3)  [92.31 90.50 91.24]
+  wavemlp|X+2+3|CRD             89.65 (1.29, n=3)  [90.79 88.25 89.90]
+  wavemlp|X+2+3|CRDf            90.03 (1.73, n=3)  [91.76 88.31 90.04]
+  wavemlp|X+2+3|CRf             91.45 (0.97, n=3)  [92.48 90.56 91.31]
+  wavemlp|X+2|CR                91.43 (0.88, n=3)  [92.38 90.63 91.28]
+  wavemlp|X+2|CRD               89.74 (1.30, n=3)  [90.88 88.33 90.01]
+  wavemlp|X+2|CRDf              90.18 (1.72, n=3)  [91.91 88.47 90.15]
+  wavemlp|X+2|CRf               91.53 (0.96, n=3)  [92.55 90.65 91.38]
+  wavemlp|X+3|CR                93.34 (1.12, n=3)  [94.53 92.30 93.20]
+  wavemlp|X+3|CRD               91.57 (1.46, n=3)  [92.85 89.97 91.88]
+  wavemlp|X+3|CRDf              92.09 (1.80, n=3)  [93.76 90.18 92.32]
+  wavemlp|X+3|CRf               93.53 (1.00, n=3)  [94.61 92.63 93.34]
+  wavemlp|X|CR                  93.43 (1.16, n=3)  [94.65 92.35 93.27]
+  wavemlp|X|CRD                 91.75 (1.42, n=3)  [93.03 90.22 92.01]
+  wavemlp|X|CRDf                92.30 (1.77, n=3)  [93.94 90.42 92.54]
+  wavemlp|X|CRf                 93.67 (1.02, n=3)  [94.78 92.76 93.47]
+B minus each baseline, same reading: per-seed pooled gain (95 % CI over receivers)
+  CRDf|B X+2+3 - asknet X              s2023: -1.90 [-5.28, +1.06]  s2024: -0.32 [-2.11, +1.27]  s2025: -0.08 [-2.38, +1.88]
+  CRDf|B X+2+3 - asknet X+2+3          s2023: -1.00 [-4.35, +2.00]  s2024: -0.10 [-1.90, +1.92]  s2025: +0.25 [-1.60, +2.14]
+  CRDf|B X+2+3 - fan X                 s2023: +0.90 [-3.69, +5.02]  s2024: +2.26 [-0.01, +4.78]  s2025: +7.22 [+0.75, +13.83]
+  CRDf|B X+2+3 - fan X+2+3             s2023: +1.62 [-3.01, +5.74]  s2024: +3.97 [+0.78, +7.58]  s2025: +7.12 [+0.51, +13.76]
+  CRDf|B X+2+3 - ibrff X               s2023: -1.74 [-5.94, +1.81]  s2024: -1.53 [-4.34, +0.87]  s2025: +7.27 [+0.99, +13.49]
+  CRDf|B X+2+3 - ibrff X+2+3           s2023: -1.22 [-5.58, +2.39]  s2024: -0.96 [-4.20, +2.36]  s2025: +8.15 [+1.78, +14.42]
+  CRDf|B X+2+3 - wavemlp X             s2023: -1.70 [-3.91, +0.50]  s2024: +2.96 [+1.10, +4.91]  s2025: +1.25 [-0.89, +3.24]
+  CRDf|B X+2+3 - wavemlp X+2+3         s2023: +0.48 [-1.97, +2.84]  s2024: +5.08 [+2.32, +8.27]  s2025: +3.75 [+0.24, +7.35]
+  CRD|B X+2+3 - asknet X               s2023: -1.14 [-4.64, +1.84]  s2024: -0.56 [-2.92, +1.49]  s2025: +0.01 [-3.15, +2.55]
+  CRD|B X+2+3 - asknet X+2+3           s2023: -0.39 [-3.67, +2.38]  s2024: -0.19 [-2.47, +2.11]  s2025: +0.51 [-1.88, +3.03]
+  CRD|B X+2+3 - fan X                  s2023: +1.28 [-3.42, +5.46]  s2024: +1.88 [-0.27, +4.20]  s2025: +6.85 [+0.05, +13.61]
+  CRD|B X+2+3 - fan X+2+3              s2023: +1.83 [-2.72, +5.89]  s2024: +3.52 [+0.31, +7.23]  s2025: +6.51 [-0.39, +13.26]
+  CRD|B X+2+3 - ibrff X                s2023: -1.72 [-5.92, +1.79]  s2024: -1.55 [-4.56, +0.76]  s2025: +6.83 [+0.16, +13.21]
+  CRD|B X+2+3 - ibrff X+2+3            s2023: -0.95 [-5.39, +2.75]  s2024: -0.96 [-4.43, +2.35]  s2025: +7.15 [+0.37, +13.45]
+  CRD|B X+2+3 - wavemlp X              s2023: -0.69 [-2.97, +1.67]  s2024: +2.72 [+0.72, +4.83]  s2025: +1.53 [-0.88, +3.97]
+  CRD|B X+2+3 - wavemlp X+2+3          s2023: +1.55 [-0.76, +3.94]  s2024: +4.68 [+1.90, +7.86]  s2025: +3.65 [+0.20, +6.99]
+  CRf|B X+2+3 - asknet X               s2023: -0.34 [-2.71, +1.69]  s2024: -0.12 [-1.80, +1.24]  s2025: +0.68 [-1.29, +2.78]
+  CRf|B X+2+3 - asknet X+2+3           s2023: -0.12 [-2.66, +2.31]  s2024: -0.12 [-1.44, +1.09]  s2025: +0.84 [-1.47, +3.05]
+  CRf|B X+2+3 - fan X                  s2023: +0.97 [-2.62, +4.07]  s2024: +2.10 [-0.37, +4.90]  s2025: +7.14 [+2.74, +12.51]
+  CRf|B X+2+3 - fan X+2+3              s2023: +1.70 [-2.06, +4.77]  s2024: +3.20 [-0.17, +7.15]  s2025: +7.31 [+3.05, +12.35]
+  CRf|B X+2+3 - ibrff X                s2023: -0.69 [-4.54, +2.59]  s2024: +0.39 [-2.22, +2.67]  s2025: +6.71 [+2.05, +12.05]
+  CRf|B X+2+3 - ibrff X+2+3            s2023: +0.41 [-3.65, +4.00]  s2024: +0.47 [-2.29, +3.06]  s2025: +8.00 [+3.97, +12.69]
+  CRf|B X+2+3 - wavemlp X              s2023: -0.72 [-2.64, +1.19]  s2024: +1.85 [+0.35, +3.47]  s2025: +1.35 [-1.33, +4.03]
+  CRf|B X+2+3 - wavemlp X+2+3          s2023: +1.58 [-0.80, +4.07]  s2024: +4.05 [+1.37, +7.06]  s2025: +3.51 [-0.04, +6.95]
+  CR|B X+2+3 - asknet X                s2023: -0.51 [-2.78, +1.50]  s2024: -0.16 [-1.74, +1.15]  s2025: +0.54 [-1.58, +2.69]
+  CR|B X+2+3 - asknet X+2+3            s2023: -0.19 [-2.80, +2.31]  s2024: -0.17 [-1.45, +1.05]  s2025: +0.66 [-1.47, +2.74]
+  CR|B X+2+3 - fan X                   s2023: +0.97 [-2.22, +3.65]  s2024: +2.35 [+0.12, +4.76]  s2025: +7.15 [+2.65, +12.67]
+  CR|B X+2+3 - fan X+2+3               s2023: +1.79 [-1.65, +4.71]  s2024: +3.33 [+0.24, +6.90]  s2025: +7.04 [+2.64, +12.38]
+  CR|B X+2+3 - ibrff X                 s2023: -0.70 [-4.15, +2.22]  s2024: +0.58 [-1.78, +2.67]  s2025: +6.49 [+1.80, +11.88]
+  CR|B X+2+3 - ibrff X+2+3             s2023: +0.33 [-3.38, +3.73]  s2024: +0.92 [-1.70, +3.47]  s2025: +7.71 [+3.53, +12.64]
+  CR|B X+2+3 - wavemlp X               s2023: -0.74 [-2.40, +0.92]  s2024: +2.17 [+0.60, +3.87]  s2025: +1.11 [-1.49, +3.80]
+  CR|B X+2+3 - wavemlp X+2+3           s2023: +1.61 [-0.85, +4.19]  s2024: +4.03 [+1.37, +7.02]  s2025: +3.14 [-0.31, +6.42]
+== 2026年 11月 23日 星期一 21:44:17 CST MANYSIG_SEEDS_DONE

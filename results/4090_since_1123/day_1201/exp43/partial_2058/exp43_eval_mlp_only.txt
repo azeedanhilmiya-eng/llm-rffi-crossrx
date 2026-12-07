@@ -1,0 +1,8 @@
+== Experiment 43 (B2), ManyRx seed 2023 fold 0: P alone on new receivers (%), recovered fraction R
+                        CR+CRD      R |     CR    CRD |    bad  R bad | full CR full CRD full bad | next
+pretrained (exp 33)      85.33   1.00 |  86.14  84.53 |  70.42   1.00 |   94.36    93.33    74.91 | 
+shuffled (E5)            78.37   0.00 |  82.05  74.68 |  58.27   0.00 |   94.11    93.06    67.61 | 
+keep mlp                 75.12  -0.47 |  78.85  71.38 |  48.59  -0.80 |   94.01    92.98    65.14 | -
+   keep mlp: {'epochs': 34, 'best_epoch': 24, 'minutes': 56.7, 'v8': {'init': 'shuffled', 'keep_pretrained': 'mlp', 'n_shuffled': 223, 'n_kept': 96}, 'json_acc': {'seen_same': 95.58855175381967, 'seen_d34': 89.2645023948909, 'CR': 78.84177215189874, 'CRD': 71.37341772151899}}
+   init check: full_attn kept 0.088 of the decoder parameters (42 tensors); deltanet kept 0.381 of the decoder parameters (180 tensors); mlp kept 0.531 of the decoder parameters (96 tensors); first_half kept 0.500 of the decoder parameters (159 tensors); second_half kept 0.500 of the decoder parameters (160 tensors)
+missing: ['deltanet', 'full_attn', 'first_half', 'second_half']

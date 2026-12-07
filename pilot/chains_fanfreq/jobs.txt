@@ -1,0 +1,5 @@
+# 4090: plain FAN on FFT input (same transform as qwen_lm_v2 --input freq), author protocol (2026-11-17)
+FF_freq_s2023_r0	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_fanfreq/FF_freq_s2023_r0.json
+FF_freq_s2023_r1	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_fanfreq/FF_freq_s2023_r1.json
+FF_freq_s2023_r2	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_fanfreq/FF_freq_s2023_r2.json
+FF_freq_s2023_r3	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_fanfreq/FF_freq_s2023_r3.json

@@ -1,0 +1,279 @@
+[align_run] align=none eq=non_equalized workdir=/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/manysig/fan train=[3, 4, 5, 6, 7, 8, 9, 10, 11] test=[0, 1, 2]
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/env/rffi/lib/python3.10/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Train receivers: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+Test receivers:  [0, 1, 2]
+Train Epoch: 1 	Loss: 1.792476, Accuracy: 1271/7560 (16.81%), Avg HSIC Data: 32.318377
+
+Validation set: Loss: 1.7919, Accuracy: 544/3240 (16.79%)
+
+Validation loss improved from inf to 1.791877, saving model.
+------------------------------------------------
+Train Epoch: 2 	Loss: 1.788470, Accuracy: 1448/7560 (19.15%), Avg HSIC Data: 34.344253
+
+Validation set: Loss: 1.7855, Accuracy: 620/3240 (19.14%)
+
+Validation loss improved from 1.791877 to 1.785507, saving model.
+------------------------------------------------
+Train Epoch: 3 	Loss: 1.569105, Accuracy: 2486/7560 (32.88%), Avg HSIC Data: 49.952164
+
+Validation set: Loss: 0.9542, Accuracy: 2026/3240 (62.53%)
+
+Validation loss improved from 1.785507 to 0.954170, saving model.
+------------------------------------------------
+Train Epoch: 4 	Loss: 0.822097, Accuracy: 5134/7560 (67.91%), Avg HSIC Data: 55.085566
+
+Validation set: Loss: 0.4513, Accuracy: 2658/3240 (82.04%)
+
+Validation loss improved from 0.954170 to 0.451344, saving model.
+------------------------------------------------
+Train Epoch: 5 	Loss: 0.563628, Accuracy: 5919/7560 (78.29%), Avg HSIC Data: 55.125100
+
+Validation set: Loss: 0.4042, Accuracy: 2713/3240 (83.73%)
+
+Validation loss improved from 0.451344 to 0.404164, saving model.
+------------------------------------------------
+Train Epoch: 6 	Loss: 0.451754, Accuracy: 6321/7560 (83.61%), Avg HSIC Data: 55.184999
+
+Validation set: Loss: 0.3441, Accuracy: 2909/3240 (89.78%)
+
+Validation loss improved from 0.404164 to 0.344145, saving model.
+------------------------------------------------
+Train Epoch: 7 	Loss: 0.404604, Accuracy: 6436/7560 (85.13%), Avg HSIC Data: 55.231877
+
+Validation set: Loss: 0.3210, Accuracy: 2903/3240 (89.60%)
+
+Validation loss improved from 0.344145 to 0.321007, saving model.
+------------------------------------------------
+Train Epoch: 8 	Loss: 0.368254, Accuracy: 6578/7560 (87.01%), Avg HSIC Data: 55.239692
+
+Validation set: Loss: 0.2986, Accuracy: 2944/3240 (90.86%)
+
+Validation loss improved from 0.321007 to 0.298594, saving model.
+------------------------------------------------
+Train Epoch: 9 	Loss: 0.338410, Accuracy: 6640/7560 (87.83%), Avg HSIC Data: 55.126942
+
+Validation set: Loss: 0.2945, Accuracy: 2978/3240 (91.91%)
+
+Validation loss improved from 0.298594 to 0.294483, saving model.
+------------------------------------------------
+Train Epoch: 10 	Loss: 0.321930, Accuracy: 6729/7560 (89.01%), Avg HSIC Data: 55.170468
+
+Validation set: Loss: 0.2720, Accuracy: 3020/3240 (93.21%)
+
+Validation loss improved from 0.294483 to 0.272035, saving model.
+------------------------------------------------
+Train Epoch: 11 	Loss: 0.295783, Accuracy: 6752/7560 (89.31%), Avg HSIC Data: 55.133516
+
+Validation set: Loss: 0.2775, Accuracy: 3015/3240 (93.06%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 12 	Loss: 0.271920, Accuracy: 6840/7560 (90.48%), Avg HSIC Data: 55.087096
+
+Validation set: Loss: 0.2434, Accuracy: 3062/3240 (94.51%)
+
+Validation loss improved from 0.272035 to 0.243406, saving model.
+------------------------------------------------
+Train Epoch: 13 	Loss: 0.251160, Accuracy: 6917/7560 (91.49%), Avg HSIC Data: 55.190524
+
+Validation set: Loss: 0.2363, Accuracy: 3046/3240 (94.01%)
+
+Validation loss improved from 0.243406 to 0.236292, saving model.
+------------------------------------------------
+Train Epoch: 14 	Loss: 0.218658, Accuracy: 7007/7560 (92.69%), Avg HSIC Data: 55.111049
+
+Validation set: Loss: 0.2204, Accuracy: 3078/3240 (95.00%)
+
+Validation loss improved from 0.236292 to 0.220354, saving model.
+------------------------------------------------
+Train Epoch: 15 	Loss: 0.200927, Accuracy: 7064/7560 (93.44%), Avg HSIC Data: 55.063655
+
+Validation set: Loss: 0.1994, Accuracy: 3099/3240 (95.65%)
+
+Validation loss improved from 0.220354 to 0.199379, saving model.
+------------------------------------------------
+Train Epoch: 16 	Loss: 0.182204, Accuracy: 7100/7560 (93.92%), Avg HSIC Data: 55.177501
+
+Validation set: Loss: 0.1880, Accuracy: 3115/3240 (96.14%)
+
+Validation loss improved from 0.199379 to 0.187984, saving model.
+------------------------------------------------
+Train Epoch: 17 	Loss: 0.161536, Accuracy: 7172/7560 (94.87%), Avg HSIC Data: 55.211018
+
+Validation set: Loss: 0.1754, Accuracy: 3118/3240 (96.23%)
+
+Validation loss improved from 0.187984 to 0.175372, saving model.
+------------------------------------------------
+Train Epoch: 18 	Loss: 0.150588, Accuracy: 7208/7560 (95.34%), Avg HSIC Data: 55.256485
+
+Validation set: Loss: 0.1723, Accuracy: 3126/3240 (96.48%)
+
+Validation loss improved from 0.175372 to 0.172340, saving model.
+------------------------------------------------
+Train Epoch: 19 	Loss: 0.146456, Accuracy: 7205/7560 (95.30%), Avg HSIC Data: 55.154239
+
+Validation set: Loss: 0.1780, Accuracy: 3124/3240 (96.42%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 20 	Loss: 0.125410, Accuracy: 7247/7560 (95.86%), Avg HSIC Data: 55.145338
+
+Validation set: Loss: 0.1810, Accuracy: 3121/3240 (96.33%)
+
+No improvement in validation loss for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 21 	Loss: 0.128733, Accuracy: 7237/7560 (95.73%), Avg HSIC Data: 55.107607
+
+Validation set: Loss: 0.1637, Accuracy: 3130/3240 (96.60%)
+
+Validation loss improved from 0.172340 to 0.163695, saving model.
+------------------------------------------------
+Train Epoch: 22 	Loss: 0.115523, Accuracy: 7275/7560 (96.23%), Avg HSIC Data: 55.117847
+
+Validation set: Loss: 0.1696, Accuracy: 3135/3240 (96.76%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 23 	Loss: 0.113516, Accuracy: 7304/7560 (96.61%), Avg HSIC Data: 55.206770
+
+Validation set: Loss: 0.1628, Accuracy: 3138/3240 (96.85%)
+
+Validation loss improved from 0.163695 to 0.162845, saving model.
+------------------------------------------------
+Train Epoch: 24 	Loss: 0.111095, Accuracy: 7302/7560 (96.59%), Avg HSIC Data: 55.151539
+
+Validation set: Loss: 0.1696, Accuracy: 3142/3240 (96.98%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 25 	Loss: 0.106015, Accuracy: 7300/7560 (96.56%), Avg HSIC Data: 55.225650
+
+Validation set: Loss: 0.1622, Accuracy: 3136/3240 (96.79%)
+
+Validation loss improved from 0.162845 to 0.162216, saving model.
+------------------------------------------------
+Train Epoch: 26 	Loss: 0.107970, Accuracy: 7300/7560 (96.56%), Avg HSIC Data: 55.200411
+
+Validation set: Loss: 0.1672, Accuracy: 3141/3240 (96.94%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 27 	Loss: 0.095939, Accuracy: 7327/7560 (96.92%), Avg HSIC Data: 55.150691
+
+Validation set: Loss: 0.1532, Accuracy: 3142/3240 (96.98%)
+
+Validation loss improved from 0.162216 to 0.153215, saving model.
+------------------------------------------------
+Train Epoch: 28 	Loss: 0.112291, Accuracy: 7294/7560 (96.48%), Avg HSIC Data: 55.161990
+
+Validation set: Loss: 0.1505, Accuracy: 3145/3240 (97.07%)
+
+Validation loss improved from 0.153215 to 0.150474, saving model.
+------------------------------------------------
+Train Epoch: 29 	Loss: 0.116544, Accuracy: 7285/7560 (96.36%), Avg HSIC Data: 55.162268
+
+Validation set: Loss: 0.1505, Accuracy: 3144/3240 (97.04%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 30 	Loss: 0.099311, Accuracy: 7319/7560 (96.81%), Avg HSIC Data: 55.172542
+
+Validation set: Loss: 0.1477, Accuracy: 3146/3240 (97.10%)
+
+Validation loss improved from 0.150474 to 0.147685, saving model.
+------------------------------------------------
+Train Epoch: 31 	Loss: 0.090172, Accuracy: 7349/7560 (97.21%), Avg HSIC Data: 55.200665
+
+Validation set: Loss: 0.1580, Accuracy: 3146/3240 (97.10%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/IB-RFF/main.py:235: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model = torch.load(model_path)
+Train Epoch: 32 	Loss: 0.081744, Accuracy: 7357/7560 (97.31%), Avg HSIC Data: 55.162805
+
+Validation set: Loss: 0.1518, Accuracy: 3148/3240 (97.16%)
+
+No improvement in validation loss for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 33 	Loss: 0.079412, Accuracy: 7378/7560 (97.59%), Avg HSIC Data: 55.202098
+
+Validation set: Loss: 0.1492, Accuracy: 3146/3240 (97.10%)
+
+No improvement in validation loss for 3 epoch(s).
+------------------------------------------------
+Train Epoch: 34 	Loss: 0.082173, Accuracy: 7366/7560 (97.43%), Avg HSIC Data: 55.211955
+
+Validation set: Loss: 0.1518, Accuracy: 3149/3240 (97.19%)
+
+No improvement in validation loss for 4 epoch(s).
+------------------------------------------------
+Train Epoch: 35 	Loss: 0.073726, Accuracy: 7371/7560 (97.50%), Avg HSIC Data: 55.098191
+
+Validation set: Loss: 0.1430, Accuracy: 3152/3240 (97.28%)
+
+Validation loss improved from 0.147685 to 0.142969, saving model.
+------------------------------------------------
+Train Epoch: 36 	Loss: 0.070588, Accuracy: 7380/7560 (97.62%), Avg HSIC Data: 55.134900
+
+Validation set: Loss: 0.1563, Accuracy: 3143/3240 (97.01%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 37 	Loss: 0.066957, Accuracy: 7388/7560 (97.72%), Avg HSIC Data: 55.156219
+
+Validation set: Loss: 0.1568, Accuracy: 3147/3240 (97.13%)
+
+No improvement in validation loss for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 38 	Loss: 0.062777, Accuracy: 7414/7560 (98.07%), Avg HSIC Data: 55.190314
+
+Validation set: Loss: 0.1545, Accuracy: 3149/3240 (97.19%)
+
+No improvement in validation loss for 3 epoch(s).
+------------------------------------------------
+Train Epoch: 39 	Loss: 0.070295, Accuracy: 7377/7560 (97.58%), Avg HSIC Data: 55.127435
+
+Validation set: Loss: 0.1612, Accuracy: 3148/3240 (97.16%)
+
+No improvement in validation loss for 4 epoch(s).
+------------------------------------------------
+Train Epoch: 40 	Loss: 0.073469, Accuracy: 7380/7560 (97.62%), Avg HSIC Data: 55.142000
+
+Validation set: Loss: 0.1504, Accuracy: 3151/3240 (97.25%)
+
+No improvement in validation loss for 5 epoch(s).
+------------------------------------------------
+Train Epoch: 41 	Loss: 0.066658, Accuracy: 7385/7560 (97.69%), Avg HSIC Data: 55.059468
+
+Validation set: Loss: 0.1594, Accuracy: 3151/3240 (97.25%)
+
+No improvement in validation loss for 6 epoch(s).
+------------------------------------------------
+Train Epoch: 42 	Loss: 0.053460, Accuracy: 7429/7560 (98.27%), Avg HSIC Data: 55.260495
+
+Validation set: Loss: 0.1596, Accuracy: 3153/3240 (97.31%)
+
+No improvement in validation loss for 7 epoch(s).
+------------------------------------------------
+Train Epoch: 43 	Loss: 0.060137, Accuracy: 7414/7560 (98.07%), Avg HSIC Data: 55.152371
+
+Validation set: Loss: 0.1601, Accuracy: 3151/3240 (97.25%)
+
+No improvement in validation loss for 8 epoch(s).
+------------------------------------------------
+Train Epoch: 44 	Loss: 0.056633, Accuracy: 7419/7560 (98.13%), Avg HSIC Data: 55.216161
+
+Validation set: Loss: 0.1600, Accuracy: 3154/3240 (97.35%)
+
+No improvement in validation loss for 9 epoch(s).
+------------------------------------------------
+Train Epoch: 45 	Loss: 0.060221, Accuracy: 7418/7560 (98.12%), Avg HSIC Data: 55.122364
+
+Validation set: Loss: 0.1581, Accuracy: 3154/3240 (97.35%)
+
+No improvement in validation loss for 10 epoch(s).
+Early stopping triggered at epoch 45.
+------------------CR Testing------------------
+Test Accuracy: 0.9519

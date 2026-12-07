@@ -1,0 +1,18 @@
+== 2026年 12月 05日 星期六 11:10:51 CST queue 1205 start
+ab24cc4b1f0dec813f4447b9cf5ca92f  pilot/queue_1205.sh
+== 2026年 12月 05日 星期六 11:10:51 CST stage q1205_01_exp78l start (md5 92bcda27)
+== 2026年 12月 05日 星期六 13:32:15 CST restarted by hand after the server reboot at 13:07
+== 2026年 12月 05日 星期六 13:32:15 CST queue 1205 start
+ab24cc4b1f0dec813f4447b9cf5ca92f  pilot/queue_1205.sh
+== 2026年 12月 05日 星期六 13:32:15 CST stage q1205_01_exp78l start (md5 92bcda27)
+== 2026年 12月 05日 星期六 14:00:45 CST stage q1205_01_exp78l end (exit 0)
+== 2026年 12月 05日 星期六 14:00:45 CST stage q1205_02_exp78w start (md5 95443223)
+== 2026年 12月 05日 星期六 18:43:53 CST stage q1205_02_exp78w end (exit 0)
+== 2026年 12月 05日 星期六 19:15:53 CST stage q1205_03_exp80w start (md5 bb797b44)
+== 2026年 12月 05日 星期六 19:15:56 CST stage q1205_03_exp80w end (exit 1)
+== 2026年 12月 05日 星期六 19:19:56 CST stage q1205_04_exp80w_b start (md5 4c0e6586)
+== 2026年 12月 05日 星期六 19:34:12 CST stage q1205_04_exp80w_b end (exit 0)
+== 2026年 12月 05日 星期六 19:36:12 CST stage q1205_05_exp80w_c start (md5 f561f905)
+== 2026年 12月 05日 星期六 19:53:17 CST stage q1205_05_exp80w_c end (exit 0)
+== 2026年 12月 05日 星期六 21:31:18 CST stage q1205_06_exp81 start (md5 758b8bfb)
+== 2026年 12月 05日 星期六 21:34:09 CST stage q1205_06_exp81 end (exit 0)

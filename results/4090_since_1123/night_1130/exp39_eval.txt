@@ -1,0 +1,166 @@
+
+== ManyRx seed 2023: accuracy (mean of 4 folds), CR / CRD
+  clean(U)      91.56 /  89.30
+  clean(B)      92.68 /  91.10
+  clean(Uacc)   92.18 /  91.22
+  U             89.65 /  87.34
+  Uacc          90.47 /  89.29
+  B             91.04 /  89.57
+  FAN           89.12 /  87.35
+  IB-RFF        89.60 /  87.54
+  WaveMLP       91.02 /  88.62
+  ASKNet        91.23 /  88.52
+  clean(U) - clean(B) CR: -1.12 [-1.61, -0.63]  rx +5/-27 of 32
+  clean(U) - clean(B) CRD: -1.79 [-2.61, -1.00]  rx +5/-27 of 32
+  clean(Uacc) - clean(B) CR: -0.50 [-0.84, -0.19]  rx +11/-19 of 32
+  clean(Uacc) - clean(B) CRD: +0.11 [-0.31, +0.54]  rx +18/-14 of 32
+  U - B CR: -1.38 [-1.89, -0.91]  rx +4/-27 of 32
+  U - B CRD: -2.22 [-3.09, -1.33]  rx +6/-26 of 32
+
+== ManyRx seed 2024: accuracy (mean of 4 folds), CR / CRD
+  clean(U)      91.79 /  90.74
+  clean(B)      92.44 /  90.81
+  clean(Uacc)   92.11 /  90.89
+  U             89.76 /  88.93
+  Uacc          90.28 /  89.24
+  B             91.08 /  89.53
+  FAN           89.50 /  86.41
+  IB-RFF        89.50 /  87.41
+  WaveMLP       90.61 /  87.37
+  ASKNet        91.31 /  88.88
+  clean(U) - clean(B) CR: -0.66 [-1.39, +0.06]  rx +10/-20 of 32
+  clean(U) - clean(B) CRD: -0.06 [-0.87, +0.91]  rx +10/-20 of 32
+  clean(Uacc) - clean(B) CR: -0.33 [-1.12, +0.42]  rx +13/-18 of 32
+  clean(Uacc) - clean(B) CRD: +0.08 [-1.01, +1.18]  rx +15/-16 of 32
+  U - B CR: -1.33 [-2.09, -0.53]  rx +7/-24 of 32
+  U - B CRD: -0.60 [-1.46, +0.43]  rx +8/-24 of 32
+
+== ManyRx seed 2025: accuracy (mean of 4 folds), CR / CRD
+  clean(U)      91.86 /  89.47
+  clean(B)      92.66 /  90.59
+  clean(Uacc)   92.08 /  90.84
+  U             89.95 /  87.71
+  Uacc          90.42 /  89.13
+  B             91.91 /  89.64
+  FAN           90.30 /  89.03
+  IB-RFF        90.04 /  88.72
+  WaveMLP       90.75 /  88.44
+  ASKNet        91.07 /  88.90
+  clean(U) - clean(B) CR: -0.81 [-1.43, -0.31]  rx +8/-23 of 32
+  clean(U) - clean(B) CRD: -1.11 [-2.12, -0.04]  rx +9/-23 of 32
+  clean(Uacc) - clean(B) CR: -0.60 [-1.26, -0.10]  rx +13/-17 of 32
+  clean(Uacc) - clean(B) CRD: +0.25 [-0.39, +0.93]  rx +15/-15 of 32
+  U - B CR: -1.96 [-2.60, -1.36]  rx +5/-27 of 32
+  U - B CRD: -1.92 [-3.05, -0.78]  rx +8/-24 of 32
+
+== ManySig seed 2023: accuracy (mean of 4 folds), CR / CRD
+  clean(U)      93.57 /  91.32
+  clean(B)      94.54 /  92.40
+  clean(Uacc)   95.11 /  92.26
+  U             92.21 /  90.40
+  Uacc          93.85 /  91.65
+  B             93.58 /  92.12
+  FAN           92.94 /  91.06
+  IB-RFF        94.62 /  94.06
+  WaveMLP       94.65 /  93.03
+  ASKNet        94.43 /  93.48
+  clean(U) - clean(B) CR: -0.97 [-2.57, +0.72]  rx +3/-8 of 12
+  clean(U) - clean(B) CRD: -1.08 [-3.40, +1.19]  rx +5/-7 of 12
+  clean(Uacc) - clean(B) CR: +0.57 [-0.44, +1.63]  rx +5/-6 of 12
+  clean(Uacc) - clean(B) CRD: -0.14 [-1.40, +1.17]  rx +6/-6 of 12
+  U - B CR: -1.37 [-3.14, +0.38]  rx +3/-8 of 12
+  U - B CRD: -1.72 [-4.29, +0.85]  rx +4/-8 of 12
+
+== ManySig seed 2024: accuracy (mean of 4 folds), CR / CRD
+  clean(U)      91.37 /  90.12
+  clean(B)      95.10 /  93.22
+  clean(Uacc)   93.08 /  91.89
+  U             90.13 /  89.08
+  Uacc          91.89 /  91.04
+  B             94.35 /  92.89
+  FAN           92.17 /  91.05
+  IB-RFF        93.95 /  94.48
+  WaveMLP       92.35 /  90.22
+  ASKNet        94.69 /  93.49
+  clean(U) - clean(B) CR: -3.73 [-5.92, -1.62]  rx +2/-10 of 12
+  clean(U) - clean(B) CRD: -3.10 [-5.38, -0.99]  rx +4/-8 of 12
+  clean(Uacc) - clean(B) CR: -2.01 [-3.53, -0.60]  rx +2/-9 of 12
+  clean(Uacc) - clean(B) CRD: -1.33 [-3.04, +0.25]  rx +6/-6 of 12
+  U - B CR: -4.22 [-6.47, -2.18]  rx +1/-11 of 12
+  U - B CRD: -3.81 [-5.94, -1.80]  rx +3/-9 of 12
+
+== ManySig seed 2025: accuracy (mean of 4 folds), CR / CRD
+  clean(U)      92.96 /  91.52
+  clean(B)      94.82 /  93.58
+  clean(Uacc)   94.81 /  93.60
+  U             91.66 /  90.70
+  Uacc          93.69 /  92.81
+  B             93.49 /  92.74
+  FAN           87.24 /  86.70
+  IB-RFF        87.90 /  86.72
+  WaveMLP       93.27 /  92.01
+  ASKNet        93.84 /  93.54
+  clean(U) - clean(B) CR: -1.86 [-2.92, -0.73]  rx +2/-9 of 12
+  clean(U) - clean(B) CRD: -2.06 [-3.78, -0.13]  rx +2/-9 of 12
+  clean(Uacc) - clean(B) CR: -0.01 [-1.26, +1.48]  rx +4/-7 of 12
+  clean(Uacc) - clean(B) CRD: +0.02 [-1.55, +1.52]  rx +5/-6 of 12
+  U - B CR: -1.83 [-3.03, -0.62]  rx +2/-10 of 12
+  U - B CRD: -2.04 [-4.00, +0.17]  rx +4/-8 of 12
+
+== ManyRx, 3 seeds pooled (per-receiver differences averaged over seeds)
+  clean(U)      91.74 /  89.84
+  clean(B)      92.60 /  90.83
+  clean(Uacc)   92.12 /  90.98
+  U             89.79 /  87.99
+  Uacc          90.39 /  89.22
+  B             91.34 /  89.58
+  FAN           89.64 /  87.60
+  IB-RFF        89.72 /  87.89
+  WaveMLP       90.79 /  88.14
+  ASKNet        91.20 /  88.76
+  clean(U) - clean(B) CR: -0.86 [-1.29, -0.49]  rx +4/-28 of 32
+  clean(U) - clean(B) CRD: -0.99 [-1.62, -0.26]  rx +8/-24 of 32
+  clean(Uacc) - clean(B) CR: -0.48 [-0.92, -0.13]  rx +12/-20 of 32
+  clean(Uacc) - clean(B) CRD: +0.15 [-0.31, +0.64]  rx +16/-15 of 32
+  U - B CR: -1.56 [-1.97, -1.17]  rx +3/-29 of 32
+  U - B CRD: -1.58 [-2.22, -0.87]  rx +5/-27 of 32
+  clean(U) - FAN CR: +2.08 [+1.10, +2.99]  rx +25/-7 of 32
+  clean(U) - FAN CRD: +2.23 [+0.98, +3.48]  rx +23/-9 of 32
+  clean(U) - IB-RFF CR: +2.00 [+1.04, +2.91]  rx +26/-6 of 32
+  clean(U) - IB-RFF CRD: +1.94 [+0.71, +3.11]  rx +23/-9 of 32
+  clean(U) - WaveMLP CR: +0.93 [+0.06, +1.71]  rx +22/-10 of 32
+  clean(U) - WaveMLP CRD: +1.69 [+0.52, +2.79]  rx +24/-8 of 32
+  clean(U) - ASKNet CR: +0.50 [-0.51, +1.43]  rx +20/-12 of 32
+  clean(U) - ASKNet CRD: +1.07 [-0.19, +2.34]  rx +18/-14 of 32
+
+== ManySig, 3 seeds pooled (per-receiver differences averaged over seeds)
+  clean(U)      92.63 /  90.99
+  clean(B)      94.82 /  93.07
+  clean(Uacc)   94.34 /  92.59
+  U             91.33 /  90.06
+  Uacc          93.14 /  91.83
+  B             93.81 /  92.58
+  FAN           90.78 /  89.60
+  IB-RFF        92.16 /  91.75
+  WaveMLP       93.43 /  91.75
+  ASKNet        94.32 /  93.50
+  clean(U) - clean(B) CR: -2.19 [-3.48, -1.03]  rx +1/-11 of 12
+  clean(U) - clean(B) CRD: -2.08 [-3.57, -0.67]  rx +2/-10 of 12
+  clean(Uacc) - clean(B) CR: -0.48 [-1.22, +0.30]  rx +2/-10 of 12
+  clean(Uacc) - clean(B) CRD: -0.48 [-1.57, +0.58]  rx +5/-7 of 12
+  U - B CR: -2.47 [-3.90, -1.18]  rx +1/-11 of 12
+  U - B CRD: -2.52 [-4.19, -0.90]  rx +2/-10 of 12
+  clean(U) - FAN CR: +1.85 [-0.05, +3.86]  rx +8/-4 of 12
+  clean(U) - FAN CRD: +1.38 [-0.90, +3.79]  rx +7/-5 of 12
+  clean(U) - IB-RFF CR: +0.48 [-1.58, +2.59]  rx +5/-7 of 12
+  clean(U) - IB-RFF CRD: -0.76 [-3.55, +1.73]  rx +5/-7 of 12
+  clean(U) - WaveMLP CR: -0.79 [-3.19, +1.32]  rx +6/-6 of 12
+  clean(U) - WaveMLP CRD: -0.77 [-3.26, +1.56]  rx +6/-6 of 12
+  clean(U) - ASKNet CR: -1.69 [-3.54, +0.25]  rx +3/-9 of 12
+  clean(U) - ASKNet CRD: -2.52 [-4.46, -0.46]  rx +3/-9 of 12
+
+== REGISTERED CRITERION (ManyRx, 3 seeds): clean(U) - clean(B), lower 95 % end > -1.0 on CR and CRD
+  CR  -0.86 [-1.29, -0.49]  rx +4/-28 of 32
+  CRD -0.99 [-1.62, -0.26]  rx +8/-24 of 32
+  -> FAIL: clean(B) stays
+  (originally registered margin -0.5: fail; amended 11-30 before results, see header)

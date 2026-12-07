@@ -1,0 +1,13 @@
+=== experiment 78 (LoRa): strength of the random smooth all-pass chosen on held-out training receivers
+   inner score (held-out training receiver, mean of 5 receivers x 2 seeds): 0: 89.98, 5: 90.82, 10: 88.81, 20: 85.46, 40: 81.42, 80: 84.27
+   chosen strength d_hat = 5
+   outer, 15 unseen receivers (six seeds): strength  mean  RTL  non-RTL  | - T0 [95 %]
+     0   86.30   76.35   97.67  | +0.00 [+0.00, +0.00]
+     5   87.63   78.43   98.14  | +1.32 [+0.49, +2.24]   <- chosen
+    10   88.70   80.04   98.60  | +2.40 [+0.64, +4.31]
+    20   84.26   73.25   96.85  | -2.04 [-4.00, -0.17]
+    40   76.18   60.23   94.40  | -10.13 [-14.88, -5.77]
+    80   74.17   57.40   93.34  | -12.13 [-17.49, -7.24]
+   post-hoc best fixed strength on the unseen receivers: 10
+=== readings (registered; M1, M2 are the WiSig part)
+   valid True (T0 seed 0 87.01); M3 True; M4 (LoRa) True

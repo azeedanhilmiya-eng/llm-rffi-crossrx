@@ -1,0 +1,16 @@
+== Experiment 43 (B2), ManyRx seed 2023 fold 0: P alone on new receivers (%), recovered fraction R
+                        CR+CRD      R |     CR    CRD |    bad  R bad | full CR full CRD full bad | next
+pretrained (exp 33)      85.33   1.00 |  86.14  84.53 |  70.42   1.00 |   94.36    93.33    74.91 | 
+shuffled (E5)            78.37   0.00 |  82.05  74.68 |  58.27   0.00 |   94.11    93.06    67.61 | 
+keep mlp                 75.12  -0.47 |  78.85  71.38 |  48.59  -0.80 |   94.01    92.98    65.14 | -
+keep deltanet            86.81   1.21 |  88.74  84.89 |  67.43   0.75 |   94.31    93.34    74.38 | expand to 4 folds (register first)
+keep full_attn           79.51   0.16 |  82.23  76.78 |  55.46  -0.23 |   94.05    93.06    66.90 | -
+keep first_half          86.13   1.11 |  88.37  83.89 |  68.49   0.84 |   94.39    93.34    75.35 | expand to 4 folds (register first)
+keep second_half         78.65   0.04 |  81.94  75.35 |  53.35  -0.41 |   94.06    93.02    66.37 | -
+   keep mlp: {'epochs': 34, 'best_epoch': 24, 'minutes': 56.7, 'v8': {'init': 'shuffled', 'keep_pretrained': 'mlp', 'n_shuffled': 223, 'n_kept': 96}, 'json_acc': {'seen_same': 95.58855175381967, 'seen_d34': 89.2645023948909, 'CR': 78.84177215189874, 'CRD': 71.37341772151899}}
+   keep deltanet: {'epochs': 44, 'best_epoch': 34, 'minutes': 73.2, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet', 'n_shuffled': 139, 'n_kept': 180}, 'json_acc': {'seen_same': 95.78939817803601, 'seen_d34': 92.67269824374668, 'CR': 88.74683544303798, 'CRD': 84.89873417721519}}
+   keep full_attn: {'epochs': 46, 'best_epoch': 36, 'minutes': 76.5, 'v8': {'init': 'shuffled', 'keep_pretrained': 'full_attn', 'n_shuffled': 277, 'n_kept': 42}, 'json_acc': {'seen_same': 95.87547521698588, 'seen_d34': 89.63704097924428, 'CR': 82.23417721518987, 'CRD': 76.78481012658229}}
+   keep first_half: {'epochs': 36, 'best_epoch': 26, 'minutes': 59.9, 'v8': {'init': 'shuffled', 'keep_pretrained': 'first_half', 'n_shuffled': 160, 'n_kept': 159}, 'json_acc': {'seen_same': 95.73201348540277, 'seen_d34': 92.32357637040978, 'CR': 88.35443037974684, 'CRD': 83.87974683544303}}
+   keep second_half: {'epochs': 43, 'best_epoch': 33, 'minutes': 71.5, 'v8': {'init': 'shuffled', 'keep_pretrained': 'second_half', 'n_shuffled': 159, 'n_kept': 160}, 'json_acc': {'seen_same': 95.96872534251489, 'seen_d34': 89.02820649281533, 'CR': 81.94303797468353, 'CRD': 75.35443037974684}}
+   init check: full_attn kept 0.088 of the decoder parameters (42 tensors); deltanet kept 0.381 of the decoder parameters (180 tensors); mlp kept 0.531 of the decoder parameters (96 tensors); first_half kept 0.500 of the decoder parameters (159 tensors); second_half kept 0.500 of the decoder parameters (160 tensors)
+missing: []

@@ -1,0 +1,25 @@
+# FAN / IB-RFF + blind LO alignment, ManyRx EQUALIZED, stage 1 FAN only, author protocol, 3 seeds (2026-11-09)
+EQ_align_s2023_r0	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2023_r0.json
+EQ_none_s2023_r0	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2023_r0.json
+EQ_align_s2023_r1	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2023_r1.json
+EQ_none_s2023_r1	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2023_r1.json
+EQ_align_s2023_r2	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2023_r2.json
+EQ_none_s2023_r2	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2023_r2.json
+EQ_align_s2023_r3	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2023_r3.json
+EQ_none_s2023_r3	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2023_r3.json
+EQ_align_s2024_r0	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2024_r0.json
+EQ_none_s2024_r0	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2024_r0.json
+EQ_align_s2024_r1	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2024_r1.json
+EQ_none_s2024_r1	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2024_r1.json
+EQ_align_s2024_r2	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2024_r2.json
+EQ_none_s2024_r2	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2024_r2.json
+EQ_align_s2024_r3	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2024_r3.json
+EQ_none_s2024_r3	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2024_r3.json
+EQ_align_s2025_r0	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2025_r0.json
+EQ_none_s2025_r0	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2025_r0.json
+EQ_align_s2025_r1	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2025_r1.json
+EQ_none_s2025_r1	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2025_r1.json
+EQ_align_s2025_r2	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2025_r2.json
+EQ_none_s2025_r2	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2025_r2.json
+EQ_align_s2025_r3	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_align_s2025_r3.json
+EQ_none_s2025_r3	run_chain.py D:\rffi\baselines\align_chains_eq\EQ_none_s2025_r3.json

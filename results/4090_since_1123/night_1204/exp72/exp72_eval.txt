@@ -1,0 +1,67 @@
+=== experiment 72: OPSR vs OPSR-Q (+ TQ20, TAc20, T0 for reference); accuracy all / hard (CR, CRD)
+   V1 reproduction (OPSR ManyRx s2023 fold 0, small_run18 vs experiment 63): CR 96.07 vs 96.07, CRD 94.42 vs 94.42 -> True
+--- ManyRx s2023 (32 receivers)
+   OPSR  CR  93.80 /  62.12   CRD  92.92 /  59.27
+   OPSRQ CR  93.88 /  62.93   CRD  93.08 /  60.97
+   TQ20  CR  92.73 /  50.27   CRD  91.85 /  48.16
+   TAc20 CR  93.28 /  57.73   CRD  92.37 /  55.02
+   T0    CR  90.63 /  37.05   CRD  88.11 /  36.03
+   OPSRQ-OPSR hard CR +0.81 [-1.82, +3.10] CRD +1.70 [-0.86, +3.93] | all CR +0.09 [-0.31, +0.51] CRD +0.16 [-0.08, +0.41]
+--- ManyRx s2024 (32 receivers)
+   OPSR  CR  93.83 /  62.57   CRD  92.58 /  59.02
+   OPSRQ CR  93.81 /  62.20   CRD  92.67 /  59.95
+   TQ20  CR  92.48 /  50.50   CRD  91.73 /  47.95
+   TAc20 CR  93.03 /  56.24   CRD  91.75 /  54.10
+   T0    CR  91.03 /  34.88   CRD  88.36 /  34.00
+   OPSRQ-OPSR hard CR -0.36 [-3.14, +1.79] CRD +0.93 [-0.37, +2.13] | all CR -0.03 [-0.30, +0.23] CRD +0.09 [-0.14, +0.34]
+--- ManyRx s2025 (32 receivers)
+   OPSR  CR  93.78 /  61.74   CRD  92.67 /  58.73
+   OPSRQ CR  93.76 /  62.12   CRD  92.93 /  61.46
+   TQ20  CR  92.72 /  49.80   CRD  91.63 /  45.67
+   TAc20 CR  93.38 /  58.24   CRD  91.91 /  54.04
+   T0    CR  91.07 /  35.66   CRD  88.50 /  34.95
+   OPSRQ-OPSR hard CR +0.38 [-1.48, +2.19] CRD +2.72 [+0.91, +4.12] | all CR -0.02 [-0.24, +0.21] CRD +0.26 [-0.18, +0.75]
+--- ManySig s2023 (12 receivers)
+   OPSR  CR  96.96 /  48.92   CRD  97.26 /  61.46
+   OPSRQ CR  96.89 /  51.08   CRD  97.55 /  67.76
+   TQ20  CR  95.53 /  31.57   CRD  95.17 /  41.06
+   TAc20 CR  95.14 /  42.41   CRD  95.31 /  54.41
+   T0    CR  92.51 /  25.78   CRD  92.39 /  30.48
+   OPSRQ-OPSR hard CR +2.17 [-2.47, +5.83] CRD +6.30 [+1.53, +11.17] | all CR -0.07 [-0.78, +0.60] CRD +0.29 [-0.79, +1.40]
+--- ManySig s2024 (12 receivers)
+   OPSR  CR  95.78 /  53.25   CRD  95.74 /  61.46
+   OPSRQ CR  94.82 /  52.77   CRD  94.60 /  62.47
+   TQ20  CR  95.98 /  34.46   CRD  95.26 /  40.05
+   TAc20 CR  95.20 /  42.89   CRD  94.67 /  55.42
+   T0    CR  93.42 /  23.37   CRD  92.84 /  27.96
+   OPSRQ-OPSR hard CR -0.48 [-5.67, +3.68] CRD +1.01 [-6.33, +5.92] | all CR -0.96 [-2.01, -0.05] CRD -1.14 [-3.94, +0.63]
+--- ManySig s2025 (12 receivers)
+   OPSR  CR  95.94 /  55.18   CRD  95.84 /  60.45
+   OPSRQ CR  96.90 /  54.70   CRD  96.84 /  68.51
+   TQ20  CR  95.81 /  32.29   CRD  95.18 /  39.29
+   TAc20 CR  96.19 /  46.27   CRD  95.74 /  53.65
+   T0    CR  94.06 /  24.58   CRD  93.61 /  34.76
+   OPSRQ-OPSR hard CR -0.48 [-5.29, +2.98] CRD +8.06 [+1.10, +14.39] | all CR +0.97 [+0.22, +2.01] CRD +1.00 [+0.08, +2.13]
+--- ManyRx, seeds 2023-2025 pooled (accuracy hard / aligned / all, CR | CRD)
+   OPSR   62.14 /  96.84 /  93.80 |  59.01 /  96.10 /  92.72
+   OPSRQ  62.42 /  96.82 /  93.82 |  60.79 /  96.12 /  92.89
+   TQ20   50.19 /  96.65 /  92.64 |  47.26 /  96.33 /  91.74
+   TAc20  57.40 /  96.63 /  93.23 |  54.39 /  95.84 /  92.01
+   T0     35.86 /  96.59 /  90.91 |  34.99 /  94.03 /  88.33
+   OPSRQ-OPSR  hard CR +0.28 [-1.76, +2.01] CRD +1.78 [+0.26, +3.10] | all CR +0.01 [-0.20, +0.22] CRD +0.17 [-0.05, +0.41]
+   OPSRQ-TQ20  hard CR +12.23 [+9.37, +15.51] CRD +13.53 [+11.68, +15.61] | all CR +1.18 [+0.70, +1.63] CRD +1.15 [+0.40, +1.88]
+   OPSRQ-TAc20 hard CR +5.02 [+2.41, +7.45] CRD +6.41 [+4.77, +7.85] | all CR +0.59 [+0.27, +0.87] CRD +0.88 [+0.28, +1.55]
+   OPSR-TAc20  hard CR +4.74 [+3.48, +6.18] CRD +4.62 [+3.69, +5.56] | all CR +0.57 [+0.33, +0.83] CRD +0.71 [+0.19, +1.22]
+--- ManySig, seeds 2023-2025 pooled (accuracy hard / aligned / all, CR | CRD)
+   OPSR   52.45 /  97.46 /  96.22 |  61.13 /  97.03 /  96.28
+   OPSRQ  52.85 /  97.47 /  96.20 |  66.25 /  96.91 /  96.33
+   TQ20   32.77 /  98.10 /  95.77 |  40.13 /  96.90 /  95.20
+   TAc20  43.86 /  97.38 /  95.51 |  54.49 /  96.72 /  95.24
+   T0     24.58 /  96.14 /  93.33 |  31.07 /  94.99 /  92.95
+   OPSRQ-OPSR  hard CR +0.40 [-1.96, +1.66] CRD +5.12 [+0.00, +9.97] | all CR -0.02 [-0.61, +0.53] CRD +0.05 [-1.48, +1.25]
+   OPSRQ-TQ20  hard CR +20.08 [+14.60, +24.03] CRD +26.11 [+21.18, +31.13] | all CR +0.43 [-0.77, +1.63] CRD +1.12 [+0.05, +2.23]
+   OPSRQ-TAc20 hard CR +9.00 [+6.23, +12.28] CRD +11.75 [+8.41, +16.31] | all CR +0.69 [-0.26, +1.63] CRD +1.09 [+0.10, +2.21]
+   OPSR-TAc20  hard CR +8.59 [+5.83, +12.26] CRD +6.63 [+1.61, +13.55] | all CR +0.71 [-0.65, +2.07] CRD +1.03 [-0.83, +2.94]
+=== readings (registered)
+   valid True (V1 True, V2 True); Q1 False; Q2 True; Q3 True
+   Q1 fails: OPSR already has this phase robustness; the dispersion adds nothing

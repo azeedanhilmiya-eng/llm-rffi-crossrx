@@ -1,0 +1,31 @@
+=== ManyRx seed 2023, 4 folds pooled: all | aligned / late / truncated / weak / no L-STF
+   TA     CR  93.52 (97.1 / 93.2 / 96.8 / 72.2 / 50.7)  CRD  92.53  | CR shift 8 / 16: 93.31 / 92.61  | epochs [43, 50, 47, 46]
+   OP9    CR  92.64 (96.5 / 93.0 / 95.8 / 68.8 / 45.8)  CRD  91.30  | CR shift 8 / 16: 91.49 / 87.70  | epochs [28, 23, 26, 30]
+   OPS    CR  93.78 (96.8 / 93.7 / 96.5 / 77.1 / 56.5)  CRD  92.51  | CR shift 8 / 16: 93.17 / 91.43  | epochs [30, 37, 34, 30]
+   TAR    CR  93.62 (97.1 / 93.3 / 96.7 / 72.8 / 52.0)  CRD  92.46  | CR shift 8 / 16: 93.37 / 92.82  | epochs [65, 97, 77, 76]
+   OPSR   CR  93.80 (96.8 / 93.9 / 96.6 / 79.0 / 56.1)  CRD  92.92  | CR shift 8 / 16: 93.34 / 91.89  | epochs [42, 40, 43, 42]
+   OPS-1  CR  93.02 (96.6 / 92.8 / 96.4 / 72.0 / 49.6)  CRD  91.28  | CR shift 8 / 16: 92.12 / 89.89  | epochs [0, 0, 0, 0]
+   OPS-3  CR  93.45 (96.8 / 93.3 / 96.7 / 74.2 / 52.7)  CRD  91.92  | CR shift 8 / 16: 92.76 / 90.84  | epochs [0, 0, 0, 0]
+   OP9-1  CR  86.90 (91.7 / 86.3 / 91.4 / 47.8 / 33.3)  CRD  84.34  | CR shift 8 / 16: 84.77 / 77.71  | epochs [0, 0, 0, 0]
+   differences (bootstrap over 32 receivers)
+   OPS   - TAR  all      CR +0.16 [-0.18, +0.46]  CRD +0.05 [-0.31, +0.44]
+   OPS   - TAR  no L-STF CR +4.48 [+2.44, +6.46]  CRD -0.15 [-3.57, +3.70]
+   OPS-1 - OPS  all      CR -0.76 [-0.99, -0.52]  CRD -1.23 [-1.65, -0.84]
+   OPS-1 - OPS  no L-STF CR -6.87 [-8.67, -5.22]  CRD -4.38 [-6.54, -2.26]
+   TAR   - TA   all      CR +0.10 [-0.22, +0.43]  CRD -0.07 [-0.58, +0.40]
+   TAR   - TA   no L-STF CR +1.33 [-0.69, +3.86]  CRD +2.81 [+0.63, +4.99]
+   OPSR  - OPS  all      CR +0.02 [-0.26, +0.25]  CRD +0.41 [-0.02, +0.81]
+   OPSR  - OPS  no L-STF CR -0.38 [-2.12, +1.30]  CRD +2.48 [-1.77, +6.11]
+   OPSR  - TAR  all      CR +0.18 [-0.21, +0.52]  CRD +0.46 [-0.03, +0.93]
+   OPSR  - TAR  no L-STF CR +4.10 [+2.35, +6.17]  CRD +2.33 [+0.74, +4.47]
+   OP9-1 - OP9  all      CR -5.74 [-6.73, -4.86]  CRD -6.95 [-7.83, -6.11]
+   OP9-1 - OP9  no L-STF CR -12.48 [-15.52, -9.91]  CRD -11.51 [-14.46, -8.77]
+   OPS-3 - OPS  all      CR -0.33 [-0.51, -0.12]  CRD -0.59 [-0.86, -0.36]
+   OPS-3 - OPS  no L-STF CR -3.78 [-5.14, -2.45]  CRD -2.15 [-3.59, -0.78]
+   OPS-1 - TAR  all      CR -0.60 [-0.93, -0.32]  CRD -1.17 [-1.63, -0.76]
+   OPS-1 - TAR  no L-STF CR -2.40 [-4.09, -0.90]  CRD -4.54 [-6.74, -2.14]
+   OPS-1 - TA   all      CR -0.50 [-0.81, -0.21]  CRD -1.25 [-1.86, -0.70]
+   OPS-1 - TA   no L-STF CR -1.07 [-3.86, +2.01]  CRD -1.72 [-5.48, +2.52]
+=== readings (registered)
+   C1 (OPS - TAR >= -0.3 on CR and CRD): True -> OPS still matches augmentation when both are regularized
+   C2 (OPS-1 - OPS >= -0.3 on CR and CRD): False -> the orbit average is needed at inference

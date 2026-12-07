@@ -1,0 +1,19 @@
+nohup: 忽略输入
+== 2026年 12月 04日 星期五 22:53:53 CST queue runner 1204: waiting for pilot/queue_1204.ready (at most 4 h)
+== 2026年 12月 04日 星期五 23:05:53 CST ready file found, running pilot/queue_1204.sh
+== 2026年 12月 04日 星期五 23:05:53 CST queue 1204 start
+2d77f7cc78e493e857e7ac6ccfa69d58  pilot/queue_1204.sh
+== 2026年 12月 04日 星期五 23:05:53 CST stage q1204_01_exp70 start (md5 a398807e)
+== 2026年 12月 04日 星期五 23:59:58 CST stage q1204_01_exp70 end (exit 0)
+== 2026年 12月 04日 星期五 23:59:58 CST stage q1204_02_exp72 start (md5 f056c974)
+== 2026年 12月 05日 星期六 01:15:44 CST stage q1204_02_exp72 end (exit 0)
+== 2026年 12月 05日 星期六 01:15:44 CST stage q1204_03_exp73 start (md5 b42c12e4)
+== 2026年 12月 05日 星期六 02:15:32 CST stage q1204_03_exp73 end (exit 0)
+== 2026年 12月 05日 星期六 02:15:32 CST stage q1204_04_exp71 start (md5 48baaf71)
+== 2026年 12月 05日 星期六 03:10:15 CST stage q1204_04_exp71 end (exit 0)
+== 2026年 12月 05日 星期六 03:10:15 CST stage q1204_07_exp76 start (md5 d776cb0e)
+== 2026年 12月 05日 星期六 03:22:24 CST stage q1204_07_exp76 end (exit 0)
+== 2026年 12月 05日 星期六 03:22:24 CST stage q1204_08_exp77 start (md5 5c07a38f)
+== 2026年 12月 05日 星期六 05:11:35 CST stage q1204_08_exp77 end (exit 0)
+== 2026年 12月 05日 星期六 08:31:39 CST queue 1204 end (08:30 reached)
+== 2026年 12月 05日 星期六 08:31:39 CST queue runner 1204: finished

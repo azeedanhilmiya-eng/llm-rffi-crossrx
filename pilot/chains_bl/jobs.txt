@@ -1,0 +1,25 @@
+# 4090 strong baselines, author's ManyRx protocol, seed 2023 (2026-11-17): IB-RFF stage 2, WaveMLP, ASKNet, Shen-adversarial FAN, frozen GPT-2, lam-0 control
+IB_r0	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/IB_r0.json
+IB_r1	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/IB_r1.json
+IB_r2	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/IB_r2.json
+IB_r3	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/IB_r3.json
+WM_r0	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/WM_r0.json
+WM_r1	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/WM_r1.json
+WM_r2	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/WM_r2.json
+WM_r3	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/WM_r3.json
+AK_r0	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/AK_r0.json
+AK_r1	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/AK_r1.json
+AK_r2	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/AK_r2.json
+AK_r3	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/AK_r3.json
+ADV_r0	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/ADV_r0.json
+ADV_r1	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/ADV_r1.json
+ADV_r2	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/ADV_r2.json
+ADV_r3	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/ADV_r3.json
+GPT_r0	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/GPT_r0.json
+GPT_r1	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/GPT_r1.json
+GPT_r2	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/GPT_r2.json
+GPT_r3	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/GPT_r3.json
+ADV0_r0	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/ADV0_r0.json
+ADV0_r1	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/ADV0_r1.json
+ADV0_r2	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/ADV0_r2.json
+ADV0_r3	run_chain.py /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/pilot/chains_bl/ADV0_r3.json

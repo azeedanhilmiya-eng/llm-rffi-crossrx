@@ -1,0 +1,10 @@
+=== experiment 67: LoRa with synthetic acquisition offsets; unseen 15, seed-averaged (T0R-L / OPSR-L; G = OPSR-L - T0R-L)
+   A1 (train aligned)         test 0,0     : T0R-L  85.87  OPSR-L  82.40  G -3.47 [-5.37, -1.52] (4/11)  | RTL 75.9 / 70.8  non-RTL 97.3 / 95.6
+   A1 (train aligned)         test 8,80    : T0R-L  12.46  OPSR-L  12.17  G -0.29 [-1.17, +0.56] (7/8)  | RTL 12.2 / 11.5  non-RTL 12.8 / 12.9
+   A1 (train aligned)         test 80,320  : T0R-L  10.24  OPSR-L  12.40  G +2.16 [+1.39, +2.83] (14/1)  | RTL 10.2 / 11.6  non-RTL 10.3 / 13.3
+   A1 (train aligned)         test 320,640 : T0R-L   9.99  OPSR-L  12.47  G +2.48 [+1.73, +3.29] (14/1)  | RTL 10.2 / 11.7  non-RTL 9.8 / 13.3
+   A2 (train shifted 80-320)  test 0,0     : T0R-L  10.97  OPSR-L  42.89  G +31.91 [+23.16, +40.82] (15/0)  | RTL 11.0 / 31.5  non-RTL 10.9 / 55.9
+   A2 (train shifted 80-320)  test 80,320  : T0R-L  54.52  OPSR-L  45.06  G -9.46 [-15.69, -3.44] (5/10)  | RTL 36.3 / 32.1  non-RTL 75.3 / 59.8
+=== readings (registered)
+   C1 flip at 80,320 and 320,640: True;  C2 monotone: True;  C3 G_A2 < G_A1 - 2 at 80,320: True
+   C1, C2, C3 hold: the invariance-information trade-off is supported on the LoRa intervention

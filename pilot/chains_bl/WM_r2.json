@@ -1,0 +1,57 @@
+{
+ "cwd": "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/runs_wavemlp",
+ "env": {
+  "PYTHONUTF8": "1"
+ },
+ "steps": [
+  [
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/bl/train/WM_r2_CRD.log",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/WaveMLP-RFF/main.py",
+   "--dataset_name",
+   "ManyRx",
+   "--exp",
+   "CRD",
+   "--test_round",
+   "2",
+   "--wavelet_levels",
+   "5",
+   "--wavelet_kernel_size",
+   "32",
+   "--code_state",
+   "train_test",
+   "--seed",
+   "2023",
+   "--gpu",
+   "0"
+  ],
+  [
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/bl/train/WM_r2_swap.log",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/hook/cp_ckpt.py",
+   "swap",
+   "weights",
+   "ManyRx_CRD_",
+   "ManyRx_CR_",
+   "round2_seed2023"
+  ],
+  [
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/bl/train/WM_r2_CR.log",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/WaveMLP-RFF/main.py",
+   "--dataset_name",
+   "ManyRx",
+   "--exp",
+   "CR",
+   "--test_round",
+   "2",
+   "--wavelet_levels",
+   "5",
+   "--wavelet_kernel_size",
+   "32",
+   "--code_state",
+   "only_test",
+   "--seed",
+   "2023",
+   "--gpu",
+   "0"
+  ]
+ ]
+}

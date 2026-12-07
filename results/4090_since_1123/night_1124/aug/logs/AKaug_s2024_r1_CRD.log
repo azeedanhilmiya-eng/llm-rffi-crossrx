@@ -1,0 +1,567 @@
+[aug] p 0.5 |s| 3..20 seed 2024+7 code /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/ASKNet-RFF/WiSig argv ['--dataset_name', 'ManyRx', '--exp', 'CRD', '--test_round', '1', '--code_state', 'train_test', '--seed', '2024', '--gpu', '0']
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/env/rffi/lib/python3.10/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Train receivers: [0, 1, 2, 3, 4, 5, 6, 7, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+Test receivers:  [8, 9, 10, 11, 12, 13, 14, 15]
+[ckpt] weights/ManyRx_CRD_date1_2_round1_seed2024_ps64_d128_mlp2.0.pth
+[log ] logs/ManyRx_CRD_date1_2_round1_seed2024_ps64_d128_mlp2.0.k_trace.txt
+[k@init] argmax_k=8  soft_k=32.000  top_prob=0.1667
+Train Epoch 1	Loss: 2.057113, Acc: 7730/32527 (23.76%)
+[aug] epoch 1: 16210 of 32527 training packets shifted
+Validation	Loss: 1.2878, Acc: 7414/13941 (53.18%)
+[k@epoch 1] argmax_k=8  soft_k=29.833  top_prob=0.2050
+Validation loss improved inf -> 1.287758, saving model.
+------------------------------------------------
+Train Epoch 2	Loss: 0.971094, Acc: 22589/32527 (69.45%)
+Validation	Loss: 0.3946, Acc: 12518/13941 (89.79%)
+[k@epoch 2] argmax_k=24  soft_k=29.890  top_prob=0.2016
+Validation loss improved 1.287758 -> 0.394613, saving model.
+------------------------------------------------
+Train Epoch 3	Loss: 0.562510, Acc: 27265/32527 (83.82%)
+Validation	Loss: 0.3059, Acc: 12795/13941 (91.78%)
+[k@epoch 3] argmax_k=24  soft_k=30.067  top_prob=0.2186
+Validation loss improved 0.394613 -> 0.305897, saving model.
+------------------------------------------------
+Train Epoch 4	Loss: 0.447872, Acc: 28475/32527 (87.54%)
+Validation	Loss: 0.2602, Acc: 13037/13941 (93.52%)
+[k@epoch 4] argmax_k=24  soft_k=30.075  top_prob=0.2361
+Validation loss improved 0.305897 -> 0.260210, saving model.
+------------------------------------------------
+Train Epoch 5	Loss: 0.389428, Acc: 28899/32527 (88.85%)
+Validation	Loss: 0.2255, Acc: 13123/13941 (94.13%)
+[k@epoch 5] argmax_k=24  soft_k=30.083  top_prob=0.2503
+Validation loss improved 0.260210 -> 0.225549, saving model.
+------------------------------------------------
+Train Epoch 6	Loss: 0.339722, Acc: 29396/32527 (90.37%)
+Validation	Loss: 0.2165, Acc: 13113/13941 (94.06%)
+[k@epoch 6] argmax_k=24  soft_k=29.672  top_prob=0.2662
+Validation loss improved 0.225549 -> 0.216478, saving model.
+------------------------------------------------
+Train Epoch 7	Loss: 0.317945, Acc: 29599/32527 (91.00%)
+Validation	Loss: 0.1924, Acc: 13186/13941 (94.58%)
+[k@epoch 7] argmax_k=24  soft_k=29.449  top_prob=0.2760
+Validation loss improved 0.216478 -> 0.192424, saving model.
+------------------------------------------------
+Train Epoch 8	Loss: 0.298246, Acc: 29751/32527 (91.47%)
+Validation	Loss: 0.2082, Acc: 13131/13941 (94.19%)
+[k@epoch 8] argmax_k=24  soft_k=29.198  top_prob=0.2953
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 9	Loss: 0.291429, Acc: 29815/32527 (91.66%)
+Validation	Loss: 0.1950, Acc: 13209/13941 (94.75%)
+[k@epoch 9] argmax_k=24  soft_k=28.865  top_prob=0.3115
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 10	Loss: 0.289480, Acc: 29731/32527 (91.40%)
+Validation	Loss: 0.1770, Acc: 13219/13941 (94.82%)
+[k@epoch 10] argmax_k=24  soft_k=28.469  top_prob=0.3300
+Validation loss improved 0.192424 -> 0.176974, saving model.
+------------------------------------------------
+Train Epoch 11	Loss: 0.260047, Acc: 30078/32527 (92.47%)
+Validation	Loss: 0.1769, Acc: 13240/13941 (94.97%)
+[k@epoch 11] argmax_k=24  soft_k=28.321  top_prob=0.3475
+Validation loss improved 0.176974 -> 0.176893, saving model.
+------------------------------------------------
+Train Epoch 12	Loss: 0.257108, Acc: 30056/32527 (92.40%)
+Validation	Loss: 0.2087, Acc: 13159/13941 (94.39%)
+[k@epoch 12] argmax_k=24  soft_k=28.080  top_prob=0.3607
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 13	Loss: 0.244051, Acc: 30214/32527 (92.89%)
+Validation	Loss: 0.1705, Acc: 13221/13941 (94.84%)
+[k@epoch 13] argmax_k=24  soft_k=27.858  top_prob=0.3721
+Validation loss improved 0.176893 -> 0.170536, saving model.
+------------------------------------------------
+Train Epoch 14	Loss: 0.232742, Acc: 30226/32527 (92.93%)
+Validation	Loss: 0.2008, Acc: 13115/13941 (94.08%)
+[k@epoch 14] argmax_k=24  soft_k=27.589  top_prob=0.3888
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 15	Loss: 0.217618, Acc: 30409/32527 (93.49%)
+Validation	Loss: 0.1540, Acc: 13315/13941 (95.51%)
+[k@epoch 15] argmax_k=24  soft_k=27.257  top_prob=0.4013
+Validation loss improved 0.170536 -> 0.154049, saving model.
+------------------------------------------------
+Train Epoch 16	Loss: 0.224138, Acc: 30394/32527 (93.44%)
+Validation	Loss: 0.1593, Acc: 13294/13941 (95.36%)
+[k@epoch 16] argmax_k=24  soft_k=27.113  top_prob=0.4131
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 17	Loss: 0.229535, Acc: 30246/32527 (92.99%)
+Validation	Loss: 0.1573, Acc: 13292/13941 (95.34%)
+[k@epoch 17] argmax_k=24  soft_k=26.894  top_prob=0.4323
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 18	Loss: 0.201172, Acc: 30590/32527 (94.04%)
+Validation	Loss: 0.1636, Acc: 13273/13941 (95.21%)
+[k@epoch 18] argmax_k=24  soft_k=26.750  top_prob=0.4440
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch 19	Loss: 0.187471, Acc: 30713/32527 (94.42%)
+Validation	Loss: 0.1712, Acc: 13236/13941 (94.94%)
+[k@epoch 19] argmax_k=24  soft_k=26.582  top_prob=0.4549
+No improvement for 4 epoch(s).
+------------------------------------------------
+Train Epoch 20	Loss: 0.194857, Acc: 30614/32527 (94.12%)
+Validation	Loss: 0.1539, Acc: 13304/13941 (95.43%)
+[k@epoch 20] argmax_k=24  soft_k=26.504  top_prob=0.4629
+Validation loss improved 0.154049 -> 0.153926, saving model.
+------------------------------------------------
+Train Epoch 21	Loss: 0.196501, Acc: 30594/32527 (94.06%)
+Validation	Loss: 0.1442, Acc: 13361/13941 (95.84%)
+[k@epoch 21] argmax_k=24  soft_k=26.345  top_prob=0.4791
+Validation loss improved 0.153926 -> 0.144158, saving model.
+------------------------------------------------
+Train Epoch 22	Loss: 0.191906, Acc: 30681/32527 (94.32%)
+Validation	Loss: 0.1504, Acc: 13357/13941 (95.81%)
+[k@epoch 22] argmax_k=24  soft_k=26.121  top_prob=0.4958
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 23	Loss: 0.187035, Acc: 30689/32527 (94.35%)
+Validation	Loss: 0.1534, Acc: 13310/13941 (95.47%)
+[k@epoch 23] argmax_k=24  soft_k=25.998  top_prob=0.5150
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 24	Loss: 0.195841, Acc: 30620/32527 (94.14%)
+Validation	Loss: 0.1375, Acc: 13387/13941 (96.03%)
+[k@epoch 24] argmax_k=24  soft_k=25.814  top_prob=0.5351
+Validation loss improved 0.144158 -> 0.137481, saving model.
+------------------------------------------------
+Train Epoch 25	Loss: 0.164695, Acc: 30932/32527 (95.10%)
+Validation	Loss: 0.1393, Acc: 13373/13941 (95.93%)
+[k@epoch 25] argmax_k=24  soft_k=25.787  top_prob=0.5442
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 26	Loss: 0.175383, Acc: 30808/32527 (94.72%)
+Validation	Loss: 0.1290, Acc: 13413/13941 (96.21%)
+[k@epoch 26] argmax_k=24  soft_k=25.740  top_prob=0.5572
+Validation loss improved 0.137481 -> 0.129018, saving model.
+------------------------------------------------
+Train Epoch 27	Loss: 0.181367, Acc: 30715/32527 (94.43%)
+Validation	Loss: 0.1405, Acc: 13381/13941 (95.98%)
+[k@epoch 27] argmax_k=24  soft_k=25.537  top_prob=0.5818
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 28	Loss: 0.167542, Acc: 30855/32527 (94.86%)
+Validation	Loss: 0.1328, Acc: 13415/13941 (96.23%)
+[k@epoch 28] argmax_k=24  soft_k=25.486  top_prob=0.5947
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 29	Loss: 0.161503, Acc: 30989/32527 (95.27%)
+Validation	Loss: 0.1384, Acc: 13399/13941 (96.11%)
+[k@epoch 29] argmax_k=24  soft_k=25.444  top_prob=0.6078
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch 30	Loss: 0.167174, Acc: 30864/32527 (94.89%)
+Validation	Loss: 0.1366, Acc: 13346/13941 (95.73%)
+[k@epoch 30] argmax_k=24  soft_k=25.360  top_prob=0.6223
+No improvement for 4 epoch(s).
+------------------------------------------------
+Train Epoch 31	Loss: 0.159843, Acc: 30924/32527 (95.07%)
+Validation	Loss: 0.1206, Acc: 13450/13941 (96.48%)
+[k@epoch 31] argmax_k=24  soft_k=25.262  top_prob=0.6334
+Validation loss improved 0.129018 -> 0.120610, saving model.
+------------------------------------------------
+Train Epoch 32	Loss: 0.147310, Acc: 31066/32527 (95.51%)
+Validation	Loss: 0.1247, Acc: 13427/13941 (96.31%)
+[k@epoch 32] argmax_k=24  soft_k=25.212  top_prob=0.6425
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 33	Loss: 0.158538, Acc: 30965/32527 (95.20%)
+Validation	Loss: 0.1257, Acc: 13417/13941 (96.24%)
+[k@epoch 33] argmax_k=24  soft_k=25.074  top_prob=0.6551
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 34	Loss: 0.154621, Acc: 30995/32527 (95.29%)
+Validation	Loss: 0.1253, Acc: 13432/13941 (96.35%)
+[k@epoch 34] argmax_k=24  soft_k=25.003  top_prob=0.6666
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch 35	Loss: 0.145423, Acc: 31089/32527 (95.58%)
+Validation	Loss: 0.1201, Acc: 13455/13941 (96.51%)
+[k@epoch 35] argmax_k=24  soft_k=24.920  top_prob=0.6752
+Validation loss improved 0.120610 -> 0.120077, saving model.
+------------------------------------------------
+Train Epoch 36	Loss: 0.140949, Acc: 31134/32527 (95.72%)
+Validation	Loss: 0.1187, Acc: 13464/13941 (96.58%)
+[k@epoch 36] argmax_k=24  soft_k=24.835  top_prob=0.6849
+Validation loss improved 0.120077 -> 0.118701, saving model.
+------------------------------------------------
+Train Epoch 37	Loss: 0.135285, Acc: 31197/32527 (95.91%)
+Validation	Loss: 0.1226, Acc: 13444/13941 (96.43%)
+[k@epoch 37] argmax_k=24  soft_k=24.823  top_prob=0.6950
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 38	Loss: 0.145909, Acc: 31071/32527 (95.52%)
+Validation	Loss: 0.1287, Acc: 13395/13941 (96.08%)
+[k@epoch 38] argmax_k=24  soft_k=24.780  top_prob=0.7094
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 39	Loss: 0.140341, Acc: 31144/32527 (95.75%)
+Validation	Loss: 0.1295, Acc: 13406/13941 (96.16%)
+[k@epoch 39] argmax_k=24  soft_k=24.708  top_prob=0.7233
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch 40	Loss: 0.137101, Acc: 31190/32527 (95.89%)
+Validation	Loss: 0.1211, Acc: 13466/13941 (96.59%)
+[k@epoch 40] argmax_k=24  soft_k=24.642  top_prob=0.7383
+No improvement for 4 epoch(s).
+------------------------------------------------
+Train Epoch 41	Loss: 0.132734, Acc: 31216/32527 (95.97%)
+Validation	Loss: 0.1279, Acc: 13412/13941 (96.21%)
+[k@epoch 41] argmax_k=24  soft_k=24.569  top_prob=0.7453
+No improvement for 5 epoch(s).
+------------------------------------------------
+Train Epoch 42	Loss: 0.136220, Acc: 31193/32527 (95.90%)
+Validation	Loss: 0.1167, Acc: 13457/13941 (96.53%)
+[k@epoch 42] argmax_k=24  soft_k=24.526  top_prob=0.7494
+Validation loss improved 0.118701 -> 0.116650, saving model.
+------------------------------------------------
+Train Epoch 43	Loss: 0.125020, Acc: 31263/32527 (96.11%)
+Validation	Loss: 0.1215, Acc: 13452/13941 (96.49%)
+[k@epoch 43] argmax_k=24  soft_k=24.515  top_prob=0.7561
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 44	Loss: 0.117572, Acc: 31378/32527 (96.47%)
+Validation	Loss: 0.1112, Acc: 13503/13941 (96.86%)
+[k@epoch 44] argmax_k=24  soft_k=24.514  top_prob=0.7618
+Validation loss improved 0.116650 -> 0.111180, saving model.
+------------------------------------------------
+Train Epoch 45	Loss: 0.128576, Acc: 31259/32527 (96.10%)
+Validation	Loss: 0.1291, Acc: 13418/13941 (96.25%)
+[k@epoch 45] argmax_k=24  soft_k=24.483  top_prob=0.7730
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 46	Loss: 0.139499, Acc: 31147/32527 (95.76%)
+Validation	Loss: 0.1090, Acc: 13496/13941 (96.81%)
+[k@epoch 46] argmax_k=24  soft_k=24.447  top_prob=0.7844
+Validation loss improved 0.111180 -> 0.108991, saving model.
+------------------------------------------------
+Train Epoch 47	Loss: 0.136526, Acc: 31167/32527 (95.82%)
+Validation	Loss: 0.1176, Acc: 13467/13941 (96.60%)
+[k@epoch 47] argmax_k=24  soft_k=24.418  top_prob=0.7912
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 48	Loss: 0.116086, Acc: 31395/32527 (96.52%)
+Validation	Loss: 0.1341, Acc: 13387/13941 (96.03%)
+[k@epoch 48] argmax_k=24  soft_k=24.393  top_prob=0.7942
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 49	Loss: 0.118145, Acc: 31387/32527 (96.50%)
+Validation	Loss: 0.1211, Acc: 13445/13941 (96.44%)
+[k@epoch 49] argmax_k=24  soft_k=24.381  top_prob=0.7991
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch 50	Loss: 0.112165, Acc: 31437/32527 (96.65%)
+Validation	Loss: 0.1309, Acc: 13398/13941 (96.11%)
+[k@epoch 50] argmax_k=24  soft_k=24.384  top_prob=0.8024
+No improvement for 4 epoch(s).
+------------------------------------------------
+Train Epoch 51	Loss: 0.125798, Acc: 31321/32527 (96.29%)
+Validation	Loss: 0.1237, Acc: 13442/13941 (96.42%)
+[k@epoch 51] argmax_k=24  soft_k=24.361  top_prob=0.8102
+No improvement for 5 epoch(s).
+------------------------------------------------
+Train Epoch 52	Loss: 0.110867, Acc: 31457/32527 (96.71%)
+Validation	Loss: 0.1061, Acc: 13485/13941 (96.73%)
+[k@epoch 52] argmax_k=24  soft_k=24.375  top_prob=0.8145
+Validation loss improved 0.108991 -> 0.106123, saving model.
+------------------------------------------------
+Train Epoch 53	Loss: 0.124211, Acc: 31330/32527 (96.32%)
+Validation	Loss: 0.1112, Acc: 13504/13941 (96.87%)
+[k@epoch 53] argmax_k=24  soft_k=24.357  top_prob=0.8218
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 54	Loss: 0.117562, Acc: 31395/32527 (96.52%)
+Validation	Loss: 0.1092, Acc: 13523/13941 (97.00%)
+[k@epoch 54] argmax_k=24  soft_k=24.334  top_prob=0.8304
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 55	Loss: 0.105328, Acc: 31494/32527 (96.82%)
+Validation	Loss: 0.1123, Acc: 13482/13941 (96.71%)
+[k@epoch 55] argmax_k=24  soft_k=24.325  top_prob=0.8332
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch 56	Loss: 0.119747, Acc: 31317/32527 (96.28%)
+Validation	Loss: 0.1295, Acc: 13408/13941 (96.18%)
+[k@epoch 56] argmax_k=24  soft_k=24.309  top_prob=0.8380
+No improvement for 4 epoch(s).
+------------------------------------------------
+Train Epoch 57	Loss: 0.114987, Acc: 31381/32527 (96.48%)
+Validation	Loss: 0.1174, Acc: 13453/13941 (96.50%)
+[k@epoch 57] argmax_k=24  soft_k=24.290  top_prob=0.8443
+No improvement for 5 epoch(s).
+------------------------------------------------
+Train Epoch 58	Loss: 0.109864, Acc: 31446/32527 (96.68%)
+Validation	Loss: 0.1210, Acc: 13463/13941 (96.57%)
+[k@epoch 58] argmax_k=24  soft_k=24.251  top_prob=0.8532
+No improvement for 6 epoch(s).
+------------------------------------------------
+Train Epoch 59	Loss: 0.086678, Acc: 31683/32527 (97.41%)
+Validation	Loss: 0.0979, Acc: 13531/13941 (97.06%)
+[k@epoch 59] argmax_k=24  soft_k=24.250  top_prob=0.8535
+Validation loss improved 0.106123 -> 0.097938, saving model.
+------------------------------------------------
+Train Epoch 60	Loss: 0.079033, Acc: 31768/32527 (97.67%)
+Validation	Loss: 0.0946, Acc: 13551/13941 (97.20%)
+[k@epoch 60] argmax_k=24  soft_k=24.250  top_prob=0.8538
+Validation loss improved 0.097938 -> 0.094637, saving model.
+------------------------------------------------
+Train Epoch 61	Loss: 0.074039, Acc: 31822/32527 (97.83%)
+Validation	Loss: 0.0933, Acc: 13549/13941 (97.19%)
+[k@epoch 61] argmax_k=24  soft_k=24.249  top_prob=0.8541
+Validation loss improved 0.094637 -> 0.093318, saving model.
+------------------------------------------------
+Train Epoch 62	Loss: 0.074762, Acc: 31830/32527 (97.86%)
+Validation	Loss: 0.0918, Acc: 13557/13941 (97.25%)
+[k@epoch 62] argmax_k=24  soft_k=24.250  top_prob=0.8545
+Validation loss improved 0.093318 -> 0.091786, saving model.
+------------------------------------------------
+Train Epoch 63	Loss: 0.081811, Acc: 31769/32527 (97.67%)
+Validation	Loss: 0.0914, Acc: 13560/13941 (97.27%)
+[k@epoch 63] argmax_k=24  soft_k=24.250  top_prob=0.8548
+Validation loss improved 0.091786 -> 0.091394, saving model.
+------------------------------------------------
+Train Epoch 64	Loss: 0.073294, Acc: 31840/32527 (97.89%)
+Validation	Loss: 0.0916, Acc: 13576/13941 (97.38%)
+[k@epoch 64] argmax_k=24  soft_k=24.252  top_prob=0.8552
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 65	Loss: 0.067741, Acc: 31912/32527 (98.11%)
+Validation	Loss: 0.0909, Acc: 13554/13941 (97.22%)
+[k@epoch 65] argmax_k=24  soft_k=24.251  top_prob=0.8554
+Validation loss improved 0.091394 -> 0.090874, saving model.
+------------------------------------------------
+Train Epoch 66	Loss: 0.071174, Acc: 31876/32527 (98.00%)
+Validation	Loss: 0.0900, Acc: 13564/13941 (97.30%)
+[k@epoch 66] argmax_k=24  soft_k=24.253  top_prob=0.8557
+Validation loss improved 0.090874 -> 0.089979, saving model.
+------------------------------------------------
+Train Epoch 67	Loss: 0.074100, Acc: 31846/32527 (97.91%)
+Validation	Loss: 0.0899, Acc: 13572/13941 (97.35%)
+[k@epoch 67] argmax_k=24  soft_k=24.254  top_prob=0.8564
+Validation loss improved 0.089979 -> 0.089891, saving model.
+------------------------------------------------
+Train Epoch 68	Loss: 0.074377, Acc: 31824/32527 (97.84%)
+Validation	Loss: 0.0896, Acc: 13559/13941 (97.26%)
+[k@epoch 68] argmax_k=24  soft_k=24.253  top_prob=0.8573
+Validation loss improved 0.089891 -> 0.089612, saving model.
+------------------------------------------------
+Train Epoch 69	Loss: 0.068641, Acc: 31894/32527 (98.05%)
+Validation	Loss: 0.0903, Acc: 13562/13941 (97.28%)
+[k@epoch 69] argmax_k=24  soft_k=24.254  top_prob=0.8577
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 70	Loss: 0.073393, Acc: 31868/32527 (97.97%)
+Validation	Loss: 0.0897, Acc: 13574/13941 (97.37%)
+[k@epoch 70] argmax_k=24  soft_k=24.255  top_prob=0.8582
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 71	Loss: 0.073715, Acc: 31845/32527 (97.90%)
+Validation	Loss: 0.0886, Acc: 13567/13941 (97.32%)
+[k@epoch 71] argmax_k=24  soft_k=24.255  top_prob=0.8589
+Validation loss improved 0.089612 -> 0.088583, saving model.
+------------------------------------------------
+Train Epoch 72	Loss: 0.070993, Acc: 31874/32527 (97.99%)
+Validation	Loss: 0.0907, Acc: 13584/13941 (97.44%)
+[k@epoch 72] argmax_k=24  soft_k=24.255  top_prob=0.8592
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 73	Loss: 0.071006, Acc: 31878/32527 (98.00%)
+Validation	Loss: 0.0901, Acc: 13572/13941 (97.35%)
+[k@epoch 73] argmax_k=24  soft_k=24.257  top_prob=0.8596
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 74	Loss: 0.066468, Acc: 31922/32527 (98.14%)
+Validation	Loss: 0.0882, Acc: 13574/13941 (97.37%)
+[k@epoch 74] argmax_k=24  soft_k=24.256  top_prob=0.8598
+Validation loss improved 0.088583 -> 0.088156, saving model.
+------------------------------------------------
+Train Epoch 75	Loss: 0.066749, Acc: 31914/32527 (98.12%)
+Validation	Loss: 0.0889, Acc: 13574/13941 (97.37%)
+[k@epoch 75] argmax_k=24  soft_k=24.258  top_prob=0.8601
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 76	Loss: 0.066989, Acc: 31934/32527 (98.18%)
+Validation	Loss: 0.0880, Acc: 13584/13941 (97.44%)
+[k@epoch 76] argmax_k=24  soft_k=24.257  top_prob=0.8601
+Validation loss improved 0.088156 -> 0.087972, saving model.
+------------------------------------------------
+Train Epoch 77	Loss: 0.068405, Acc: 31882/32527 (98.02%)
+Validation	Loss: 0.0891, Acc: 13580/13941 (97.41%)
+[k@epoch 77] argmax_k=24  soft_k=24.256  top_prob=0.8608
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 78	Loss: 0.072270, Acc: 31865/32527 (97.96%)
+Validation	Loss: 0.0877, Acc: 13579/13941 (97.40%)
+[k@epoch 78] argmax_k=24  soft_k=24.258  top_prob=0.8614
+Validation loss improved 0.087972 -> 0.087711, saving model.
+------------------------------------------------
+Train Epoch 79	Loss: 0.067128, Acc: 31919/32527 (98.13%)
+Validation	Loss: 0.0880, Acc: 13570/13941 (97.34%)
+[k@epoch 79] argmax_k=24  soft_k=24.260  top_prob=0.8618
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 80	Loss: 0.064917, Acc: 31941/32527 (98.20%)
+Validation	Loss: 0.0874, Acc: 13577/13941 (97.39%)
+[k@epoch 80] argmax_k=24  soft_k=24.260  top_prob=0.8621
+Validation loss improved 0.087711 -> 0.087426, saving model.
+------------------------------------------------
+Train Epoch 81	Loss: 0.065068, Acc: 31936/32527 (98.18%)
+Validation	Loss: 0.0875, Acc: 13580/13941 (97.41%)
+[k@epoch 81] argmax_k=24  soft_k=24.260  top_prob=0.8623
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch 82	Loss: 0.065998, Acc: 31941/32527 (98.20%)
+Validation	Loss: 0.0887, Acc: 13585/13941 (97.45%)
+[k@epoch 82] argmax_k=24  soft_k=24.260  top_prob=0.8625
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch 83	Loss: 0.064315, Acc: 31966/32527 (98.28%)
+Validation	Loss: 0.0879, Acc: 13579/13941 (97.40%)
+[k@epoch 83] argmax_k=24  soft_k=24.261  top_prob=0.8632
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch 84	Loss: 0.067944, Acc: 31907/32527 (98.09%)
+Validation	Loss: 0.0897, Acc: 13579/13941 (97.40%)
+[k@epoch 84] argmax_k=24  soft_k=24.262  top_prob=0.8636
+No improvement for 4 epoch(s).
+------------------------------------------------
+Train Epoch 85	Loss: 0.065950, Acc: 31934/32527 (98.18%)
+Validation	Loss: 0.0888, Acc: 13586/13941 (97.45%)
+[k@epoch 85] argmax_k=24  soft_k=24.264  top_prob=0.8636
+No improvement for 5 epoch(s).
+------------------------------------------------
+Train Epoch 86	Loss: 0.065080, Acc: 31934/32527 (98.18%)
+Validation	Loss: 0.0898, Acc: 13583/13941 (97.43%)
+[k@epoch 86] argmax_k=24  soft_k=24.266  top_prob=0.8637
+No improvement for 6 epoch(s).
+------------------------------------------------
+Train Epoch 87	Loss: 0.065130, Acc: 31974/32527 (98.30%)
+Validation	Loss: 0.0880, Acc: 13580/13941 (97.41%)
+[k@epoch 87] argmax_k=24  soft_k=24.266  top_prob=0.8638
+No improvement for 7 epoch(s).
+------------------------------------------------
+Train Epoch 88	Loss: 0.061423, Acc: 31982/32527 (98.32%)
+Validation	Loss: 0.0879, Acc: 13580/13941 (97.41%)
+[k@epoch 88] argmax_k=24  soft_k=24.266  top_prob=0.8638
+No improvement for 8 epoch(s).
+------------------------------------------------
+Train Epoch 89	Loss: 0.056192, Acc: 32018/32527 (98.44%)
+Validation	Loss: 0.0876, Acc: 13575/13941 (97.37%)
+[k@epoch 89] argmax_k=24  soft_k=24.266  top_prob=0.8639
+No improvement for 9 epoch(s).
+------------------------------------------------
+Train Epoch 90	Loss: 0.060748, Acc: 31979/32527 (98.32%)
+Validation	Loss: 0.0876, Acc: 13577/13941 (97.39%)
+[k@epoch 90] argmax_k=24  soft_k=24.266  top_prob=0.8639
+No improvement for 10 epoch(s).
+Early stopping at epoch 90.
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/ASKNet-RFF/WiSig/main.py:328: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model_test.load_state_dict(torch.load(save_path, map_location="cpu"))
+
+========================================================================
+Per-epoch k selection summary
+Candidates: [8, 16, 24, 32, 48, 64]
+------------------------------------------------------------------------
+epoch | argmax_k |     soft_k |   top_prob
+------------------------------------------------------------------------
+    0 |        8 |     32.000 |     0.1667
+    1 |        8 |     29.833 |     0.2050
+    2 |       24 |     29.890 |     0.2016
+    3 |       24 |     30.067 |     0.2186
+    4 |       24 |     30.075 |     0.2361
+    5 |       24 |     30.083 |     0.2503
+    6 |       24 |     29.672 |     0.2662
+    7 |       24 |     29.449 |     0.2760
+    8 |       24 |     29.198 |     0.2953
+    9 |       24 |     28.865 |     0.3115
+   10 |       24 |     28.469 |     0.3300
+   11 |       24 |     28.321 |     0.3475
+   12 |       24 |     28.080 |     0.3607
+   13 |       24 |     27.858 |     0.3721
+   14 |       24 |     27.589 |     0.3888
+   15 |       24 |     27.257 |     0.4013
+   16 |       24 |     27.113 |     0.4131
+   17 |       24 |     26.894 |     0.4323
+   18 |       24 |     26.750 |     0.4440
+   19 |       24 |     26.582 |     0.4549
+   20 |       24 |     26.504 |     0.4629
+   21 |       24 |     26.345 |     0.4791
+   22 |       24 |     26.121 |     0.4958
+   23 |       24 |     25.998 |     0.5150
+   24 |       24 |     25.814 |     0.5351
+   25 |       24 |     25.787 |     0.5442
+   26 |       24 |     25.740 |     0.5572
+   27 |       24 |     25.537 |     0.5818
+   28 |       24 |     25.486 |     0.5947
+   29 |       24 |     25.444 |     0.6078
+   30 |       24 |     25.360 |     0.6223
+   31 |       24 |     25.262 |     0.6334
+   32 |       24 |     25.212 |     0.6425
+   33 |       24 |     25.074 |     0.6551
+   34 |       24 |     25.003 |     0.6666
+   35 |       24 |     24.920 |     0.6752
+   36 |       24 |     24.835 |     0.6849
+   37 |       24 |     24.823 |     0.6950
+   38 |       24 |     24.780 |     0.7094
+   39 |       24 |     24.708 |     0.7233
+   40 |       24 |     24.642 |     0.7383
+   41 |       24 |     24.569 |     0.7453
+   42 |       24 |     24.526 |     0.7494
+   43 |       24 |     24.515 |     0.7561
+   44 |       24 |     24.514 |     0.7618
+   45 |       24 |     24.483 |     0.7730
+   46 |       24 |     24.447 |     0.7844
+   47 |       24 |     24.418 |     0.7912
+   48 |       24 |     24.393 |     0.7942
+   49 |       24 |     24.381 |     0.7991
+   50 |       24 |     24.384 |     0.8024
+   51 |       24 |     24.361 |     0.8102
+   52 |       24 |     24.375 |     0.8145
+   53 |       24 |     24.357 |     0.8218
+   54 |       24 |     24.334 |     0.8304
+   55 |       24 |     24.325 |     0.8332
+   56 |       24 |     24.309 |     0.8380
+   57 |       24 |     24.290 |     0.8443
+   58 |       24 |     24.251 |     0.8532
+   59 |       24 |     24.250 |     0.8535
+   60 |       24 |     24.250 |     0.8538
+   61 |       24 |     24.249 |     0.8541
+   62 |       24 |     24.250 |     0.8545
+   63 |       24 |     24.250 |     0.8548
+   64 |       24 |     24.252 |     0.8552
+   65 |       24 |     24.251 |     0.8554
+   66 |       24 |     24.253 |     0.8557
+   67 |       24 |     24.254 |     0.8564
+   68 |       24 |     24.253 |     0.8573
+   69 |       24 |     24.254 |     0.8577
+   70 |       24 |     24.255 |     0.8582
+   71 |       24 |     24.255 |     0.8589
+   72 |       24 |     24.255 |     0.8592
+   73 |       24 |     24.257 |     0.8596
+   74 |       24 |     24.256 |     0.8598
+   75 |       24 |     24.258 |     0.8601
+   76 |       24 |     24.257 |     0.8601
+   77 |       24 |     24.256 |     0.8608
+   78 |       24 |     24.258 |     0.8614
+   79 |       24 |     24.260 |     0.8618
+   80 |       24 |     24.260 |     0.8621
+   81 |       24 |     24.260 |     0.8623
+   82 |       24 |     24.260 |     0.8625
+   83 |       24 |     24.261 |     0.8632
+   84 |       24 |     24.262 |     0.8636
+   85 |       24 |     24.264 |     0.8636
+   86 |       24 |     24.266 |     0.8637
+   87 |       24 |     24.266 |     0.8638
+   88 |       24 |     24.266 |     0.8638
+   89 |       24 |     24.266 |     0.8639
+   90 |       24 |     24.266 |     0.8639
+------------------------------------------------------------------------
+Final selected k (last epoch): 24
+Most frequent k across epochs: 24 (89/91 epochs)
+========================================================================
+
+[k-trace] wrote logs/ManyRx_CRD_date1_2_round1_seed2024_ps64_d128_mlp2.0.k_trace.txt
+[k@test] argmax_k=24  soft_k=24.260  top_prob=0.8621
+Test Accuracy: 0.9003

@@ -1,0 +1,9 @@
+CRf       n 15800 (bad  494) | spectral J  92.81  B  93.33 | waveform J  84.12  P-aug  85.92 | bad: J  50.00  P-aug  57.69 | ours J  93.54  two models  94.22
+CRDf      n 15800 (bad  610) | spectral J  90.75  B  91.68 | waveform J  76.52  P-aug  84.22 | bad: J  60.16  P-aug  73.93 | ours J  91.67  two models  93.15
+seen_same n 13941 (bad 1266) | spectral J  93.62  B  93.06 | waveform J  95.76  P-aug  95.86 | bad: J  80.09  P-aug  79.94 | ours J  95.47  two models  95.48
+seen_d34  n 46975 (bad 4616) | spectral J  91.38  B  90.84 | waveform J  89.58  P-aug  92.87 | bad: J  64.49  P-aug  67.09 | ours J  93.28  two models  93.37
+criterion 1_spectral_minus_B: {'CRf': np.float64(-0.5189873417721458), 'CRDf': np.float64(-0.9303797468354418)}  threshold -2.0  -> pass
+criterion 2_waveform_minus_Paug_bad: -11.050724637681153  threshold -5.0  -> FAIL
+criterion 3_ours_minus_two_models: {'CRf': np.float64(-0.6772151898734222), 'CRDf': np.float64(-1.4746835443038009)}  threshold -1.0  -> FAIL
+PILOT: NO-GO
+-> night_1130/exp40_pilot_eval.json

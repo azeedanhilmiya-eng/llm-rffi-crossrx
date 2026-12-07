@@ -1,0 +1,1123 @@
+== 2026年 12月 05日 星期六 14:00:45 CST exp78w start
+9544322331cba0eaaa7d9c4cbc04ba35  pilot/q1205_02_exp78w.sh
+01dc9b8e67b52d471f66ec08cef1cb0b  pilot/small_run21.py
+351 MiB, 24564 MiB
+== 2026年 12月 05日 星期六 14:00:45 CST exp78w smoke (ManySig, inner 0/3)
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [3, 4, 5] (outer test [0, 1, 2] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [3, 4, 5] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s]   shift_aug check: 52/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s] ep 1 train 1.8702 / 16.37%  val 1.8034 / 20.69%  lr 1.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s] stop at epoch 1 (max_steps), best val loss 1.8034
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      2s] eval seen_same 20.69 seen_d34 20.36 CR 20.36 CRD 19.22
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      2s] CR zero-padded shifts: {'zshift8': 16.97222222222222, 'zshift16': 14.805555555555555}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      2s] DONE
+== 2026年 12月 05日 星期六 14:00:49 CST exp78w smoke ok
+== 2026年 12月 05日 星期六 14:00:49 CST run smallT_ManySig_d64_noaug_in0of3_r0_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [3, 4, 5] (outer test [0, 1, 2] unused)
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [3, 4, 5] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      0s] TinyB arm T classes 6 shift_aug 0.0 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      1s] ep 1 train 1.8364 / 17.86%  val 1.7808 / 18.38%  lr 2.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      1s] ep 2 train 1.6868 / 29.21%  val 1.4040 / 47.13%  lr 4.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      1s] ep 3 train 1.2126 / 52.44%  val 0.8940 / 69.26%  lr 6.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      2s] ep 4 train 0.6606 / 75.95%  val 0.4437 / 87.22%  lr 8.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      2s] ep 5 train 0.3198 / 90.81%  val 0.2189 / 94.72%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      2s] ep 6 train 0.1764 / 95.08%  val 0.1851 / 95.23%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      2s] ep 7 train 0.1089 / 97.28%  val 0.1486 / 96.90%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      2s] ep 8 train 0.0768 / 98.10%  val 0.1392 / 96.71%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      2s] ep 9 train 0.0712 / 98.25%  val 0.1567 / 96.85%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      3s] ep 10 train 0.0577 / 98.53%  val 0.1656 / 96.30%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      3s] ep 11 train 0.0616 / 98.41%  val 0.1340 / 97.13%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      3s] ep 12 train 0.0417 / 98.89%  val 0.1531 / 97.31%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      3s] ep 13 train 0.0378 / 98.95%  val 0.1520 / 96.90%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      3s] ep 14 train 0.0289 / 99.23%  val 0.1556 / 96.85%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      3s] ep 15 train 0.0160 / 99.62%  val 0.1726 / 96.48%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      4s] ep 16 train 0.0220 / 99.40%  val 0.1580 / 97.13%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      4s] ep 17 train 0.0159 / 99.54%  val 0.1605 / 97.18%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      4s] ep 18 train 0.0069 / 99.80%  val 0.1538 / 97.27%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      4s] ep 19 train 0.0051 / 99.92%  val 0.1537 / 97.27%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      4s] ep 20 train 0.0043 / 99.92%  val 0.1518 / 97.31%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      4s] ep 21 train 0.0044 / 99.92%  val 0.1509 / 97.36%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      4s] stop at epoch 21 (early stopping), best val loss 0.1340
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      5s] eval seen_same 97.13 seen_d34 96.54 CR 91.08 CRD 90.14
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      5s] CR zero-padded shifts: {'zshift8': 65.36111111111111, 'zshift16': 33.0}
+[small_run smallT_ManySig_d64_noaug_in0of3_r0_s2023      5s] DONE
+== 2026年 12月 05日 星期六 14:00:55 CST run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [3, 4, 5] (outer test [0, 1, 2] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [3, 4, 5] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s]   shift_aug check: 52/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      1s] ep 1 train 1.8366 / 17.76%  val 1.7816 / 18.15%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      2s] ep 2 train 1.6978 / 28.31%  val 1.4160 / 46.48%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      2s] ep 3 train 1.2505 / 49.56%  val 0.9063 / 67.27%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      2s] ep 4 train 0.7161 / 72.64%  val 0.6455 / 75.93%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      3s] ep 5 train 0.4109 / 86.29%  val 0.2532 / 93.80%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      3s] ep 6 train 0.2287 / 93.71%  val 0.1368 / 96.81%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      4s] ep 7 train 0.1538 / 96.01%  val 0.1307 / 96.57%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      4s] ep 8 train 0.1127 / 97.10%  val 0.1139 / 97.13%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      4s] ep 9 train 0.0972 / 97.30%  val 0.1157 / 97.18%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      5s] ep 10 train 0.0938 / 97.40%  val 0.1044 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      5s] ep 11 train 0.0812 / 97.68%  val 0.1019 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      5s] ep 12 train 0.0774 / 97.80%  val 0.1001 / 97.22%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      6s] ep 13 train 0.0798 / 97.56%  val 0.0913 / 97.45%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      6s] ep 14 train 0.0651 / 98.13%  val 0.0936 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      7s] ep 15 train 0.0639 / 97.94%  val 0.1199 / 96.67%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      7s] ep 16 train 0.0645 / 98.08%  val 0.0944 / 97.50%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      7s] ep 17 train 0.0632 / 98.21%  val 0.0905 / 97.27%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      8s] ep 18 train 0.0545 / 98.45%  val 0.0962 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      8s] ep 19 train 0.0559 / 98.29%  val 0.0912 / 97.36%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      8s] ep 20 train 0.0620 / 98.02%  val 0.0830 / 97.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      9s] ep 21 train 0.0490 / 98.27%  val 0.0848 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      9s] ep 22 train 0.0523 / 98.49%  val 0.0879 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023      9s] ep 23 train 0.0575 / 98.04%  val 0.0862 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     10s] ep 24 train 0.0485 / 98.49%  val 0.0905 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     10s] ep 25 train 0.0518 / 98.45%  val 0.0866 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     11s] ep 26 train 0.0475 / 98.63%  val 0.0829 / 97.64%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     11s] ep 27 train 0.0473 / 98.37%  val 0.0954 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     11s] ep 28 train 0.0462 / 98.57%  val 0.0913 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     12s] ep 29 train 0.0443 / 98.43%  val 0.0907 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     12s] ep 30 train 0.0380 / 98.77%  val 0.0894 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     12s] ep 31 train 0.0376 / 98.83%  val 0.0890 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     13s] ep 32 train 0.0302 / 99.19%  val 0.0853 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     13s] ep 33 train 0.0265 / 99.05%  val 0.0834 / 97.87%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     14s] ep 34 train 0.0206 / 99.38%  val 0.0841 / 98.01%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     14s] ep 35 train 0.0237 / 99.38%  val 0.0842 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     14s] ep 36 train 0.0236 / 99.33%  val 0.0828 / 98.06%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     15s] ep 37 train 0.0220 / 99.31%  val 0.0824 / 98.10%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     15s] ep 38 train 0.0199 / 99.44%  val 0.0827 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     15s] ep 39 train 0.0219 / 99.38%  val 0.0816 / 97.96%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     16s] ep 40 train 0.0240 / 99.19%  val 0.0830 / 97.92%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     16s] ep 41 train 0.0224 / 99.42%  val 0.0819 / 97.96%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     17s] ep 42 train 0.0236 / 99.35%  val 0.0816 / 98.10%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     17s] ep 43 train 0.0202 / 99.44%  val 0.0814 / 98.06%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     17s] ep 44 train 0.0173 / 99.46%  val 0.0815 / 98.10%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     18s] ep 45 train 0.0211 / 99.31%  val 0.0818 / 98.01%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     18s] ep 46 train 0.0220 / 99.35%  val 0.0830 / 97.96%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     18s] ep 47 train 0.0156 / 99.44%  val 0.0843 / 97.96%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     19s] ep 48 train 0.0204 / 99.37%  val 0.0834 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     19s] ep 49 train 0.0193 / 99.48%  val 0.0848 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     20s] ep 50 train 0.0196 / 99.42%  val 0.0848 / 98.10%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     20s] ep 51 train 0.0178 / 99.44%  val 0.0848 / 98.15%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     20s] ep 52 train 0.0174 / 99.35%  val 0.0848 / 98.15%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     21s] ep 53 train 0.0212 / 99.42%  val 0.0846 / 98.15%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     21s] stop at epoch 53 (early stopping), best val loss 0.0814
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     21s] eval seen_same 98.06 seen_d34 97.99 CR 93.39 CRD 95.33
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     21s] CR zero-padded shifts: {'zshift8': 74.5, 'zshift16': 40.86111111111111}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r0_s2023     21s] DONE
+== 2026年 12月 05日 星期六 14:01:17 CST run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [3, 4, 5] (outer test [0, 1, 2] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [3, 4, 5] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      1s] ep 1 train 1.8375 / 17.40%  val 1.7829 / 18.29%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      2s] ep 2 train 1.7089 / 27.58%  val 1.4300 / 46.34%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      2s] ep 3 train 1.2657 / 48.59%  val 0.9436 / 64.68%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      2s] ep 4 train 0.7560 / 70.73%  val 0.5085 / 84.31%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      3s] ep 5 train 0.4025 / 87.56%  val 0.2208 / 94.54%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      3s] ep 6 train 0.2557 / 92.46%  val 0.1443 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      4s] ep 7 train 0.1836 / 95.06%  val 0.1241 / 96.99%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      4s] ep 8 train 0.1280 / 96.53%  val 0.1239 / 96.85%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      4s] ep 9 train 0.0998 / 97.30%  val 0.1121 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      5s] ep 10 train 0.1009 / 97.16%  val 0.1011 / 97.41%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      5s] ep 11 train 0.0920 / 97.36%  val 0.1064 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      5s] ep 12 train 0.0840 / 97.76%  val 0.0916 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      6s] ep 13 train 0.0722 / 97.86%  val 0.1019 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      6s] ep 14 train 0.0844 / 97.44%  val 0.0938 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      7s] ep 15 train 0.0812 / 97.64%  val 0.0947 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      7s] ep 16 train 0.0795 / 97.50%  val 0.0898 / 97.59%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      7s] ep 17 train 0.0893 / 97.36%  val 0.0853 / 97.50%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      8s] ep 18 train 0.0623 / 98.04%  val 0.0881 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      8s] ep 19 train 0.0580 / 98.15%  val 0.0865 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      9s] ep 20 train 0.0535 / 98.31%  val 0.0842 / 97.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      9s] ep 21 train 0.0557 / 98.29%  val 0.0795 / 97.92%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023      9s] ep 22 train 0.0510 / 98.41%  val 0.0900 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     10s] ep 23 train 0.0546 / 98.27%  val 0.0994 / 96.90%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     10s] ep 24 train 0.0689 / 97.86%  val 0.0891 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     10s] ep 25 train 0.0576 / 98.00%  val 0.0863 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     11s] ep 26 train 0.0520 / 98.45%  val 0.0934 / 97.22%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     11s] ep 27 train 0.0557 / 98.37%  val 0.0852 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     11s] ep 28 train 0.0434 / 98.63%  val 0.0749 / 97.73%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     12s] ep 29 train 0.0385 / 98.87%  val 0.0743 / 97.73%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     12s] ep 30 train 0.0345 / 98.97%  val 0.0749 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     13s] ep 31 train 0.0336 / 99.07%  val 0.0756 / 97.64%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     13s] ep 32 train 0.0380 / 98.89%  val 0.0761 / 97.69%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     13s] ep 33 train 0.0362 / 98.83%  val 0.0748 / 97.73%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     14s] ep 34 train 0.0327 / 98.89%  val 0.0749 / 97.73%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     14s] ep 35 train 0.0319 / 99.11%  val 0.0749 / 97.82%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     15s] ep 36 train 0.0328 / 98.93%  val 0.0748 / 97.82%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     15s] ep 37 train 0.0317 / 99.19%  val 0.0747 / 97.78%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     15s] ep 38 train 0.0332 / 98.99%  val 0.0747 / 97.82%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     16s] ep 39 train 0.0321 / 99.07%  val 0.0748 / 97.78%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     16s] stop at epoch 39 (early stopping), best val loss 0.0743
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     16s] eval seen_same 97.73 seen_d34 97.82 CR 91.81 CRD 94.06
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     16s] CR zero-padded shifts: {'zshift8': 79.16666666666666, 'zshift16': 40.88888888888889}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r0_s2023     16s] DONE
+== 2026年 12月 05日 星期六 14:01:34 CST run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [3, 4, 5] (outer test [0, 1, 2] unused)
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [3, 4, 5] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      1s] ep 1 train 1.8401 / 17.10%  val 1.7857 / 17.64%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      2s] ep 2 train 1.7323 / 26.03%  val 1.4765 / 44.35%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      2s] ep 3 train 1.3181 / 46.05%  val 0.9807 / 63.38%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      2s] ep 4 train 0.8299 / 66.11%  val 0.5385 / 82.27%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      3s] ep 5 train 0.5271 / 82.00%  val 0.2796 / 93.75%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      3s] ep 6 train 0.2913 / 91.63%  val 0.2232 / 93.80%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      3s] ep 7 train 0.2183 / 93.77%  val 0.1389 / 96.99%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      4s] ep 8 train 0.1512 / 95.58%  val 0.1238 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      4s] ep 9 train 0.1448 / 95.46%  val 0.1235 / 96.99%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      5s] ep 10 train 0.1163 / 96.69%  val 0.1033 / 97.36%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      5s] ep 11 train 0.0968 / 97.20%  val 0.0929 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      5s] ep 12 train 0.0912 / 97.26%  val 0.1025 / 97.50%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      6s] ep 13 train 0.0977 / 97.06%  val 0.0938 / 97.55%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      6s] ep 14 train 0.0978 / 96.67%  val 0.1034 / 97.36%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      6s] ep 15 train 0.0883 / 97.36%  val 0.0926 / 97.59%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      7s] ep 16 train 0.0774 / 97.64%  val 0.0939 / 97.78%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      7s] ep 17 train 0.0647 / 98.10%  val 0.0921 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      8s] ep 18 train 0.0678 / 98.02%  val 0.0851 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      8s] ep 19 train 0.0716 / 97.72%  val 0.0802 / 97.87%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      8s] ep 20 train 0.0660 / 97.92%  val 0.0846 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      9s] ep 21 train 0.0639 / 98.08%  val 0.0828 / 97.87%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      9s] ep 22 train 0.0559 / 98.08%  val 0.0887 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023      9s] ep 23 train 0.0652 / 98.00%  val 0.0754 / 98.06%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     10s] ep 24 train 0.0722 / 97.74%  val 0.0860 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     10s] ep 25 train 0.0807 / 97.34%  val 0.0914 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     11s] ep 26 train 0.0635 / 97.94%  val 0.0812 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     11s] ep 27 train 0.0515 / 98.12%  val 0.0761 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     11s] ep 28 train 0.0473 / 98.43%  val 0.0845 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     12s] ep 29 train 0.0459 / 98.55%  val 0.0834 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     12s] ep 30 train 0.0415 / 98.79%  val 0.0794 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     12s] ep 31 train 0.0414 / 98.65%  val 0.0803 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     13s] ep 32 train 0.0416 / 98.69%  val 0.0783 / 97.82%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     13s] ep 33 train 0.0403 / 98.71%  val 0.0781 / 97.82%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     13s] stop at epoch 33 (early stopping), best val loss 0.0754
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     13s] eval seen_same 98.06 seen_d34 97.83 CR 93.64 CRD 94.17
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     13s] CR zero-padded shifts: {'zshift8': 81.27777777777779, 'zshift16': 47.333333333333336}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r0_s2023     13s] DONE
+== 2026年 12月 05日 星期六 14:01:49 CST run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [3, 4, 5] (outer test [0, 1, 2] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [3, 4, 5] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      1s]   shift_aug check: 69/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      1s] ep 1 train 1.8382 / 17.66%  val 1.7876 / 17.96%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      2s] ep 2 train 1.7524 / 23.97%  val 1.5532 / 43.47%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      2s] ep 3 train 1.4195 / 40.93%  val 1.1576 / 55.60%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      2s] ep 4 train 1.0233 / 58.37%  val 0.6435 / 73.15%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      3s] ep 5 train 0.6607 / 76.41%  val 0.3656 / 89.54%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      3s] ep 6 train 0.4663 / 84.19%  val 0.2929 / 92.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      4s] ep 7 train 0.3246 / 89.62%  val 0.1498 / 96.48%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      4s] ep 8 train 0.2704 / 91.41%  val 0.1392 / 96.76%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      4s] ep 9 train 0.2165 / 93.19%  val 0.1213 / 97.08%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      5s] ep 10 train 0.2003 / 93.93%  val 0.1037 / 97.13%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      5s] ep 11 train 0.1682 / 94.68%  val 0.0971 / 97.50%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      5s] ep 12 train 0.1448 / 95.52%  val 0.0927 / 97.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      6s] ep 13 train 0.1301 / 96.11%  val 0.0907 / 97.59%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      6s] ep 14 train 0.1176 / 96.61%  val 0.0895 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      7s] ep 15 train 0.1121 / 96.41%  val 0.0952 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      7s] ep 16 train 0.1137 / 96.27%  val 0.0875 / 97.64%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      7s] ep 17 train 0.1141 / 96.55%  val 0.0813 / 97.78%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      8s] ep 18 train 0.0971 / 96.88%  val 0.0817 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      8s] ep 19 train 0.0889 / 97.32%  val 0.1001 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      8s] ep 20 train 0.0930 / 97.12%  val 0.0830 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      9s] ep 21 train 0.0894 / 97.08%  val 0.0930 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023      9s] ep 22 train 0.0805 / 97.54%  val 0.0830 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     10s] ep 23 train 0.0807 / 97.60%  val 0.0785 / 97.82%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     10s] ep 24 train 0.0761 / 97.90%  val 0.0738 / 97.87%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     10s] ep 25 train 0.0823 / 97.36%  val 0.0761 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     11s] ep 26 train 0.0721 / 97.66%  val 0.0750 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     11s] ep 27 train 0.0689 / 98.08%  val 0.0752 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     11s] ep 28 train 0.0657 / 97.98%  val 0.0719 / 98.01%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     12s] ep 29 train 0.0647 / 97.90%  val 0.0698 / 97.92%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     12s] ep 30 train 0.0770 / 97.62%  val 0.0846 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     13s] ep 31 train 0.0853 / 97.36%  val 0.0747 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     13s] ep 32 train 0.0611 / 98.06%  val 0.0832 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     13s] ep 33 train 0.0508 / 98.43%  val 0.0745 / 98.06%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     14s] ep 34 train 0.0592 / 98.17%  val 0.0758 / 97.87%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     14s] ep 35 train 0.0560 / 98.35%  val 0.0803 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     14s] ep 36 train 0.0553 / 98.37%  val 0.0782 / 98.10%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     15s] ep 37 train 0.0502 / 98.41%  val 0.0779 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     15s] ep 38 train 0.0436 / 98.81%  val 0.0797 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     16s] ep 39 train 0.0464 / 98.59%  val 0.0765 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     16s] stop at epoch 39 (early stopping), best val loss 0.0698
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     16s] eval seen_same 97.92 seen_d34 98.03 CR 91.67 CRD 92.64
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     16s] CR zero-padded shifts: {'zshift8': 87.36111111111111, 'zshift16': 71.91666666666666}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r0_s2023     16s] DONE
+== 2026年 12月 05日 星期六 14:02:06 CST run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [3, 4, 5] (outer test [0, 1, 2] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [3, 4, 5] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      1s] ep 1 train 1.8391 / 17.54%  val 1.7904 / 17.73%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      2s] ep 2 train 1.7729 / 21.43%  val 1.6329 / 40.69%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      2s] ep 3 train 1.5318 / 36.05%  val 1.1422 / 56.02%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      2s] ep 4 train 1.1357 / 53.99%  val 0.6588 / 75.37%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      3s] ep 5 train 0.8390 / 67.96%  val 0.4269 / 85.23%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      3s] ep 6 train 0.7082 / 72.80%  val 0.3427 / 91.85%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      3s] ep 7 train 0.5187 / 81.67%  val 0.2289 / 91.62%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      4s] ep 8 train 0.4690 / 83.25%  val 0.1640 / 96.16%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      4s] ep 9 train 0.4008 / 85.75%  val 0.1582 / 95.65%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      5s] ep 10 train 0.3446 / 87.86%  val 0.1136 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      5s] ep 11 train 0.3029 / 89.56%  val 0.1055 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      5s] ep 12 train 0.2859 / 89.86%  val 0.0901 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      6s] ep 13 train 0.2781 / 90.02%  val 0.0851 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      6s] ep 14 train 0.2313 / 92.20%  val 0.0874 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      6s] ep 15 train 0.1994 / 93.23%  val 0.0943 / 97.55%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      7s] ep 16 train 0.2316 / 92.14%  val 0.0773 / 97.96%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      7s] ep 17 train 0.1942 / 93.39%  val 0.0817 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      8s] ep 18 train 0.1907 / 93.71%  val 0.0764 / 98.15%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      8s] ep 19 train 0.1642 / 94.62%  val 0.0775 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      8s] ep 20 train 0.1525 / 95.00%  val 0.0790 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      9s] ep 21 train 0.1612 / 94.25%  val 0.0761 / 97.87%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023      9s] ep 22 train 0.1532 / 94.78%  val 0.0845 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     10s] ep 23 train 0.1453 / 94.82%  val 0.0823 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     10s] ep 24 train 0.1447 / 94.96%  val 0.0686 / 98.33%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     10s] ep 25 train 0.1294 / 95.56%  val 0.0672 / 98.33%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     11s] ep 26 train 0.1222 / 96.15%  val 0.0738 / 98.06%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     11s] ep 27 train 0.1132 / 96.33%  val 0.0699 / 98.19%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     11s] ep 28 train 0.1104 / 96.43%  val 0.0828 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     12s] ep 29 train 0.1156 / 96.33%  val 0.0791 / 98.15%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     12s] ep 30 train 0.1226 / 95.71%  val 0.0674 / 98.19%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     13s] ep 31 train 0.1015 / 96.61%  val 0.0703 / 98.15%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     13s] ep 32 train 0.0920 / 96.67%  val 0.0671 / 98.33%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     13s] ep 33 train 0.0782 / 97.52%  val 0.0662 / 98.33%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     14s] ep 34 train 0.0746 / 97.78%  val 0.0674 / 98.29%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     14s] ep 35 train 0.0724 / 97.66%  val 0.0663 / 98.29%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     14s] ep 36 train 0.0780 / 97.74%  val 0.0662 / 98.33%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     15s] ep 37 train 0.0734 / 97.70%  val 0.0658 / 98.33%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     15s] ep 38 train 0.0671 / 98.02%  val 0.0664 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     15s] ep 39 train 0.0723 / 97.72%  val 0.0670 / 98.43%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     16s] ep 40 train 0.0674 / 97.98%  val 0.0680 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     16s] ep 41 train 0.0633 / 98.13%  val 0.0684 / 98.24%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     17s] ep 42 train 0.0668 / 98.02%  val 0.0684 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     17s] ep 43 train 0.0653 / 97.90%  val 0.0670 / 98.33%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     17s] ep 44 train 0.0747 / 97.54%  val 0.0669 / 98.29%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     18s] ep 45 train 0.0662 / 98.13%  val 0.0670 / 98.29%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     18s] ep 46 train 0.0705 / 97.84%  val 0.0669 / 98.29%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     18s] ep 47 train 0.0645 / 98.17%  val 0.0669 / 98.29%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     18s] stop at epoch 47 (early stopping), best val loss 0.0658
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     19s] eval seen_same 98.33 seen_d34 98.24 CR 93.69 CRD 92.97
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     19s] CR zero-padded shifts: {'zshift8': 87.41666666666667, 'zshift16': 80.33333333333333}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r0_s2023     19s] DONE
+== 2026年 12月 05日 星期六 14:02:26 CST run smallT_ManySig_d64_noaug_in0of3_r1_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [0, 1, 2] (outer test [3, 4, 5] unused)
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      0s] TinyB arm T classes 6 shift_aug 0.0 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      1s] ep 1 train 1.8364 / 17.86%  val 1.7808 / 18.38%  lr 2.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      1s] ep 2 train 1.6868 / 29.21%  val 1.4040 / 47.13%  lr 4.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      1s] ep 3 train 1.2126 / 52.44%  val 0.8940 / 69.26%  lr 6.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      2s] ep 4 train 0.6606 / 75.95%  val 0.4437 / 87.22%  lr 8.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      2s] ep 5 train 0.3198 / 90.81%  val 0.2189 / 94.72%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      2s] ep 6 train 0.1764 / 95.08%  val 0.1851 / 95.23%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      2s] ep 7 train 0.1089 / 97.28%  val 0.1486 / 96.90%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      2s] ep 8 train 0.0768 / 98.10%  val 0.1392 / 96.71%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      3s] ep 9 train 0.0712 / 98.25%  val 0.1567 / 96.85%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      3s] ep 10 train 0.0577 / 98.53%  val 0.1656 / 96.30%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      3s] ep 11 train 0.0616 / 98.41%  val 0.1340 / 97.13%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      3s] ep 12 train 0.0417 / 98.89%  val 0.1531 / 97.31%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      3s] ep 13 train 0.0378 / 98.95%  val 0.1520 / 96.90%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      3s] ep 14 train 0.0289 / 99.23%  val 0.1556 / 96.85%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      4s] ep 15 train 0.0160 / 99.62%  val 0.1726 / 96.48%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      4s] ep 16 train 0.0220 / 99.40%  val 0.1580 / 97.13%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      4s] ep 17 train 0.0159 / 99.54%  val 0.1605 / 97.18%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      4s] ep 18 train 0.0069 / 99.80%  val 0.1538 / 97.27%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      4s] ep 19 train 0.0051 / 99.92%  val 0.1537 / 97.27%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      5s] ep 20 train 0.0043 / 99.92%  val 0.1518 / 97.31%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      5s] ep 21 train 0.0044 / 99.92%  val 0.1509 / 97.36%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      5s] stop at epoch 21 (early stopping), best val loss 0.1340
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      5s] eval seen_same 97.13 seen_d34 96.54 CR 88.42 CRD 86.33
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      5s] CR zero-padded shifts: {'zshift8': 65.83333333333333, 'zshift16': 29.527777777777775}
+[small_run smallT_ManySig_d64_noaug_in0of3_r1_s2023      5s] DONE
+== 2026年 12月 05日 星期六 14:02:32 CST run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [0, 1, 2] (outer test [3, 4, 5] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      1s]   shift_aug check: 52/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      1s] ep 1 train 1.8366 / 17.76%  val 1.7816 / 18.15%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      2s] ep 2 train 1.6978 / 28.31%  val 1.4160 / 46.48%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      2s] ep 3 train 1.2505 / 49.56%  val 0.9063 / 67.27%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      2s] ep 4 train 0.7161 / 72.64%  val 0.6455 / 75.93%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      3s] ep 5 train 0.4109 / 86.29%  val 0.2532 / 93.80%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      3s] ep 6 train 0.2287 / 93.71%  val 0.1368 / 96.81%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      3s] ep 7 train 0.1538 / 96.01%  val 0.1307 / 96.57%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      4s] ep 8 train 0.1127 / 97.10%  val 0.1139 / 97.13%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      4s] ep 9 train 0.0972 / 97.30%  val 0.1157 / 97.18%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      5s] ep 10 train 0.0938 / 97.40%  val 0.1044 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      5s] ep 11 train 0.0812 / 97.68%  val 0.1019 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      5s] ep 12 train 0.0774 / 97.80%  val 0.1001 / 97.22%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      6s] ep 13 train 0.0798 / 97.56%  val 0.0913 / 97.45%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      6s] ep 14 train 0.0651 / 98.13%  val 0.0936 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      7s] ep 15 train 0.0639 / 97.94%  val 0.1199 / 96.67%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      7s] ep 16 train 0.0645 / 98.08%  val 0.0944 / 97.50%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      7s] ep 17 train 0.0632 / 98.21%  val 0.0905 / 97.27%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      8s] ep 18 train 0.0545 / 98.45%  val 0.0962 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      8s] ep 19 train 0.0559 / 98.29%  val 0.0912 / 97.36%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      8s] ep 20 train 0.0620 / 98.02%  val 0.0830 / 97.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      9s] ep 21 train 0.0490 / 98.27%  val 0.0848 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023      9s] ep 22 train 0.0523 / 98.49%  val 0.0879 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     10s] ep 23 train 0.0575 / 98.04%  val 0.0862 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     10s] ep 24 train 0.0485 / 98.49%  val 0.0905 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     10s] ep 25 train 0.0518 / 98.45%  val 0.0866 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     11s] ep 26 train 0.0475 / 98.63%  val 0.0829 / 97.64%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     11s] ep 27 train 0.0473 / 98.37%  val 0.0954 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     11s] ep 28 train 0.0462 / 98.57%  val 0.0913 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     12s] ep 29 train 0.0443 / 98.43%  val 0.0907 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     12s] ep 30 train 0.0380 / 98.77%  val 0.0894 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     12s] ep 31 train 0.0376 / 98.83%  val 0.0890 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     13s] ep 32 train 0.0302 / 99.19%  val 0.0853 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     13s] ep 33 train 0.0265 / 99.05%  val 0.0834 / 97.87%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     14s] ep 34 train 0.0206 / 99.38%  val 0.0841 / 98.01%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     14s] ep 35 train 0.0237 / 99.38%  val 0.0842 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     14s] ep 36 train 0.0236 / 99.33%  val 0.0828 / 98.06%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     15s] ep 37 train 0.0220 / 99.31%  val 0.0824 / 98.10%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     15s] ep 38 train 0.0199 / 99.44%  val 0.0827 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     15s] ep 39 train 0.0219 / 99.38%  val 0.0816 / 97.96%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     16s] ep 40 train 0.0240 / 99.19%  val 0.0830 / 97.92%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     16s] ep 41 train 0.0224 / 99.42%  val 0.0819 / 97.96%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     17s] ep 42 train 0.0236 / 99.35%  val 0.0816 / 98.10%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     17s] ep 43 train 0.0202 / 99.44%  val 0.0814 / 98.06%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     17s] ep 44 train 0.0173 / 99.46%  val 0.0815 / 98.10%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     18s] ep 45 train 0.0211 / 99.31%  val 0.0818 / 98.01%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     18s] ep 46 train 0.0220 / 99.35%  val 0.0830 / 97.96%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     18s] ep 47 train 0.0156 / 99.44%  val 0.0843 / 97.96%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     19s] ep 48 train 0.0204 / 99.37%  val 0.0834 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     19s] ep 49 train 0.0193 / 99.48%  val 0.0848 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     20s] ep 50 train 0.0196 / 99.42%  val 0.0848 / 98.10%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     20s] ep 51 train 0.0178 / 99.44%  val 0.0848 / 98.15%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     20s] ep 52 train 0.0174 / 99.35%  val 0.0848 / 98.15%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     21s] ep 53 train 0.0212 / 99.42%  val 0.0846 / 98.15%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     21s] stop at epoch 53 (early stopping), best val loss 0.0814
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     21s] eval seen_same 98.06 seen_d34 97.99 CR 90.33 CRD 87.22
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     21s] CR zero-padded shifts: {'zshift8': 73.33333333333333, 'zshift16': 38.88888888888889}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r1_s2023     21s] DONE
+== 2026年 12月 05日 星期六 14:02:54 CST run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [0, 1, 2] (outer test [3, 4, 5] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      1s] ep 1 train 1.8375 / 17.40%  val 1.7829 / 18.29%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      2s] ep 2 train 1.7089 / 27.58%  val 1.4300 / 46.34%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      2s] ep 3 train 1.2657 / 48.59%  val 0.9436 / 64.68%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      2s] ep 4 train 0.7560 / 70.73%  val 0.5085 / 84.31%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      3s] ep 5 train 0.4025 / 87.56%  val 0.2208 / 94.54%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      3s] ep 6 train 0.2557 / 92.46%  val 0.1443 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      4s] ep 7 train 0.1836 / 95.06%  val 0.1241 / 96.99%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      4s] ep 8 train 0.1280 / 96.53%  val 0.1239 / 96.85%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      4s] ep 9 train 0.0998 / 97.30%  val 0.1121 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      5s] ep 10 train 0.1009 / 97.16%  val 0.1011 / 97.41%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      5s] ep 11 train 0.0920 / 97.36%  val 0.1064 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      6s] ep 12 train 0.0840 / 97.76%  val 0.0916 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      6s] ep 13 train 0.0722 / 97.86%  val 0.1019 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      6s] ep 14 train 0.0844 / 97.44%  val 0.0938 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      7s] ep 15 train 0.0812 / 97.64%  val 0.0947 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      7s] ep 16 train 0.0795 / 97.50%  val 0.0898 / 97.59%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      8s] ep 17 train 0.0893 / 97.36%  val 0.0853 / 97.50%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      8s] ep 18 train 0.0623 / 98.04%  val 0.0881 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      8s] ep 19 train 0.0580 / 98.15%  val 0.0865 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      9s] ep 20 train 0.0535 / 98.31%  val 0.0842 / 97.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      9s] ep 21 train 0.0557 / 98.29%  val 0.0795 / 97.92%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023      9s] ep 22 train 0.0510 / 98.41%  val 0.0900 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     10s] ep 23 train 0.0546 / 98.27%  val 0.0994 / 96.90%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     10s] ep 24 train 0.0689 / 97.86%  val 0.0891 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     11s] ep 25 train 0.0576 / 98.00%  val 0.0863 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     11s] ep 26 train 0.0520 / 98.45%  val 0.0934 / 97.22%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     11s] ep 27 train 0.0557 / 98.37%  val 0.0852 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     12s] ep 28 train 0.0434 / 98.63%  val 0.0749 / 97.73%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     12s] ep 29 train 0.0385 / 98.87%  val 0.0743 / 97.73%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     12s] ep 30 train 0.0345 / 98.97%  val 0.0749 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     13s] ep 31 train 0.0336 / 99.07%  val 0.0756 / 97.64%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     13s] ep 32 train 0.0380 / 98.89%  val 0.0761 / 97.69%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     14s] ep 33 train 0.0362 / 98.83%  val 0.0748 / 97.73%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     14s] ep 34 train 0.0327 / 98.89%  val 0.0749 / 97.73%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     14s] ep 35 train 0.0319 / 99.11%  val 0.0749 / 97.82%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     15s] ep 36 train 0.0328 / 98.93%  val 0.0748 / 97.82%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     15s] ep 37 train 0.0317 / 99.19%  val 0.0747 / 97.78%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     15s] ep 38 train 0.0332 / 98.99%  val 0.0747 / 97.82%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     16s] ep 39 train 0.0321 / 99.07%  val 0.0748 / 97.78%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     16s] stop at epoch 39 (early stopping), best val loss 0.0743
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     16s] eval seen_same 97.73 seen_d34 97.82 CR 89.89 CRD 85.39
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     16s] CR zero-padded shifts: {'zshift8': 79.16666666666666, 'zshift16': 38.361111111111114}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r1_s2023     16s] DONE
+== 2026年 12月 05日 星期六 14:03:12 CST run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [0, 1, 2] (outer test [3, 4, 5] unused)
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      1s] ep 1 train 1.8401 / 17.10%  val 1.7857 / 17.64%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      2s] ep 2 train 1.7323 / 26.03%  val 1.4765 / 44.35%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      2s] ep 3 train 1.3181 / 46.05%  val 0.9807 / 63.38%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      2s] ep 4 train 0.8299 / 66.11%  val 0.5385 / 82.27%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      3s] ep 5 train 0.5271 / 82.00%  val 0.2796 / 93.75%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      3s] ep 6 train 0.2913 / 91.63%  val 0.2232 / 93.80%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      4s] ep 7 train 0.2183 / 93.77%  val 0.1389 / 96.99%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      4s] ep 8 train 0.1512 / 95.58%  val 0.1238 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      4s] ep 9 train 0.1448 / 95.46%  val 0.1235 / 96.99%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      5s] ep 10 train 0.1163 / 96.69%  val 0.1033 / 97.36%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      5s] ep 11 train 0.0968 / 97.20%  val 0.0929 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      6s] ep 12 train 0.0912 / 97.26%  val 0.1025 / 97.50%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      6s] ep 13 train 0.0977 / 97.06%  val 0.0938 / 97.55%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      6s] ep 14 train 0.0978 / 96.67%  val 0.1034 / 97.36%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      7s] ep 15 train 0.0883 / 97.36%  val 0.0926 / 97.59%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      7s] ep 16 train 0.0774 / 97.64%  val 0.0939 / 97.78%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      8s] ep 17 train 0.0647 / 98.10%  val 0.0921 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      8s] ep 18 train 0.0678 / 98.02%  val 0.0851 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      8s] ep 19 train 0.0716 / 97.72%  val 0.0802 / 97.87%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      9s] ep 20 train 0.0660 / 97.92%  val 0.0846 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023      9s] ep 21 train 0.0639 / 98.08%  val 0.0828 / 97.87%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     10s] ep 22 train 0.0559 / 98.08%  val 0.0887 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     10s] ep 23 train 0.0652 / 98.00%  val 0.0754 / 98.06%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     10s] ep 24 train 0.0722 / 97.74%  val 0.0860 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     11s] ep 25 train 0.0807 / 97.34%  val 0.0914 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     11s] ep 26 train 0.0635 / 97.94%  val 0.0812 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     11s] ep 27 train 0.0515 / 98.12%  val 0.0761 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     12s] ep 28 train 0.0473 / 98.43%  val 0.0845 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     12s] ep 29 train 0.0459 / 98.55%  val 0.0834 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     13s] ep 30 train 0.0415 / 98.79%  val 0.0794 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     13s] ep 31 train 0.0414 / 98.65%  val 0.0803 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     13s] ep 32 train 0.0416 / 98.69%  val 0.0783 / 97.82%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     14s] ep 33 train 0.0403 / 98.71%  val 0.0781 / 97.82%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     14s] stop at epoch 33 (early stopping), best val loss 0.0754
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     14s] eval seen_same 98.06 seen_d34 97.83 CR 91.00 CRD 89.11
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     14s] CR zero-padded shifts: {'zshift8': 85.41666666666666, 'zshift16': 50.916666666666664}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r1_s2023     14s] DONE
+== 2026年 12月 05日 星期六 14:03:27 CST run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [0, 1, 2] (outer test [3, 4, 5] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      1s]   shift_aug check: 69/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      1s] ep 1 train 1.8382 / 17.66%  val 1.7876 / 17.96%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      2s] ep 2 train 1.7524 / 23.97%  val 1.5532 / 43.47%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      2s] ep 3 train 1.4195 / 40.93%  val 1.1576 / 55.60%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      2s] ep 4 train 1.0233 / 58.37%  val 0.6435 / 73.15%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      3s] ep 5 train 0.6607 / 76.41%  val 0.3656 / 89.54%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      3s] ep 6 train 0.4663 / 84.19%  val 0.2929 / 92.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      4s] ep 7 train 0.3246 / 89.62%  val 0.1498 / 96.48%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      4s] ep 8 train 0.2704 / 91.41%  val 0.1392 / 96.76%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      4s] ep 9 train 0.2165 / 93.19%  val 0.1213 / 97.08%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      5s] ep 10 train 0.2003 / 93.93%  val 0.1037 / 97.13%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      5s] ep 11 train 0.1682 / 94.68%  val 0.0971 / 97.50%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      5s] ep 12 train 0.1448 / 95.52%  val 0.0927 / 97.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      6s] ep 13 train 0.1301 / 96.11%  val 0.0907 / 97.59%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      6s] ep 14 train 0.1176 / 96.61%  val 0.0895 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      7s] ep 15 train 0.1121 / 96.41%  val 0.0952 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      7s] ep 16 train 0.1137 / 96.27%  val 0.0875 / 97.64%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      7s] ep 17 train 0.1141 / 96.55%  val 0.0813 / 97.78%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      8s] ep 18 train 0.0971 / 96.88%  val 0.0817 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      8s] ep 19 train 0.0889 / 97.32%  val 0.1001 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      8s] ep 20 train 0.0930 / 97.12%  val 0.0830 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      9s] ep 21 train 0.0894 / 97.08%  val 0.0930 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023      9s] ep 22 train 0.0805 / 97.54%  val 0.0830 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     10s] ep 23 train 0.0807 / 97.60%  val 0.0785 / 97.82%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     10s] ep 24 train 0.0761 / 97.90%  val 0.0738 / 97.87%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     10s] ep 25 train 0.0823 / 97.36%  val 0.0761 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     11s] ep 26 train 0.0721 / 97.66%  val 0.0750 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     11s] ep 27 train 0.0689 / 98.08%  val 0.0752 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     11s] ep 28 train 0.0657 / 97.98%  val 0.0719 / 98.01%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     12s] ep 29 train 0.0647 / 97.90%  val 0.0698 / 97.92%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     12s] ep 30 train 0.0770 / 97.62%  val 0.0846 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     13s] ep 31 train 0.0853 / 97.36%  val 0.0747 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     13s] ep 32 train 0.0611 / 98.06%  val 0.0832 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     13s] ep 33 train 0.0508 / 98.43%  val 0.0745 / 98.06%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     14s] ep 34 train 0.0592 / 98.17%  val 0.0758 / 97.87%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     14s] ep 35 train 0.0560 / 98.35%  val 0.0803 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     14s] ep 36 train 0.0553 / 98.37%  val 0.0782 / 98.10%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     15s] ep 37 train 0.0502 / 98.41%  val 0.0779 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     15s] ep 38 train 0.0436 / 98.81%  val 0.0797 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     16s] ep 39 train 0.0464 / 98.59%  val 0.0765 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     16s] stop at epoch 39 (early stopping), best val loss 0.0698
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     16s] eval seen_same 97.92 seen_d34 98.03 CR 88.31 CRD 84.86
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     16s] CR zero-padded shifts: {'zshift8': 84.27777777777777, 'zshift16': 72.86111111111111}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r1_s2023     16s] DONE
+== 2026年 12月 05日 星期六 14:03:44 CST run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023
+experiment 78 inner split 0/3: train [6, 7, 8, 9, 10, 11] held out [0, 1, 2] (outer test [3, 4, 5] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      0s] ManySig: train rx [6, 7, 8, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.266312240095658e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5085689425468445}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.3312354236491046e-07
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.317867643896754e-18, 'alpha_max': 0.33618390560150146, 'beta_min': 0.11041215062141418, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799882692, 'mag_change': 3.239261196000453e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      1s] ep 1 train 1.8391 / 17.54%  val 1.7904 / 17.73%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      2s] ep 2 train 1.7729 / 21.43%  val 1.6329 / 40.69%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      2s] ep 3 train 1.5318 / 36.05%  val 1.1422 / 56.02%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      2s] ep 4 train 1.1357 / 53.99%  val 0.6588 / 75.37%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      3s] ep 5 train 0.8390 / 67.96%  val 0.4269 / 85.23%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      3s] ep 6 train 0.7082 / 72.80%  val 0.3427 / 91.85%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      4s] ep 7 train 0.5187 / 81.67%  val 0.2289 / 91.62%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      4s] ep 8 train 0.4690 / 83.25%  val 0.1640 / 96.16%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      4s] ep 9 train 0.4008 / 85.75%  val 0.1582 / 95.65%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      5s] ep 10 train 0.3446 / 87.86%  val 0.1136 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      5s] ep 11 train 0.3029 / 89.56%  val 0.1055 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      6s] ep 12 train 0.2859 / 89.86%  val 0.0901 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      6s] ep 13 train 0.2781 / 90.02%  val 0.0851 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      6s] ep 14 train 0.2313 / 92.20%  val 0.0874 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      7s] ep 15 train 0.1994 / 93.23%  val 0.0943 / 97.55%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      7s] ep 16 train 0.2316 / 92.14%  val 0.0773 / 97.96%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      7s] ep 17 train 0.1942 / 93.39%  val 0.0817 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      8s] ep 18 train 0.1907 / 93.71%  val 0.0764 / 98.15%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      8s] ep 19 train 0.1642 / 94.62%  val 0.0775 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      9s] ep 20 train 0.1525 / 95.00%  val 0.0790 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      9s] ep 21 train 0.1612 / 94.25%  val 0.0761 / 97.87%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023      9s] ep 22 train 0.1532 / 94.78%  val 0.0845 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     10s] ep 23 train 0.1453 / 94.82%  val 0.0823 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     10s] ep 24 train 0.1447 / 94.96%  val 0.0686 / 98.33%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     11s] ep 25 train 0.1294 / 95.56%  val 0.0672 / 98.33%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     11s] ep 26 train 0.1222 / 96.15%  val 0.0738 / 98.06%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     11s] ep 27 train 0.1132 / 96.33%  val 0.0699 / 98.19%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     12s] ep 28 train 0.1104 / 96.43%  val 0.0828 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     12s] ep 29 train 0.1156 / 96.33%  val 0.0791 / 98.15%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     12s] ep 30 train 0.1226 / 95.71%  val 0.0674 / 98.19%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     13s] ep 31 train 0.1015 / 96.61%  val 0.0703 / 98.15%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     13s] ep 32 train 0.0920 / 96.67%  val 0.0671 / 98.33%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     14s] ep 33 train 0.0782 / 97.52%  val 0.0662 / 98.33%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     14s] ep 34 train 0.0746 / 97.78%  val 0.0674 / 98.29%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     14s] ep 35 train 0.0724 / 97.66%  val 0.0663 / 98.29%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     15s] ep 36 train 0.0780 / 97.74%  val 0.0662 / 98.33%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     15s] ep 37 train 0.0734 / 97.70%  val 0.0658 / 98.33%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     16s] ep 38 train 0.0671 / 98.02%  val 0.0664 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     16s] ep 39 train 0.0723 / 97.72%  val 0.0670 / 98.43%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     16s] ep 40 train 0.0674 / 97.98%  val 0.0680 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     17s] ep 41 train 0.0633 / 98.13%  val 0.0684 / 98.24%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     17s] ep 42 train 0.0668 / 98.02%  val 0.0684 / 98.19%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     17s] ep 43 train 0.0653 / 97.90%  val 0.0670 / 98.33%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     18s] ep 44 train 0.0747 / 97.54%  val 0.0669 / 98.29%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     18s] ep 45 train 0.0662 / 98.13%  val 0.0670 / 98.29%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     19s] ep 46 train 0.0705 / 97.84%  val 0.0669 / 98.29%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     19s] ep 47 train 0.0645 / 98.17%  val 0.0669 / 98.29%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     19s] stop at epoch 47 (early stopping), best val loss 0.0658
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     19s] eval seen_same 98.33 seen_d34 98.24 CR 88.14 CRD 84.58
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     19s] CR zero-padded shifts: {'zshift8': 83.11111111111111, 'zshift16': 76.91666666666667}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r1_s2023     19s] DONE
+== 2026年 12月 05日 星期六 14:04:05 CST run smallT_ManySig_d64_noaug_in0of3_r2_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 9, 10, 11] held out [0, 1, 2] (outer test [6, 7, 8] unused)
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      0s] ManySig: train rx [3, 4, 5, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5042118430137634}
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.593438315475426e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.1172308623790741, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      0s] TinyB arm T classes 6 shift_aug 0.0 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      1s] ep 1 train 1.8392 / 17.82%  val 1.7848 / 18.33%  lr 2.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      1s] ep 2 train 1.7135 / 28.02%  val 1.4499 / 45.74%  lr 4.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      1s] ep 3 train 1.2463 / 49.84%  val 0.9291 / 63.19%  lr 6.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      2s] ep 4 train 0.6616 / 77.16%  val 0.5201 / 83.01%  lr 8.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      2s] ep 5 train 0.3682 / 89.27%  val 0.3893 / 86.16%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      2s] ep 6 train 0.2111 / 93.93%  val 0.2036 / 94.95%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      2s] ep 7 train 0.1523 / 95.65%  val 0.2165 / 94.49%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      2s] ep 8 train 0.1482 / 95.58%  val 0.1628 / 96.20%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      2s] ep 9 train 0.0801 / 97.80%  val 0.1672 / 96.02%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      3s] ep 10 train 0.0633 / 98.29%  val 0.1772 / 95.65%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      3s] ep 11 train 0.0592 / 98.39%  val 0.1684 / 96.02%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      3s] ep 12 train 0.0553 / 98.45%  val 0.1736 / 96.48%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      3s] ep 13 train 0.0444 / 98.83%  val 0.1901 / 95.60%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      3s] ep 14 train 0.0504 / 98.43%  val 0.2031 / 95.83%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      3s] ep 15 train 0.0321 / 99.17%  val 0.1790 / 96.39%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      4s] ep 16 train 0.0225 / 99.48%  val 0.1803 / 96.44%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      4s] ep 17 train 0.0207 / 99.50%  val 0.1766 / 96.57%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      4s] ep 18 train 0.0183 / 99.60%  val 0.1759 / 96.62%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      4s] stop at epoch 18 (early stopping), best val loss 0.1628
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      4s] eval seen_same 96.20 seen_d34 94.56 CR 78.58 CRD 76.50
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      4s] CR zero-padded shifts: {'zshift8': 52.166666666666664, 'zshift16': 27.88888888888889}
+[small_run smallT_ManySig_d64_noaug_in0of3_r2_s2023      4s] DONE
+== 2026年 12月 05日 星期六 14:04:10 CST run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 9, 10, 11] held out [0, 1, 2] (outer test [6, 7, 8] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      0s] ManySig: train rx [3, 4, 5, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5042118430137634}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.593438315475426e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.1172308623790741, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799868481, 'mag_change': 3.344938482644492e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      1s]   shift_aug check: 52/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      1s] ep 1 train 1.8388 / 17.66%  val 1.7856 / 18.24%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      2s] ep 2 train 1.7179 / 27.18%  val 1.4613 / 45.09%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      2s] ep 3 train 1.3031 / 46.29%  val 0.9658 / 63.10%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      2s] ep 4 train 0.7185 / 73.79%  val 0.4790 / 87.04%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      3s] ep 5 train 0.4532 / 84.92%  val 0.3431 / 89.03%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      3s] ep 6 train 0.2505 / 92.74%  val 0.1731 / 95.60%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      4s] ep 7 train 0.1710 / 95.24%  val 0.1589 / 95.65%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      4s] ep 8 train 0.1441 / 95.77%  val 0.1464 / 95.97%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      4s] ep 9 train 0.1228 / 96.49%  val 0.1434 / 96.06%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      5s] ep 10 train 0.1264 / 96.03%  val 0.1131 / 96.67%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      5s] ep 11 train 0.0970 / 97.02%  val 0.1128 / 96.94%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      6s] ep 12 train 0.0949 / 97.20%  val 0.1095 / 96.94%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      6s] ep 13 train 0.0844 / 97.42%  val 0.1025 / 96.94%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      6s] ep 14 train 0.0804 / 97.62%  val 0.1124 / 96.94%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      7s] ep 15 train 0.0875 / 97.28%  val 0.1090 / 96.99%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      7s] ep 16 train 0.0777 / 97.44%  val 0.1101 / 96.94%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      7s] ep 17 train 0.0681 / 97.98%  val 0.1073 / 96.99%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      8s] ep 18 train 0.0702 / 97.72%  val 0.1096 / 96.94%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      8s] ep 19 train 0.0682 / 97.88%  val 0.1046 / 97.04%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      9s] ep 20 train 0.0534 / 98.43%  val 0.1073 / 97.22%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      9s] ep 21 train 0.0494 / 98.31%  val 0.1001 / 96.94%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023      9s] ep 22 train 0.0514 / 98.33%  val 0.1015 / 97.27%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     10s] ep 23 train 0.0549 / 98.19%  val 0.0966 / 97.22%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     10s] ep 24 train 0.0458 / 98.63%  val 0.0985 / 97.18%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     10s] ep 25 train 0.0455 / 98.37%  val 0.1012 / 97.27%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     11s] ep 26 train 0.0414 / 98.67%  val 0.0977 / 97.18%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     11s] ep 27 train 0.0446 / 98.71%  val 0.0971 / 97.18%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     12s] ep 28 train 0.0410 / 98.67%  val 0.0976 / 97.27%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     12s] ep 29 train 0.0417 / 98.67%  val 0.0991 / 97.31%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     12s] ep 30 train 0.0388 / 98.89%  val 0.0990 / 97.31%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     13s] ep 31 train 0.0386 / 98.79%  val 0.0988 / 97.27%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     13s] ep 32 train 0.0471 / 98.55%  val 0.0982 / 97.27%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     14s] ep 33 train 0.0399 / 98.81%  val 0.0974 / 97.27%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     14s] stop at epoch 33 (early stopping), best val loss 0.0966
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     14s] eval seen_same 97.22 seen_d34 96.40 CR 88.31 CRD 87.94
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     14s] CR zero-padded shifts: {'zshift8': 64.63888888888889, 'zshift16': 33.80555555555556}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r2_s2023     14s] DONE
+== 2026年 12月 05日 星期六 14:04:25 CST run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 9, 10, 11] held out [0, 1, 2] (outer test [6, 7, 8] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      0s] ManySig: train rx [3, 4, 5, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5042118430137634}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.593438315475426e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.1172308623790741, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799868481, 'mag_change': 3.344938482644492e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      1s] ep 1 train 1.8402 / 17.60%  val 1.7870 / 17.59%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      2s] ep 2 train 1.7326 / 25.99%  val 1.4876 / 47.73%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      2s] ep 3 train 1.3075 / 48.31%  val 0.9798 / 61.53%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      2s] ep 4 train 0.7529 / 71.57%  val 0.5662 / 78.98%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      3s] ep 5 train 0.4246 / 87.80%  val 0.6410 / 76.02%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      3s] ep 6 train 0.3184 / 89.52%  val 0.1973 / 95.00%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      4s] ep 7 train 0.1920 / 94.38%  val 0.1511 / 95.60%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      4s] ep 8 train 0.1550 / 95.24%  val 0.1234 / 96.20%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      4s] ep 9 train 0.1342 / 95.56%  val 0.1263 / 96.20%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      5s] ep 10 train 0.1084 / 96.83%  val 0.1132 / 96.57%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      5s] ep 11 train 0.1147 / 96.09%  val 0.1414 / 96.06%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      5s] ep 12 train 0.1113 / 96.59%  val 0.1043 / 96.90%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      6s] ep 13 train 0.0957 / 97.14%  val 0.0992 / 97.04%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      6s] ep 14 train 0.0885 / 97.24%  val 0.1045 / 97.13%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      7s] ep 15 train 0.0771 / 97.70%  val 0.1041 / 97.22%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      7s] ep 16 train 0.0730 / 97.70%  val 0.1053 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      7s] ep 17 train 0.0749 / 97.74%  val 0.0941 / 97.36%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      8s] ep 18 train 0.0874 / 97.26%  val 0.1082 / 96.99%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      8s] ep 19 train 0.0857 / 97.18%  val 0.0868 / 97.41%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      8s] ep 20 train 0.0707 / 97.54%  val 0.0929 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      9s] ep 21 train 0.0694 / 97.74%  val 0.0906 / 97.08%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023      9s] ep 22 train 0.0582 / 98.12%  val 0.0992 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     10s] ep 23 train 0.0618 / 97.98%  val 0.0939 / 97.50%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     10s] ep 24 train 0.0612 / 98.15%  val 0.0850 / 97.41%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     10s] ep 25 train 0.0591 / 98.08%  val 0.0989 / 97.36%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     11s] ep 26 train 0.0691 / 97.80%  val 0.0871 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     11s] ep 27 train 0.0555 / 98.35%  val 0.0810 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     11s] ep 28 train 0.0608 / 98.12%  val 0.0993 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     12s] ep 29 train 0.0596 / 98.02%  val 0.0950 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     12s] ep 30 train 0.0487 / 98.47%  val 0.0952 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     13s] ep 31 train 0.0469 / 98.59%  val 0.0905 / 97.50%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     13s] ep 32 train 0.0427 / 98.83%  val 0.0990 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     13s] ep 33 train 0.0466 / 98.75%  val 0.0947 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     14s] ep 34 train 0.0362 / 98.79%  val 0.0896 / 97.73%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     14s] ep 35 train 0.0303 / 99.01%  val 0.0886 / 97.82%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     14s] ep 36 train 0.0332 / 98.99%  val 0.0882 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     15s] ep 37 train 0.0285 / 99.23%  val 0.0889 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     15s] stop at epoch 37 (early stopping), best val loss 0.0810
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     15s] eval seen_same 97.73 seen_d34 96.71 CR 86.28 CRD 84.44
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     15s] CR zero-padded shifts: {'zshift8': 71.91666666666666, 'zshift16': 40.52777777777778}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r2_s2023     15s] DONE
+== 2026年 12月 05日 星期六 14:04:42 CST run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 9, 10, 11] held out [0, 1, 2] (outer test [6, 7, 8] unused)
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      0s] ManySig: train rx [3, 4, 5, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5042118430137634}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.593438315475426e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.1172308623790741, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799868481, 'mag_change': 3.344938482644492e-16}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      1s] ep 1 train 1.8424 / 17.10%  val 1.7888 / 17.50%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      2s] ep 2 train 1.7491 / 24.07%  val 1.5458 / 45.37%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      2s] ep 3 train 1.3820 / 43.61%  val 1.0403 / 60.97%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      2s] ep 4 train 0.8312 / 68.83%  val 0.5481 / 80.42%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      3s] ep 5 train 0.5155 / 83.35%  val 0.3079 / 91.57%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      3s] ep 6 train 0.3752 / 87.82%  val 0.2028 / 95.05%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      4s] ep 7 train 0.2526 / 92.34%  val 0.1699 / 95.51%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      4s] ep 8 train 0.1880 / 94.48%  val 0.1439 / 96.06%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      4s] ep 9 train 0.1529 / 95.14%  val 0.1375 / 96.30%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      5s] ep 10 train 0.1470 / 95.30%  val 0.1192 / 96.62%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      5s] ep 11 train 0.1363 / 95.77%  val 0.1222 / 96.62%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      5s] ep 12 train 0.1268 / 96.15%  val 0.1156 / 97.22%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      6s] ep 13 train 0.1045 / 96.63%  val 0.1078 / 97.41%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      6s] ep 14 train 0.1006 / 96.79%  val 0.1093 / 97.22%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      7s] ep 15 train 0.0904 / 97.14%  val 0.0992 / 97.36%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      7s] ep 16 train 0.0895 / 97.12%  val 0.1000 / 97.50%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      7s] ep 17 train 0.0799 / 97.58%  val 0.1274 / 96.57%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      8s] ep 18 train 0.0954 / 96.87%  val 0.1086 / 97.18%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      8s] ep 19 train 0.0828 / 97.44%  val 0.0917 / 97.50%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      9s] ep 20 train 0.0783 / 97.66%  val 0.1039 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      9s] ep 21 train 0.0688 / 98.00%  val 0.0899 / 97.45%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023      9s] ep 22 train 0.0680 / 97.94%  val 0.1066 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     10s] ep 23 train 0.0652 / 98.12%  val 0.1050 / 97.36%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     10s] ep 24 train 0.0675 / 97.90%  val 0.1004 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     10s] ep 25 train 0.0751 / 97.36%  val 0.1010 / 97.36%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     11s] ep 26 train 0.0641 / 97.98%  val 0.0954 / 97.36%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     11s] ep 27 train 0.0581 / 98.21%  val 0.0979 / 97.31%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     11s] ep 28 train 0.0522 / 98.19%  val 0.0976 / 97.45%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     12s] ep 29 train 0.0511 / 98.29%  val 0.0968 / 97.45%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     12s] ep 30 train 0.0452 / 98.75%  val 0.0973 / 97.50%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     13s] ep 31 train 0.0409 / 98.65%  val 0.0964 / 97.50%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     13s] stop at epoch 31 (early stopping), best val loss 0.0899
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     13s] eval seen_same 97.45 seen_d34 96.90 CR 91.83 CRD 91.89
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     13s] CR zero-padded shifts: {'zshift8': 83.61111111111111, 'zshift16': 50.74999999999999}
+[small_run smallT_ManySig_d64_saug_phs_in0of3_r2_s2023     13s] DONE
+== 2026年 12月 05日 星期六 14:04:56 CST run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 9, 10, 11] held out [0, 1, 2] (outer test [6, 7, 8] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      0s] ManySig: train rx [3, 4, 5, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5042118430137634}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.593438315475426e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.1172308623790741, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799868481, 'mag_change': 3.344938482644492e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      1s]   shift_aug check: 69/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      1s] ep 1 train 1.8423 / 17.88%  val 1.7907 / 17.92%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      2s] ep 2 train 1.7693 / 21.43%  val 1.6299 / 42.41%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      2s] ep 3 train 1.4799 / 38.37%  val 1.2030 / 52.82%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      2s] ep 4 train 1.0160 / 59.50%  val 0.6183 / 76.71%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      3s] ep 5 train 0.7081 / 73.59%  val 0.6535 / 72.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      3s] ep 6 train 0.5587 / 80.62%  val 0.2800 / 92.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      4s] ep 7 train 0.3742 / 87.34%  val 0.2288 / 93.52%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      4s] ep 8 train 0.3229 / 89.05%  val 0.1382 / 96.53%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      4s] ep 9 train 0.2501 / 91.55%  val 0.1275 / 96.48%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      5s] ep 10 train 0.2371 / 92.08%  val 0.1436 / 96.20%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      5s] ep 11 train 0.2077 / 92.72%  val 0.1190 / 96.71%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      5s] ep 12 train 0.2000 / 93.31%  val 0.1232 / 96.67%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      6s] ep 13 train 0.1669 / 94.70%  val 0.1059 / 97.13%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      6s] ep 14 train 0.1419 / 95.44%  val 0.0984 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      7s] ep 15 train 0.1351 / 95.48%  val 0.0917 / 97.64%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      7s] ep 16 train 0.1213 / 95.75%  val 0.1008 / 97.45%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      7s] ep 17 train 0.1339 / 95.52%  val 0.0967 / 97.13%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      8s] ep 18 train 0.1221 / 95.95%  val 0.1032 / 96.99%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      8s] ep 19 train 0.1091 / 96.33%  val 0.0901 / 97.59%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      8s] ep 20 train 0.1033 / 96.59%  val 0.0865 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      9s] ep 21 train 0.1041 / 96.41%  val 0.0848 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023      9s] ep 22 train 0.0949 / 96.88%  val 0.0890 / 97.78%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     10s] ep 23 train 0.0992 / 96.94%  val 0.0922 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     10s] ep 24 train 0.0934 / 96.92%  val 0.1113 / 96.94%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     10s] ep 25 train 0.0932 / 97.14%  val 0.0989 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     11s] ep 26 train 0.0898 / 97.10%  val 0.0766 / 97.92%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     11s] ep 27 train 0.0772 / 97.50%  val 0.0909 / 97.59%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     11s] ep 28 train 0.0807 / 97.44%  val 0.0838 / 97.78%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     12s] ep 29 train 0.0842 / 97.44%  val 0.0829 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     12s] ep 30 train 0.0898 / 97.16%  val 0.0878 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     12s] ep 31 train 0.0820 / 97.60%  val 0.0861 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     13s] ep 32 train 0.0801 / 97.68%  val 0.0907 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     13s] ep 33 train 0.0604 / 98.19%  val 0.0788 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     14s] ep 34 train 0.0554 / 98.25%  val 0.0777 / 97.78%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     14s] ep 35 train 0.0495 / 98.47%  val 0.0774 / 97.73%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     14s] ep 36 train 0.0616 / 98.27%  val 0.0770 / 97.82%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     14s] stop at epoch 36 (early stopping), best val loss 0.0766
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     15s] eval seen_same 97.92 seen_d34 97.68 CR 87.89 CRD 87.00
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     15s] CR zero-padded shifts: {'zshift8': 83.36111111111111, 'zshift16': 68.27777777777779}
+[small_run smallT_ManySig_d64_saug_phs_sr6-40_in0of3_r2_s2023     15s] DONE
+== 2026年 12月 05日 星期六 14:05:12 CST run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 9, 10, 11] held out [0, 1, 2] (outer test [6, 7, 8] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      0s] ManySig: train rx [3, 4, 5, 9, 10, 11] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 4.4296947443456247e-07}, 'A': {'feat': 4.3392297932598467e-07, 'scal': 4.4296947443456247e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 6.661338147750939e-16, 'power': 1.0, 'changed': 0.5042118430137634}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 5.593438315475426e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.1172308623790741, 'beta_max': 0.8904183506965637, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799868481, 'mag_change': 3.344938482644492e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      1s] ep 1 train 1.8429 / 17.64%  val 1.7936 / 17.36%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      2s] ep 2 train 1.7807 / 20.65%  val 1.6847 / 37.55%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      2s] ep 3 train 1.5793 / 34.11%  val 1.1830 / 56.81%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      2s] ep 4 train 1.1684 / 54.38%  val 0.6884 / 72.73%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      3s] ep 5 train 0.9036 / 65.77%  val 0.5572 / 76.57%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      3s] ep 6 train 0.7358 / 72.04%  val 0.3611 / 89.77%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      4s] ep 7 train 0.5825 / 79.21%  val 0.2254 / 94.49%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      4s] ep 8 train 0.4844 / 82.78%  val 0.1738 / 95.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      4s] ep 9 train 0.4179 / 85.18%  val 0.1398 / 96.53%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      5s] ep 10 train 0.3660 / 87.00%  val 0.1334 / 96.39%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      5s] ep 11 train 0.3280 / 88.43%  val 0.1242 / 96.30%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      5s] ep 12 train 0.3176 / 88.45%  val 0.1087 / 97.18%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      6s] ep 13 train 0.2827 / 89.98%  val 0.1475 / 96.20%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      6s] ep 14 train 0.2776 / 90.48%  val 0.1078 / 96.90%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      7s] ep 15 train 0.2477 / 91.45%  val 0.0984 / 97.41%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      7s] ep 16 train 0.2344 / 91.85%  val 0.1047 / 97.41%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      7s] ep 17 train 0.2313 / 91.79%  val 0.0905 / 97.50%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      8s] ep 18 train 0.2064 / 92.58%  val 0.1074 / 96.94%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      8s] ep 19 train 0.1983 / 93.02%  val 0.0879 / 97.50%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      8s] ep 20 train 0.1709 / 93.99%  val 0.0972 / 97.50%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      9s] ep 21 train 0.1823 / 93.12%  val 0.0902 / 97.78%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023      9s] ep 22 train 0.1727 / 94.11%  val 0.0807 / 97.78%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     10s] ep 23 train 0.1609 / 93.89%  val 0.0972 / 97.27%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     10s] ep 24 train 0.1555 / 94.58%  val 0.0874 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     10s] ep 25 train 0.1576 / 94.50%  val 0.0856 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     11s] ep 26 train 0.1561 / 94.52%  val 0.0792 / 97.59%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     11s] ep 27 train 0.1407 / 95.28%  val 0.0936 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     11s] ep 28 train 0.1540 / 94.64%  val 0.0871 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     12s] ep 29 train 0.1417 / 95.34%  val 0.0803 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     12s] ep 30 train 0.1201 / 96.15%  val 0.0752 / 97.78%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     13s] ep 31 train 0.1209 / 95.87%  val 0.0868 / 97.73%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     13s] ep 32 train 0.1297 / 95.95%  val 0.0760 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     13s] ep 33 train 0.1135 / 96.33%  val 0.0762 / 98.01%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     14s] ep 34 train 0.1060 / 96.57%  val 0.0747 / 98.01%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     14s] ep 35 train 0.1072 / 96.31%  val 0.0831 / 97.69%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     14s] ep 36 train 0.1175 / 96.17%  val 0.0808 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     15s] ep 37 train 0.1190 / 96.01%  val 0.0779 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     15s] ep 38 train 0.0987 / 96.61%  val 0.0773 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     16s] ep 39 train 0.1050 / 96.23%  val 0.0790 / 97.92%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     16s] ep 40 train 0.0898 / 96.98%  val 0.0794 / 97.87%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     16s] ep 41 train 0.0820 / 97.34%  val 0.0718 / 98.01%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     17s] ep 42 train 0.0711 / 97.60%  val 0.0737 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     17s] ep 43 train 0.0726 / 97.66%  val 0.0705 / 98.10%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     17s] ep 44 train 0.0666 / 97.90%  val 0.0710 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     18s] ep 45 train 0.0617 / 97.96%  val 0.0716 / 98.10%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     18s] ep 46 train 0.0713 / 97.76%  val 0.0705 / 98.10%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     19s] ep 47 train 0.0664 / 97.82%  val 0.0692 / 98.10%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     19s] ep 48 train 0.0601 / 98.08%  val 0.0704 / 98.06%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     19s] ep 49 train 0.0629 / 98.02%  val 0.0714 / 98.10%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     20s] ep 50 train 0.0581 / 98.06%  val 0.0703 / 98.15%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     20s] ep 51 train 0.0595 / 98.23%  val 0.0697 / 98.24%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     20s] ep 52 train 0.0592 / 98.15%  val 0.0694 / 98.38%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     21s] ep 53 train 0.0580 / 98.25%  val 0.0698 / 98.24%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     21s] ep 54 train 0.0594 / 98.13%  val 0.0698 / 98.24%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     22s] ep 55 train 0.0645 / 97.98%  val 0.0697 / 98.19%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     22s] ep 56 train 0.0664 / 97.90%  val 0.0693 / 98.24%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     22s] ep 57 train 0.0546 / 98.27%  val 0.0695 / 98.24%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     22s] stop at epoch 57 (early stopping), best val loss 0.0692
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     23s] eval seen_same 98.10 seen_d34 97.60 CR 84.72 CRD 82.81
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     23s] CR zero-padded shifts: {'zshift8': 83.27777777777777, 'zshift16': 73.27777777777777}
+[small_run smallT_ManySig_d64_saug_phs_sr12-80_in0of3_r2_s2023     23s] DONE
+== 2026年 12月 05日 星期六 14:05:36 CST run smallT_ManySig_d64_noaug_in0of3_r3_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 6, 7, 8] held out [0, 1, 2] (outer test [9, 10, 11] unused)
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      0s] ManySig: train rx [3, 4, 5, 6, 7, 8] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 3.60705492141733e-07}, 'A': {'feat': 3.90937705319061e-07, 'scal': 3.60705492141733e-07}}
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 7.771561172376096e-16, 'power': 1.0, 'changed': 0.5077745914459229}
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 2.3043161166729123e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.10317228734493256, 'beta_max': 0.9115145206451416, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      0s] TinyB arm T classes 6 shift_aug 0.0 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      1s] ep 1 train 1.8339 / 17.58%  val 1.7821 / 17.59%  lr 2.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      1s] ep 2 train 1.6854 / 30.24%  val 1.3700 / 48.24%  lr 4.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      1s] ep 3 train 1.1529 / 54.13%  val 0.8112 / 70.88%  lr 6.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      2s] ep 4 train 0.6237 / 77.60%  val 0.4475 / 85.00%  lr 8.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      2s] ep 5 train 0.3367 / 88.77%  val 0.4569 / 84.49%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      2s] ep 6 train 0.1869 / 94.37%  val 0.1629 / 95.46%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      2s] ep 7 train 0.1177 / 96.83%  val 0.1455 / 95.88%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      2s] ep 8 train 0.0976 / 97.06%  val 0.1218 / 96.99%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      2s] ep 9 train 0.0611 / 98.35%  val 0.1100 / 97.41%  lr 1.00e-03  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      3s] ep 10 train 0.0387 / 99.09%  val 0.1189 / 97.36%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      3s] ep 11 train 0.0309 / 99.27%  val 0.1199 / 97.22%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      3s] ep 12 train 0.0213 / 99.62%  val 0.1189 / 97.31%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      3s] ep 13 train 0.0234 / 99.42%  val 0.1293 / 97.31%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      3s] ep 14 train 0.0312 / 99.13%  val 0.1260 / 97.31%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      3s] ep 15 train 0.0328 / 98.99%  val 0.1233 / 97.31%  lr 1.00e-03  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      4s] ep 16 train 0.0129 / 99.72%  val 0.1066 / 97.55%  lr 1.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      4s] ep 17 train 0.0086 / 99.80%  val 0.1067 / 97.59%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      4s] ep 18 train 0.0063 / 99.88%  val 0.1065 / 97.64%  lr 1.00e-04  0.2s  * best
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      4s] ep 19 train 0.0053 / 99.94%  val 0.1073 / 97.69%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      4s] ep 20 train 0.0049 / 99.94%  val 0.1079 / 97.64%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      4s] ep 21 train 0.0047 / 99.94%  val 0.1078 / 97.59%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      5s] ep 22 train 0.0045 / 99.94%  val 0.1086 / 97.59%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      5s] ep 23 train 0.0044 / 99.96%  val 0.1087 / 97.69%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      5s] ep 24 train 0.0040 / 99.96%  val 0.1086 / 97.69%  lr 1.00e-04  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      5s] ep 25 train 0.0043 / 99.94%  val 0.1087 / 97.69%  lr 1.00e-05  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      5s] ep 26 train 0.0036 / 99.98%  val 0.1087 / 97.69%  lr 1.00e-05  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      5s] ep 27 train 0.0038 / 99.98%  val 0.1088 / 97.64%  lr 1.00e-05  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      6s] ep 28 train 0.0042 / 99.96%  val 0.1089 / 97.69%  lr 1.00e-05  0.2s
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      6s] stop at epoch 28 (early stopping), best val loss 0.1065
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      6s] eval seen_same 97.64 seen_d34 95.92 CR 91.25 CRD 89.89
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      6s] CR zero-padded shifts: {'zshift8': 53.13888888888889, 'zshift16': 28.249999999999996}
+[small_run smallT_ManySig_d64_noaug_in0of3_r3_s2023      6s] DONE
+== 2026年 12月 05日 星期六 14:05:43 CST run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 6, 7, 8] held out [0, 1, 2] (outer test [9, 10, 11] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      0s] ManySig: train rx [3, 4, 5, 6, 7, 8] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 3.60705492141733e-07}, 'A': {'feat': 3.90937705319061e-07, 'scal': 3.60705492141733e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 7.771561172376096e-16, 'power': 1.0, 'changed': 0.5077745914459229}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 2.3043161166729123e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.10317228734493256, 'beta_max': 0.9115145206451416, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799868481, 'mag_change': 3.5404074540445677e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      1s]   shift_aug check: 52/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      1s] ep 1 train 1.8359 / 18.10%  val 1.7841 / 17.13%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      2s] ep 2 train 1.6940 / 29.13%  val 1.3830 / 48.33%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      2s] ep 3 train 1.2162 / 50.06%  val 0.9168 / 67.55%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      2s] ep 4 train 0.6924 / 74.37%  val 0.4566 / 85.37%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      3s] ep 5 train 0.3956 / 87.16%  val 0.3518 / 87.64%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      3s] ep 6 train 0.2654 / 91.73%  val 0.3046 / 91.02%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      4s] ep 7 train 0.1852 / 94.31%  val 0.1130 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      4s] ep 8 train 0.1183 / 96.63%  val 0.1110 / 97.13%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      4s] ep 9 train 0.0850 / 97.72%  val 0.1067 / 97.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      5s] ep 10 train 0.0742 / 98.00%  val 0.0902 / 97.55%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      5s] ep 11 train 0.0672 / 98.29%  val 0.0904 / 97.64%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      5s] ep 12 train 0.0559 / 98.41%  val 0.0832 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      6s] ep 13 train 0.0692 / 98.15%  val 0.1079 / 97.22%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      6s] ep 14 train 0.0594 / 98.31%  val 0.0728 / 98.06%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      7s] ep 15 train 0.0448 / 98.77%  val 0.0688 / 98.19%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      7s] ep 16 train 0.0354 / 99.11%  val 0.0787 / 98.15%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      7s] ep 17 train 0.0521 / 98.55%  val 0.0783 / 97.96%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      8s] ep 18 train 0.0416 / 98.99%  val 0.0694 / 98.24%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      8s] ep 19 train 0.0446 / 98.73%  val 0.0806 / 97.87%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      9s] ep 20 train 0.0330 / 99.07%  val 0.0675 / 97.96%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      9s] ep 21 train 0.0378 / 99.03%  val 0.0628 / 98.29%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023      9s] ep 22 train 0.0309 / 99.13%  val 0.0797 / 98.24%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     10s] ep 23 train 0.0358 / 98.73%  val 0.0692 / 97.78%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     10s] ep 24 train 0.0282 / 99.27%  val 0.0706 / 98.33%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     10s] ep 25 train 0.0298 / 99.09%  val 0.0696 / 98.15%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     11s] ep 26 train 0.0270 / 99.19%  val 0.0647 / 98.47%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     11s] ep 27 train 0.0318 / 99.07%  val 0.0724 / 98.06%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     12s] ep 28 train 0.0196 / 99.44%  val 0.0596 / 98.38%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     12s] ep 29 train 0.0157 / 99.52%  val 0.0622 / 98.43%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     12s] ep 30 train 0.0151 / 99.50%  val 0.0583 / 98.43%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     13s] ep 31 train 0.0142 / 99.56%  val 0.0565 / 98.47%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     13s] ep 32 train 0.0181 / 99.42%  val 0.0574 / 98.52%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     13s] ep 33 train 0.0149 / 99.56%  val 0.0528 / 98.52%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     14s] ep 34 train 0.0158 / 99.50%  val 0.0521 / 98.56%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     14s] ep 35 train 0.0111 / 99.72%  val 0.0547 / 98.52%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     15s] ep 36 train 0.0181 / 99.54%  val 0.0529 / 98.56%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     15s] ep 37 train 0.0150 / 99.66%  val 0.0513 / 98.52%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     15s] ep 38 train 0.0139 / 99.64%  val 0.0529 / 98.56%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     16s] ep 39 train 0.0178 / 99.38%  val 0.0534 / 98.61%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     16s] ep 40 train 0.0150 / 99.54%  val 0.0522 / 98.56%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     16s] ep 41 train 0.0160 / 99.64%  val 0.0495 / 98.61%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     17s] ep 42 train 0.0131 / 99.62%  val 0.0517 / 98.52%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     17s] ep 43 train 0.0122 / 99.64%  val 0.0513 / 98.56%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     18s] ep 44 train 0.0124 / 99.62%  val 0.0495 / 98.61%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     18s] ep 45 train 0.0112 / 99.66%  val 0.0495 / 98.47%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     18s] ep 46 train 0.0146 / 99.62%  val 0.0494 / 98.70%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     19s] ep 47 train 0.0127 / 99.76%  val 0.0481 / 98.56%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     19s] ep 48 train 0.0093 / 99.74%  val 0.0495 / 98.52%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     19s] ep 49 train 0.0145 / 99.60%  val 0.0488 / 98.56%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     20s] ep 50 train 0.0107 / 99.74%  val 0.0480 / 98.52%  lr 1.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     20s] ep 51 train 0.0118 / 99.56%  val 0.0512 / 98.56%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     21s] ep 52 train 0.0111 / 99.70%  val 0.0496 / 98.66%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     21s] ep 53 train 0.0128 / 99.66%  val 0.0515 / 98.47%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     21s] ep 54 train 0.0112 / 99.70%  val 0.0500 / 98.66%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     22s] ep 55 train 0.0120 / 99.70%  val 0.0518 / 98.52%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     22s] ep 56 train 0.0095 / 99.78%  val 0.0528 / 98.52%  lr 1.00e-04  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     22s] ep 57 train 0.0127 / 99.66%  val 0.0524 / 98.56%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     23s] ep 58 train 0.0094 / 99.72%  val 0.0519 / 98.56%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     23s] ep 59 train 0.0131 / 99.64%  val 0.0513 / 98.61%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     24s] ep 60 train 0.0107 / 99.80%  val 0.0510 / 98.47%  lr 1.00e-05  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     24s] stop at epoch 60 (early stopping), best val loss 0.0480
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     24s] eval seen_same 98.52 seen_d34 98.19 CR 95.03 CRD 93.22
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     24s] CR zero-padded shifts: {'zshift8': 81.02777777777777, 'zshift16': 43.333333333333336}
+[small_run smallT_ManySig_d64_saug_phs_sr1-5_in0of3_r3_s2023     24s] DONE
+== 2026年 12月 05日 星期六 14:06:08 CST run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023
+experiment 78 inner split 0/3: train [3, 4, 5, 6, 7, 8] held out [0, 1, 2] (outer test [9, 10, 11] unused)
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      0s] ManySig: train rx [3, 4, 5, 6, 7, 8] test rx [0, 1, 2] train (5040, 2, 256) val (2160, 2, 256)
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      0s] self-check front end vs numpy (max |diff|, need <= 1e-4): {'B': {'feat': 2.2971095248180973e-07, 'scal': 3.60705492141733e-07}, 'A': {'feat': 3.90937705319061e-07, 'scal': 3.60705492141733e-07}}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      0s] self-check perturbation (identity <= 1e-5, power 1): {'identity': 7.771561172376096e-16, 'power': 1.0, 'changed': 0.5077745914459229}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      0s] self-check arm T spectral input vs numpy (need <= 1e-4): 4.7050064289066995e-07
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      0s] self-check delta rule vs numpy (need <= 1e-4): 4.009019807793557e-08; gates on real tokens (inside (0, 1)): {'alpha_min': 2.3043161166729123e-18, 'alpha_max': 0.37559273838996887, 'beta_min': 0.10317228734493256, 'beta_max': 0.9115145206451416, 'finite': True}; parameters (D <= 1.10 T): {'T': 204551, 'D': 219983, 'F': 204685}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      0s] TinyB arm T classes 6 shift_aug 0.5 warmup 200: 204551 parameters, torch 2.6.0+cu124, device cuda, threads 16
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      0s] self-check exp73 (phs): {'mean_group_delay_within_1': 1.0, 'num_vs_formula': 0.004763078799868481, 'mag_change': 3.5404074540445677e-16}
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      1s]   shift_aug check: 55/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      1s]   shift_aug check: 68/128 shifted; mean power after 1.0000
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      1s] ep 1 train 1.8342 / 17.34%  val 1.7841 / 16.94%  lr 2.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      2s] ep 2 train 1.7081 / 27.44%  val 1.4007 / 48.70%  lr 4.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      2s] ep 3 train 1.2251 / 49.46%  val 0.8769 / 68.70%  lr 6.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      2s] ep 4 train 0.6932 / 73.75%  val 0.4692 / 81.90%  lr 8.00e-04  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      3s] ep 5 train 0.4326 / 84.48%  val 0.4488 / 82.78%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      3s] ep 6 train 0.2817 / 90.40%  val 0.1388 / 96.34%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      4s] ep 7 train 0.1869 / 94.17%  val 0.1126 / 97.13%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      4s] ep 8 train 0.1163 / 96.81%  val 0.0976 / 97.31%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      4s] ep 9 train 0.1058 / 97.20%  val 0.0911 / 97.69%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      5s] ep 10 train 0.0863 / 97.62%  val 0.0833 / 97.87%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      5s] ep 11 train 0.0683 / 98.12%  val 0.0787 / 97.73%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      5s] ep 12 train 0.0663 / 98.08%  val 0.0685 / 98.29%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      6s] ep 13 train 0.0683 / 97.96%  val 0.0644 / 98.33%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      6s] ep 14 train 0.0665 / 98.13%  val 0.0665 / 97.92%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      7s] ep 15 train 0.0516 / 98.33%  val 0.0688 / 98.19%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      7s] ep 16 train 0.0495 / 98.41%  val 0.0603 / 98.52%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      7s] ep 17 train 0.0454 / 98.65%  val 0.0705 / 98.15%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      8s] ep 18 train 0.0357 / 99.07%  val 0.0628 / 98.24%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      8s] ep 19 train 0.0331 / 99.05%  val 0.0700 / 98.06%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      8s] ep 20 train 0.0371 / 98.85%  val 0.0667 / 98.15%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      9s] ep 21 train 0.0409 / 98.73%  val 0.0646 / 98.19%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023      9s] ep 22 train 0.0453 / 98.47%  val 0.0578 / 98.19%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     10s] ep 23 train 0.0458 / 98.63%  val 0.0611 / 98.47%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     10s] ep 24 train 0.0378 / 98.75%  val 0.0632 / 98.38%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     10s] ep 25 train 0.0345 / 98.99%  val 0.0612 / 98.29%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     11s] ep 26 train 0.0369 / 98.85%  val 0.0721 / 97.82%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     11s] ep 27 train 0.0362 / 98.87%  val 0.0578 / 98.66%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     11s] ep 28 train 0.0302 / 99.19%  val 0.0578 / 98.33%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     12s] ep 29 train 0.0375 / 98.93%  val 0.0554 / 98.56%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     12s] ep 30 train 0.0274 / 99.25%  val 0.0639 / 98.38%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     13s] ep 31 train 0.0276 / 99.17%  val 0.0535 / 98.38%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     13s] ep 32 train 0.0274 / 99.13%  val 0.0652 / 98.52%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     13s] ep 33 train 0.0233 / 99.33%  val 0.0515 / 98.52%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     14s] ep 34 train 0.0362 / 98.97%  val 0.0532 / 98.66%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     14s] ep 35 train 0.0235 / 99.29%  val 0.0516 / 98.61%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     14s] ep 36 train 0.0215 / 99.46%  val 0.0513 / 98.52%  lr 1.00e-03  0.4s  * best
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     15s] ep 37 train 0.0223 / 99.31%  val 0.0645 / 98.38%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     15s] ep 38 train 0.0323 / 99.21%  val 0.0579 / 98.61%  lr 1.00e-03  0.4s
+[small_run smallT_ManySig_d64_saug_phs_sr1-10_in0of3_r3_s2023     16s] ep 39 train 0.0422 / 98.73%  val 0.0568 / 98.43%  lr 1.00e-03  0.4s

@@ -1,0 +1,90 @@
+models: ['T0', 'TA', 'TD', 'TDA', 'NB0', 'NB', 'TF', 'bigB', 'ASKNet']
+=== ManyRx: accuracy (4 folds pooled), all | aligned / late / truncated / weak (STF found) / no L-STF
+   CR  T0      90.63 |  96.38   87.63   93.68   43.37   34.81 | receivers min 70.0 p10 81.1 median 92.6
+   CR  TA      93.52 |  97.07   93.19   96.80   72.17   50.69 | receivers min 72.2 p10 83.2 median 96.6
+   CR  TD      89.07 |  95.46   88.09   89.75   34.91   26.92 | receivers min 67.7 p10 77.9 median 90.9
+   CR  TDA     93.39 |  96.77   93.42   96.94   74.86   50.64 | receivers min 72.2 p10 83.7 median 95.9
+   CR  NB0     89.43 |  95.13   90.27   91.81   46.46   25.71 | receivers min 73.0 p10 79.0 median 91.1
+   CR  NB      90.84 |  95.58   92.29   95.45   56.47   31.46 | receivers min 74.0 p10 81.0 median 92.9
+   CR  TF      89.58 |  94.60   90.08   92.46   53.86   31.92 | receivers min 70.9 p10 78.1 median 90.5
+   CR  bigB    91.04 |  96.30   91.51   93.97   50.85   31.89 | receivers min 71.5 p10 81.3 median 92.6
+   CR  ASKNet  91.26 |  96.83   88.97   95.36   53.95   30.91 | receivers min 73.0 p10 82.1 median 93.4
+   CRD T0      88.11 |  93.82   85.81   93.85   38.78   35.17 | receivers min 58.1 p10 79.1 median 90.5
+   CRD TA      92.53 |  96.44   92.32   97.73   70.24   48.25 | receivers min 73.5 p10 83.0 median 94.3
+   CRD TD      84.74 |  90.59   85.77   88.68   32.52   27.52 | receivers min 55.5 p10 73.0 median 85.9
+   CRD TDA     92.04 |  95.79   91.78   97.31   71.95   48.71 | receivers min 72.8 p10 83.6 median 93.2
+   CRD NB0     84.21 |  88.90   87.68   90.03   50.65   26.79 | receivers min 54.4 p10 73.5 median 85.8
+   CRD NB      87.96 |  92.58   89.68   94.31   61.38   31.68 | receivers min 62.7 p10 79.7 median 89.1
+   CRD TF      85.07 |  89.33   88.44   89.53   53.74   33.91 | receivers min 58.3 p10 71.5 median 87.4
+   CRD bigB    89.60 |  94.96   89.33   94.68   53.25   33.71 | receivers min 66.2 p10 80.7 median 91.3
+   CRD ASKNet  88.55 |  93.62   88.26   95.00   52.60   33.76 | receivers min 64.4 p10 80.5 median 88.8
+   differences (bootstrap over 32 receivers)
+   TD  - T0     all     CR -1.56 [-2.21, -0.93]  CRD -3.38 [-4.59, -2.23]
+   TD  - T0     aligned CR -0.91 [-1.49, -0.39]  CRD -3.24 [-4.64, -1.96]
+   TD  - T0     late    CR +0.46 [-1.22, +2.46]  CRD -0.04 [-1.54, +1.68]
+   TDA - TA     all     CR -0.12 [-0.43, +0.18]  CRD -0.49 [-1.23, +0.17]
+   TDA - TA     aligned CR -0.30 [-0.66, +0.05]  CRD -0.64 [-1.52, +0.08]
+   TDA - TA     late    CR +0.23 [-0.09, +0.56]  CRD -0.54 [-1.70, +0.52]
+   TA  - T0     all     CR +2.89 [+2.24, +3.56]  CRD +4.42 [+3.25, +5.64]
+   TA  - T0     aligned CR +0.70 [+0.22, +1.23]  CRD +2.61 [+1.23, +4.08]
+   TA  - T0     late    CR +5.56 [+2.62, +8.72]  CRD +6.51 [+3.83, +9.26]
+   TDA - T0     all     CR +2.77 [+2.08, +3.42]  CRD +3.92 [+2.73, +5.15]
+   TDA - T0     aligned CR +0.40 [-0.05, +0.83]  CRD +1.97 [+0.65, +3.29]
+   TDA - T0     late    CR +5.79 [+2.91, +8.91]  CRD +5.97 [+3.56, +8.66]
+   T0  - bigB   all     CR -0.42 [-1.12, +0.27]  CRD -1.49 [-2.38, -0.63]
+   T0  - bigB   aligned CR +0.08 [-0.57, +0.78]  CRD -1.14 [-2.17, -0.18]
+   T0  - bigB   late    CR -3.88 [-7.19, -0.87]  CRD -3.52 [-6.49, -0.83]
+   T0  - ASKNet all     CR -0.63 [-1.43, +0.20]  CRD -0.44 [-1.57, +0.65]
+   T0  - ASKNet aligned CR -0.46 [-1.39, +0.45]  CRD +0.20 [-1.24, +1.55]
+   T0  - ASKNet late    CR -1.34 [-4.23, +1.66]  CRD -2.46 [-5.37, +0.38]
+   T0  - NB     all     CR -0.22 [-1.34, +1.02]  CRD +0.15 [-1.07, +1.49]
+   T0  - NB     aligned CR +0.79 [-0.26, +2.02]  CRD +1.24 [-0.38, +2.91]
+   T0  - NB     late    CR -4.67 [-7.86, -1.43]  CRD -3.88 [-6.19, -1.46]
+   TA  - bigB   all     CR +2.47 [+1.74, +3.26]  CRD +2.92 [+2.05, +3.84]
+   TA  - bigB   aligned CR +0.77 [+0.09, +1.61]  CRD +1.47 [+0.55, +2.46]
+   TA  - bigB   late    CR +1.68 [+0.63, +2.93]  CRD +2.98 [+1.95, +4.16]
+   TA  - ASKNet all     CR +2.26 [+1.32, +3.17]  CRD +3.98 [+2.79, +5.18]
+   TA  - ASKNet aligned CR +0.24 [-0.57, +0.97]  CRD +2.82 [+1.34, +4.25]
+   TA  - ASKNet late    CR +4.22 [+2.57, +6.02]  CRD +4.05 [+2.89, +5.43]
+   TA  - NB     all     CR +2.67 [+1.72, +3.67]  CRD +4.57 [+3.31, +5.94]
+   TA  - NB     aligned CR +1.49 [+0.50, +2.66]  CRD +3.85 [+2.34, +5.58]
+   TA  - NB     late    CR +0.90 [-0.03, +2.19]  CRD +2.63 [+1.21, +4.21]
+   TD  - bigB   all     CR -1.98 [-2.77, -1.21]  CRD -4.87 [-6.41, -3.39]
+   TD  - bigB   aligned CR -0.83 [-1.78, +0.02]  CRD -4.38 [-6.34, -2.62]
+   TD  - bigB   late    CR -3.42 [-5.37, -1.79]  CRD -3.57 [-5.43, -1.84]
+   TD  - ASKNet all     CR -2.19 [-3.22, -1.19]  CRD -3.82 [-5.69, -2.08]
+   TD  - ASKNet aligned CR -1.37 [-2.58, -0.25]  CRD -3.03 [-5.39, -0.98]
+   TD  - ASKNet late    CR -0.88 [-2.56, +1.02]  CRD -2.50 [-4.52, -0.55]
+   TD  - NB     all     CR -1.78 [-2.92, -0.57]  CRD -3.23 [-5.08, -1.39]
+   TD  - NB     aligned CR -0.12 [-1.41, +1.21]  CRD -2.00 [-4.48, +0.40]
+   TD  - NB     late    CR -4.21 [-6.16, -2.00]  CRD -3.92 [-6.02, -1.68]
+   TDA - bigB   all     CR +2.35 [+1.63, +3.11]  CRD +2.43 [+1.51, +3.32]
+   TDA - bigB   aligned CR +0.47 [-0.05, +1.22]  CRD +0.83 [+0.02, +1.66]
+   TDA - bigB   late    CR +1.91 [+0.87, +3.13]  CRD +2.44 [+0.86, +3.91]
+   TDA - ASKNet all     CR +2.14 [+1.08, +3.11]  CRD +3.48 [+2.26, +4.69]
+   TDA - ASKNet aligned CR -0.06 [-1.07, +0.82]  CRD +2.17 [+0.77, +3.56]
+   TDA - ASKNet late    CR +4.45 [+2.79, +6.34]  CRD +3.51 [+1.86, +5.30]
+   TDA - NB     all     CR +2.55 [+1.62, +3.52]  CRD +4.07 [+2.78, +5.44]
+   TDA - NB     aligned CR +1.19 [+0.31, +2.23]  CRD +3.21 [+1.76, +4.92]
+   TDA - NB     late    CR +1.13 [+0.19, +2.43]  CRD +2.09 [+0.66, +3.90]
+   TF  - T0     all     CR -1.05 [-2.42, +0.20]  CRD -3.05 [-4.94, -1.26]
+   TF  - T0     aligned CR -1.78 [-3.14, -0.52]  CRD -4.49 [-6.88, -2.20]
+   TF  - T0     late    CR +2.46 [-1.06, +6.29]  CRD +2.63 [-0.14, +5.48]
+   TF  - NB0    all     CR +0.14 [-0.89, +1.13]  CRD +0.86 [-1.12, +2.94]
+   TF  - NB0    aligned CR -0.54 [-1.66, +0.46]  CRD +0.44 [-1.88, +2.81]
+   TF  - NB0    late    CR -0.19 [-1.67, +1.03]  CRD +0.76 [-0.84, +2.70]
+   CR under zero-padded shifts of 8 / 16 samples (mean over folds; report only):
+      T0    82.70 /  50.50
+      TA    93.31 /  92.61
+      TD    65.57 /  35.97
+      TDA   93.13 /  92.62
+      NB0   82.02 /  68.43
+      NB    90.10 /  89.15
+      TF    84.57 /  68.84
+   training (epochs / best epoch, parameters, minutes): NB0|r0 13/3, 100394, 5.9; NB0|r1 15/5, 100394, 6.8; NB0|r2 13/3, 100394, 5.9; NB0|r3 13/3, 100394, 6.0; T0|r0 20/10, 204811, 0.3; T0|r1 21/11, 204811, 0.4; T0|r2 19/9, 204811, 0.3; T0|r3 21/11, 204811, 0.4; TA|r0 43/33, 204811, 0.8; TA|r1 50/40, 204811, 1.0; TA|r2 47/37, 204811, 0.9; TA|r3 46/36, 204811, 0.9; TDA|r0 55/45, 220243, 9.1; TDA|r1 64/54, 220243, 10.6; TDA|r2 62/52, 220243, 10.1; TDA|r3 51/41, 220243, 8.2; TD|r0 15/5, 220243, 2.5; TD|r1 15/5, 220243, 2.5; TD|r2 16/6, 220243, 2.6; TD|r3 18/8, 220243, 2.9; TF|r0 21/11, 204949, 0.4; TF|r1 24/14, 204949, 0.5; TF|r2 25/15, 204949, 0.5; TF|r3 21/11, 204949, 0.4
+=== readings (registered, ManyRx)
+   J1 (TD - T0: late windows better, aligned not below -0.3): not supported
+   J2 (TDA - TA: all windows better): not supported
+   -> this delta-rule form does not do the located layers' job (neither); group carried forward: TA
+   J3 (TA - ASKNet own method >= -0.5 on CR and CRD): holds (CR +2.26, CRD +3.98)
+   ManySig confirmation: no

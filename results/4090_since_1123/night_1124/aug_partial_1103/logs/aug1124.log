@@ -1,0 +1,11 @@
+nohup: 忽略输入
+== 2026年 11月 24日 星期二 10:57:40 CST start
+c46bb73d4a553420ea5a215a1826e9cd  pilot/aug_run.py
+60b7c3d29b5c5834c4d2d4a8a6bf0453  pilot/run_aug1124.sh
+f1bbe5dfddccfe88c9b5c37243755577  pilot/bl_fsr.py
+5037867fe701919e5b3265261d8b60f0  baselines/hook/cp_ckpt.py
+== 2026年 11月 24日 星期二 10:57:40 CST smoke (1 epoch, fold 0, seed 2023)
+[aug] p 0.5 |s| 3..20 seed 2023+7 code /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/ASKNet-RFF/WiSig argv ['--dataset_name', 'ManyRx', '--exp', 'CRD', '--test_round', '0', '--code_state', 'train_test', '--seed', '2023', '--gpu', '0', '--epochs', '1']
+[aug] epoch 1: 16284 of 32527 training packets shifted
+Test Accuracy: 0.6042
+== 2026年 11月 24日 星期二 10:57:52 CST AKaug s2023 r0

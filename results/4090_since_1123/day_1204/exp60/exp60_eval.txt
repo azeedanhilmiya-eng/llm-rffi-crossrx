@@ -1,0 +1,55 @@
+=== stage A, ManyRx seed 2023; folds present {'T0': 4, 'TA': 4, 'TK': 4, 'RL': 1, 'RX': 1, 'RM': 1, 'TAc': 4, 'TAt': 4}
+   fold 0 (T0 93.42 / 91.22, TA 96.35 / 95.10): RL 92.01 / 90.36 DROPPED; RX 90.31 / 86.14 DROPPED; RM 89.71 / 87.45 DROPPED
+   accuracy (4 folds pooled), all | aligned / late / truncated / weak / no L-STF
+   seen_same T0    93.72 |  98.31   92.39   97.48   55.67   46.74
+   seen_same TA    95.92 |  98.49   94.39   99.31   81.47   66.45
+   seen_same TK    95.45 |  98.46   94.33   99.09   79.24   59.97
+   seen_same TAc   96.07 |  98.53   94.29   99.27   83.54   68.20
+   seen_same TAt   94.18 |  98.38   92.27   97.87   57.65   52.91
+   seen_d34  T0    90.19 |  95.34   89.67   95.14   46.72   39.42
+   seen_d34  TA    94.16 |  97.73   92.93   98.38   75.31   56.08
+   seen_d34  TK    93.50 |  97.33   92.37   97.41   74.61   52.75
+   seen_d34  TAc   93.98 |  97.30   92.91   98.03   76.64   58.08
+   seen_d34  TAt   91.86 |  97.07   90.93   95.78   48.62   42.68
+   CR        T0    90.63 |  96.38   87.63   93.68   43.37   34.81 | receivers min 70.0 p10 81.1 median 92.6
+   CR        TA    93.52 |  97.07   93.19   96.80   72.17   50.69 | receivers min 72.2 p10 83.2 median 96.6
+   CR        TK    92.54 |  96.46   91.04   96.39   69.65   47.11 | receivers min 71.5 p10 81.7 median 95.6
+   CR        TAc   93.28 |  96.65   93.01   96.58   74.37   51.82 | receivers min 71.1 p10 83.4 median 95.8
+   CR        TAt   90.98 |  95.94   90.75   94.32   45.48   38.42 | receivers min 67.0 p10 80.9 median 93.4
+   CRD       T0    88.11 |  93.82   85.81   93.85   38.78   35.17 | receivers min 58.1 p10 79.1 median 90.5
+   CRD       TA    92.53 |  96.44   92.32   97.73   70.24   48.25 | receivers min 73.5 p10 83.0 median 94.3
+   CRD       TK    91.67 |  95.99   89.13   97.14   69.43   46.63 | receivers min 71.0 p10 81.3 median 93.5
+   CRD       TAc   92.37 |  96.32   90.94   97.31   71.87   49.77 | receivers min 73.1 p10 84.5 median 93.7
+   CRD       TAt   89.44 |  94.94   88.87   94.32   40.57   36.75 | receivers min 63.5 p10 80.3 median 91.5
+   differences on CR / CRD (bootstrap over 32 receivers)
+   TA  - T0  all      CR +2.89 [+2.24, +3.56]  CRD +4.42 [+3.25, +5.64]
+   TA  - T0  aligned  CR +0.70 [+0.22, +1.23]  CRD +2.61 [+1.23, +4.08]
+   TA  - T0  late     CR +5.56 [+2.62, +8.72]  CRD +6.51 [+3.83, +9.26]
+   TA  - T0  no L-STF CR +15.89 [+12.73, +19.03]  CRD +13.08 [+9.32, +16.74]
+   TAc - TA  all      CR -0.24 [-0.56, +0.09]  CRD -0.16 [-0.56, +0.28]
+   TAc - TA  aligned  CR -0.42 [-0.77, -0.12]  CRD -0.12 [-0.59, +0.36]
+   TAc - TA  late     CR -0.18 [-0.81, +0.32]  CRD -1.38 [-2.91, -0.06]
+   TAc - TA  no L-STF CR +1.13 [-1.05, +4.01]  CRD +1.52 [-1.30, +4.80]
+   TAc - T0  all      CR +2.65 [+1.91, +3.39]  CRD +4.26 [+3.06, +5.50]
+   TAc - T0  aligned  CR +0.27 [-0.17, +0.67]  CRD +2.50 [+1.08, +3.95]
+   TAc - T0  late     CR +5.39 [+2.24, +8.67]  CRD +5.13 [+2.54, +7.90]
+   TAc - T0  no L-STF CR +17.01 [+12.99, +21.32]  CRD +14.60 [+11.54, +17.79]
+   TAt - TA  all      CR -2.53 [-3.14, -1.97]  CRD -3.09 [-3.87, -2.32]
+   TAt - TA  aligned  CR -1.13 [-1.71, -0.61]  CRD -1.49 [-2.38, -0.69]
+   TAt - TA  late     CR -2.44 [-3.20, -1.70]  CRD -3.44 [-4.69, -2.36]
+   TAt - TA  no L-STF CR -12.28 [-15.15, -9.13]  CRD -11.51 [-15.05, -7.74]
+   TAt - T0  all      CR +0.36 [-0.26, +0.96]  CRD +1.33 [+0.39, +2.25]
+   TAt - T0  aligned  CR -0.44 [-0.96, -0.02]  CRD +1.12 [-0.05, +2.30]
+   TAt - T0  late     CR +3.12 [+0.23, +6.29]  CRD +3.07 [+0.39, +6.03]
+   TAt - T0  no L-STF CR +3.61 [+0.34, +7.54]  CRD +1.57 [-0.80, +3.91]
+   late windows by detector offset D (1-10 / 11-20 / > 20), accuracy:
+   CR : T0 76.8 / 91.9 / 81.9; TA 79.7 / 96.2 / 93.0; TK 75.8 / 94.2 / 91.9; TAc 79.1 / 95.7 / 94.3; TAt 77.1 / 94.9 / 87.5
+   CRD: T0 76.3 / 91.8 / 71.2; TA 79.3 / 96.4 / 88.6; TK 74.8 / 93.2 / 86.9; TAc 77.8 / 94.6 / 88.9; TAt 76.5 / 94.4 / 78.9
+   CR clean / zero-padded shift 8 / 16 (mean over folds): T0 90.63 / 82.70 / 50.50; TA 93.52 / 93.31 / 92.61; TK 92.54 / 91.27 / 83.70; TAc 93.29 / 92.48 / 90.65; TAt 90.99 / 85.83 / 57.21
+   TAc per fold (CR / CRD / shift 16; epochs/best): r0 95.01 / 93.92 / 90.77 (49/39); r1 87.85 / 89.65 / 85.37 (64/54); r2 97.17 / 96.34 / 95.54 (46/36); r3 93.13 / 89.50 / 90.93 (62/52)
+   TAt per fold (CR / CRD / shift 16; epochs/best): r0 93.34 / 91.22 / 58.95 (23/13); r1 85.10 / 86.42 / 53.99 (23/13); r2 95.48 / 94.43 / 62.00 (24/14); r3 90.02 / 85.60 / 53.91 (19/9)
+=== readings (registered)
+   RL: dropped by the fold-0 rule
+   RX: dropped by the fold-0 rule
+   RM: dropped by the fold-0 rule
+   S* (best X1 candidate): None

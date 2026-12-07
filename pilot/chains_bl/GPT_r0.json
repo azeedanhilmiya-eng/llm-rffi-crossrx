@@ -1,0 +1,30 @@
+{
+ "cwd": "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/hook",
+ "env": {
+  "PYTHONPATH": "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/_shims",
+  "PYTHONUTF8": "1",
+  "HF_HUB_OFFLINE": "1",
+  "TRANSFORMERS_OFFLINE": "1",
+  "HF_HOME": "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/cache/hf"
+ },
+ "steps": [
+  [
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/bl/train/GPT_r0_CR_CRD.log",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/hook/with_py.py",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/env/qwen/bin/python",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/hook/gpt2_run.py",
+   "--code",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/IB-RFF",
+   "--workdir",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/runs_gpt2",
+   "--gpt2",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/models/gpt2",
+   "--round",
+   "0",
+   "--seed",
+   "2023",
+   "--epochs",
+   "200"
+  ]
+ ]
+}

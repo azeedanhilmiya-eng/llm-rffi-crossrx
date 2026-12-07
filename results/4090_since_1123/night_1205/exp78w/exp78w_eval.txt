@@ -1,0 +1,31 @@
+=== experiment 78 (WiSig): strength of the random smooth all-pass chosen on held-out training receivers
+--- ManyRx: chosen strengths (fold 0-3 x seeds 2023-2025): [10, 40, 20, 20, 80, 10, 10, 20, 10, 10, 20, 20]
+   outer accuracy, seeds pooled (all / hard, CR | CRD):
+   T0     90.91 /  35.86 |  88.33 /  34.99
+   TPh5   93.02 /  52.77 |  92.05 /  50.95
+   TPh10  93.05 /  54.75 |  92.22 /  52.56
+   TPh20  93.39 /  56.95 |  92.46 /  54.26
+   TPh40  93.38 /  57.78 |  92.37 /  55.53
+   TPh80  93.31 /  58.56 |  92.39 /  56.67
+   SEL    93.16 /  56.34 |  92.35 /  54.21
+   OPSR   93.80 /  62.14 |  92.72 /  59.01
+   SEL-T0    all CR +2.25 [+1.58, +2.91] CRD +4.02 [+2.90, +5.17] | hard CR +20.48 [+18.11, +22.79] CRD +19.21 [+16.79, +21.52]
+   SEL-TPh20 all CR -0.24 [-0.51, -0.03] CRD -0.11 [-0.43, +0.16] | hard CR -0.60 [-1.17, -0.04] CRD -0.06 [-0.35, +0.21]
+   SEL-OPSR  all CR -0.65 [-1.06, -0.24] CRD -0.38 [-0.88, +0.22] | hard CR -5.80 [-7.37, -4.44] CRD -4.80 [-6.04, -3.73]
+   post-hoc best fixed strength on the outer receivers (all windows, CR + CRD): 20; chosen strengths above
+--- ManySig: chosen strengths (fold 0-3 x seeds 2023-2025): [5, 20, 20, 5, 10, 5, 10, 80, 10, 40, 80, 5]
+   outer accuracy, seeds pooled (all / hard, CR | CRD):
+   T0     93.33 /  24.58 |  92.95 /  31.07
+   TPh5   95.77 /  33.17 |  95.56 /  41.06
+   TPh10  95.75 /  37.51 |  95.62 /  44.67
+   TPh20  96.22 /  41.20 |  96.06 /  49.03
+   TPh40  96.20 /  43.29 |  96.38 /  55.75
+   TPh80  96.46 /  49.56 |  95.94 /  56.42
+   SEL    96.04 /  39.12 |  95.80 /  47.94
+   OPSR   96.22 /  52.45 |  96.28 /  61.13
+   SEL-T0    all CR +2.72 [+1.42, +4.11] CRD +2.86 [+1.20, +4.39] | hard CR +14.54 [+9.33, +17.65] CRD +16.88 [+12.89, +20.10]
+   SEL-TPh20 all CR -0.18 [-0.53, +0.21] CRD -0.26 [-0.54, +0.00] | hard CR -2.09 [-4.50, +1.35] CRD -1.09 [-4.09, +2.44]
+   SEL-OPSR  all CR -0.18 [-1.31, +1.16] CRD -0.47 [-2.15, +1.45] | hard CR -13.33 [-18.53, -9.09] CRD -13.18 [-20.43, -6.91]
+   post-hoc best fixed strength on the outer receivers (all windows, CR + CRD): 40; chosen strengths above
+=== readings (registered; M3 is the LoRa part)
+   valid True; M1 True; M2 True; M4 False

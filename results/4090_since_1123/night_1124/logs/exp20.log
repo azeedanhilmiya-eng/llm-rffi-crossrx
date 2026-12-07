@@ -1,0 +1,466 @@
+nohup: 忽略输入
+== 2026年 11月 23日 星期一 14:20:41 CST start
+2c859d95373b5bf085bed33a90380929  pilot/qwen_lm_v13.py
+be21e27d19bef4f5f859f2d04bfe8293  pilot/tta_report.py
+ed2fbeea6e6e11eeadee83d4b3ca0364  pilot/run_exp20.sh
+d1adbe6cf0426bd35b352912d250577f  pilot/qwen_run.py
+3a2a4f6e84a0965305cded9c3b1135c1  pilot/fresh_ext2.py
+8cdb3368fd650064b980b04f8203df4e  pilot/fair_report.py
+79c7637928370823ba290f96e8eed616  pilot/seeds_report.py
+/dev/sdb1       1.9T  264G  1.5T   15% /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5
+628 MiB, 24564 MiB
+== 2026年 11月 23日 星期一 14:20:41 CST tta r0
+[qwen_lm lm_freq_tta_r0_s2023       1s] train rx [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  test rx [0, 1, 2, 3, 4, 5, 6, 7]
+  train (32527, 2, 256) val (13941, 2, 256)
+[qwen_lm lm_freq_tta_r0_s2023       4s] units all: rxA [8, 9, 10, 11, 13, 15, 17, 18, 20, 21, 22, 23, 25, 26, 28, 29, 30, 31] rxB [12, 14, 16, 19, 24, 27]; this stage trains on 32527 packets, selects on 13941
+[qwen_lm lm_freq_tta_r0_s2023       4s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-9) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_tta_r0_s2023       4s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20, 21, 22, 23, 24] eos 248046
+[qwen_lm lm_freq_tta_r0_s2023       4s] data ready (4s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:   0%|          | 1/473 [00:01<12:16,  1.56s/it]Loading weights:   8%|▊         | 39/473 [00:02<00:17, 24.83it/s]Loading weights:  10%|▉         | 46/473 [00:02<00:16, 25.54it/s]Loading weights:  11%|█         | 53/473 [00:02<00:17, 23.84it/s]Loading weights:  22%|██▏       | 106/473 [00:03<00:06, 53.06it/s]Loading weights:  96%|█████████▋| 456/473 [00:03<00:00, 359.06it/s]Loading weights: 100%|██████████| 473/473 [00:03<00:00, 143.21it/s]
+[qwen_lm lm_freq_tta_r0_s2023      15s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v5/weights/lm_freq_sft_selacc_r0_s2023.pt (epoch 13)
+[qwen_lm lm_freq_tta_r0_s2023      15s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_tta_r0_s2023      48s] tta check seen_same: acc 93.0636 (json 93.0636, tol 0.050)
+[qwen_lm lm_freq_tta_r0_s2023     120s] tta check seen_d34: acc 90.8419 (json 90.8419, tol 0.050)
+[qwen_lm lm_freq_tta_r0_s2023     147s] tta check CR: acc 93.2342 (json 93.2342, tol 0.050)
+[qwen_lm lm_freq_tta_r0_s2023     171s] tta check CRD: acc 92.1646 (json 92.1646, tol 0.050)
+[qwen_lm lm_freq_tta_r0_s2023     239s] tta CR: {"n": 15800, "acc": 93.23417721518987, "shifted": 3293, "v3": {"n": 15458, "acc_plain": 94.4688834260577, "acc_alone": 70.50071160564109, "acc_product": 93.34325268469401}, "rs": {"n": 3293, "acc_plain": 93.44063164287884, "acc_alone": 91.74005466140298, "acc_product": 96.78105071363498}, "v1": {"n": 3293, "acc_plain": 93.44063164287884, "acc_alone": 84.84664439720619, "acc_product": 92.83328272092317}, "v2": {"n": 3293, "acc_plain": 93.44063164287884, "acc_alone": 78.22654114788946, "acc_product": 92.8029152748254}}
+[qwen_lm lm_freq_tta_r0_s2023     302s] tta CRD: {"n": 15800, "acc": 92.16455696202532, "shifted": 3132, "v3": {"n": 15501, "acc_plain": 93.07786594413263, "acc_alone": 70.12450809625186, "acc_product": 92.45209986452487}, "rs": {"n": 3132, "acc_plain": 93.07151979565774, "acc_alone": 86.87739463601532, "acc_product": 96.36015325670499}, "v1": {"n": 3132, "acc_plain": 93.07151979565774, "acc_alone": 82.43933588761175, "acc_product": 92.40102171136654}, "v2": {"n": 3132, "acc_plain": 93.07151979565774, "acc_alone": 78.83141762452107, "acc_product": 92.81609195402298}}
+[qwen_lm lm_freq_tta_r0_s2023     366s] tta CRf: {"n": 15800, "acc": 93.32911392405063, "shifted": 3137, "v3": {"n": 15491, "acc_plain": 94.50648763798335, "acc_alone": 69.91801691304629, "acc_product": 93.58982635078432}, "rs": {"n": 3137, "acc_plain": 94.29391138029965, "acc_alone": 92.06248007650622, "acc_product": 97.29040484539368}, "v1": {"n": 3137, "acc_plain": 94.29391138029965, "acc_alone": 87.28084156837743, "acc_product": 93.78386993943258}, "v2": {"n": 3137, "acc_plain": 94.29391138029965, "acc_alone": 79.9171182658591, "acc_product": 93.75199234937838}}
+[qwen_lm lm_freq_tta_r0_s2023     430s] tta CRDf: {"n": 15800, "acc": 91.67721518987342, "shifted": 3237, "v3": {"n": 15462, "acc_plain": 92.7887724744535, "acc_alone": 69.84219376536024, "acc_product": 92.38778941922132}, "rs": {"n": 3237, "acc_plain": 91.68983626814952, "acc_alone": 86.5616311399444, "acc_product": 95.64411492122335}, "v1": {"n": 3237, "acc_plain": 91.68983626814952, "acc_alone": 82.73092369477911, "acc_product": 91.68983626814952}, "v2": {"n": 3237, "acc_plain": 91.68983626814952, "acc_alone": 76.18164967562558, "acc_product": 91.35001544640099}}
+[qwen_lm lm_freq_tta_r0_s2023     430s] tta -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/tta/tta_B_r0.npz
+[qwen_lm lm_freq_tta_r0_s2023     430s] DONE
+== 2026年 11月 23日 星期一 14:27:59 CST tta r1
+[qwen_lm lm_freq_tta_r1_s2023       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  test rx [8, 9, 10, 11, 12, 13, 14, 15]
+  train (32527, 2, 256) val (13941, 2, 256)
+[qwen_lm lm_freq_tta_r1_s2023       1s] units all: rxA [0, 1, 2, 3, 4, 5, 16, 17, 18, 19, 21, 24, 25, 26, 27, 28, 30, 31] rxB [6, 7, 20, 22, 23, 29]; this stage trains on 32527 packets, selects on 13941
+[qwen_lm lm_freq_tta_r1_s2023       2s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-9) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_tta_r1_s2023       2s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20, 21, 22, 23, 24] eos 248046
+[qwen_lm lm_freq_tta_r1_s2023       2s] data ready (2s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5170.43it/s]
+[qwen_lm lm_freq_tta_r1_s2023       8s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v5/weights/lm_freq_sft_selacc_r1_s2023.pt (epoch 12)
+[qwen_lm lm_freq_tta_r1_s2023       8s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_tta_r1_s2023      40s] tta check seen_same: acc 96.7219 (json 96.7147, tol 0.050)
+[qwen_lm lm_freq_tta_r1_s2023     112s] tta check seen_d34: acc 92.8898 (json 92.8856, tol 0.050)
+[qwen_lm lm_freq_tta_r1_s2023     139s] tta check CR: acc 86.3924 (json 86.3924, tol 0.050)
+[qwen_lm lm_freq_tta_r1_s2023     163s] tta check CRD: acc 88.0633 (json 88.0633, tol 0.050)
+[qwen_lm lm_freq_tta_r1_s2023     235s] tta CR: {"n": 15800, "acc": 86.39240506329115, "shifted": 4554, "v3": {"n": 14882, "acc_plain": 89.50409891143664, "acc_alone": 67.30278188415537, "acc_product": 88.62384088160194}, "rs": {"n": 4554, "acc_plain": 82.78436539306104, "acc_alone": 83.4211682037769, "acc_product": 85.06807202459376}, "v1": {"n": 4554, "acc_plain": 82.78436539306104, "acc_alone": 77.16293368467282, "acc_product": 82.3671497584541}, "v2": {"n": 4554, "acc_plain": 82.78436539306104, "acc_alone": 70.4655248133509, "acc_product": 82.76240667545015}}
+[qwen_lm lm_freq_tta_r1_s2023     306s] tta CRD: {"n": 15800, "acc": 88.0632911392405, "shifted": 4873, "v3": {"n": 14937, "acc_plain": 90.45993171319542, "acc_alone": 70.47599919662582, "acc_product": 90.64069090178751}, "rs": {"n": 4873, "acc_plain": 84.99897393802586, "acc_alone": 83.37779601887954, "acc_product": 87.11266160476093}, "v1": {"n": 4873, "acc_plain": 84.99897393802586, "acc_alone": 80.40221629386414, "acc_product": 85.30679253026882}, "v2": {"n": 4873, "acc_plain": 84.99897393802586, "acc_alone": 72.3373691770983, "acc_product": 85.3888774882003}}
+[qwen_lm lm_freq_tta_r1_s2023     375s] tta CRf: {"n": 15726, "acc": 86.64631819916062, "shifted": 4502, "v3": {"n": 14808, "acc_plain": 89.60021609940573, "acc_alone": 68.40896812533765, "acc_product": 88.83711507293354}, "rs": {"n": 4502, "acc_plain": 82.58551754775655, "acc_alone": 83.4517992003554, "acc_product": 85.00666370501999}, "v1": {"n": 4502, "acc_plain": 82.58551754775655, "acc_alone": 77.78764993336294, "acc_product": 82.20790759662371}, "v2": {"n": 4502, "acc_plain": 82.58551754775655, "acc_alone": 70.21323856063971, "acc_product": 83.00755219902265}}
+[qwen_lm lm_freq_tta_r1_s2023     446s] tta CRDf: {"n": 15730, "acc": 87.87031150667515, "shifted": 4861, "v3": {"n": 14836, "acc_plain": 90.47586950660556, "acc_alone": 70.4637368562955, "acc_product": 90.44216770018872}, "rs": {"n": 4861, "acc_plain": 84.61221970787904, "acc_alone": 83.56305286977988, "acc_product": 86.50483439621478}, "v1": {"n": 4861, "acc_plain": 84.61221970787904, "acc_alone": 80.49783995062745, "acc_product": 85.00308578481793}, "v2": {"n": 4861, "acc_plain": 84.61221970787904, "acc_alone": 71.4667763834602, "acc_product": 85.2705204690393}}
+[qwen_lm lm_freq_tta_r1_s2023     447s] tta -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/tta/tta_B_r1.npz
+[qwen_lm lm_freq_tta_r1_s2023     447s] DONE
+== 2026年 11月 23日 星期一 14:35:28 CST tta r2
+[qwen_lm lm_freq_tta_r2_s2023       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 24, 25, 26, 27, 28, 29, 30, 31]
+  test rx [16, 17, 18, 19, 20, 21, 22, 23]
+  train (32667, 2, 256) val (14001, 2, 256)
+[qwen_lm lm_freq_tta_r2_s2023       1s] units all: rxA [0, 1, 2, 3, 6, 7, 8, 9, 10, 12, 14, 15, 24, 25, 26, 28, 29, 30] rxB [4, 5, 11, 13, 27, 31]; this stage trains on 32667 packets, selects on 14001
+[qwen_lm lm_freq_tta_r2_s2023       2s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-9) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_tta_r2_s2023       2s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20, 21, 22, 23, 24] eos 248046
+[qwen_lm lm_freq_tta_r2_s2023       2s] data ready (2s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5064.38it/s]
+[qwen_lm lm_freq_tta_r2_s2023       8s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v5/weights/lm_freq_sft_selacc_r2_s2023.pt (epoch 16)
+[qwen_lm lm_freq_tta_r2_s2023       8s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_tta_r2_s2023      42s] tta check seen_same: acc 94.2290 (json 94.2218, tol 0.050)
+[qwen_lm lm_freq_tta_r2_s2023     114s] tta check seen_d34: acc 90.8036 (json 90.8057, tol 0.050)
+[qwen_lm lm_freq_tta_r2_s2023     142s] tta check CR: acc 94.9808 (json 94.9615, tol 0.050)
+[qwen_lm lm_freq_tta_r2_s2023     169s] tta check CRD: acc 93.0886 (json 93.0886, tol 0.050)
+[qwen_lm lm_freq_tta_r2_s2023     244s] tta CR: {"n": 15600, "acc": 94.98076923076924, "shifted": 3387, "v3": {"n": 14910, "acc_plain": 97.80684104627767, "acc_alone": 78.01475519785379, "acc_product": 97.53185781354794}, "rs": {"n": 3387, "acc_plain": 94.21316799527605, "acc_alone": 95.2760555063478, "acc_product": 97.7561263655152}, "v1": {"n": 3387, "acc_plain": 94.21316799527605, "acc_alone": 77.85651018600531, "acc_product": 90.99498080897548}, "v2": {"n": 3387, "acc_plain": 94.21316799527605, "acc_alone": 82.28520814880426, "acc_product": 94.1541186891054}}
+[qwen_lm lm_freq_tta_r2_s2023     319s] tta CRD: {"n": 15800, "acc": 93.08860759493672, "shifted": 3289, "v3": {"n": 14947, "acc_plain": 96.27349969893623, "acc_alone": 77.80825583729177, "acc_product": 96.0393389977922}, "rs": {"n": 3289, "acc_plain": 92.42930982061417, "acc_alone": 92.91577987230161, "acc_product": 96.80754028580115}, "v1": {"n": 3289, "acc_plain": 92.42930982061417, "acc_alone": 77.31833384007297, "acc_product": 89.14563697172393}, "v2": {"n": 3289, "acc_plain": 92.42930982061417, "acc_alone": 79.72027972027972, "acc_product": 92.00364852538766}}
+[qwen_lm lm_freq_tta_r2_s2023     395s] tta CRf: {"n": 15600, "acc": 95.09615384615384, "shifted": 3378, "v3": {"n": 14955, "acc_plain": 97.82681377465731, "acc_alone": 78.32163156135073, "acc_product": 97.51922433968574}, "rs": {"n": 3378, "acc_plain": 94.67140319715807, "acc_alone": 95.94434576672587, "acc_product": 98.3126110124334}, "v1": {"n": 3378, "acc_plain": 94.67140319715807, "acc_alone": 77.61989342806395, "acc_product": 90.91178211959739}, "v2": {"n": 3378, "acc_plain": 94.67140319715807, "acc_alone": 84.36944937833037, "acc_product": 94.78981645944346}}
+[qwen_lm lm_freq_tta_r2_s2023     468s] tta CRDf: {"n": 15767, "acc": 93.0360880319655, "shifted": 3392, "v3": {"n": 14898, "acc_plain": 96.36192777554035, "acc_alone": 77.80910189287152, "acc_product": 96.02631225667875}, "rs": {"n": 3392, "acc_plain": 91.7747641509434, "acc_alone": 92.6002358490566, "acc_product": 97.14033018867924}, "v1": {"n": 3392, "acc_plain": 91.7747641509434, "acc_alone": 76.44457547169812, "acc_product": 87.88325471698113}, "v2": {"n": 3392, "acc_plain": 91.7747641509434, "acc_alone": 79.21580188679245, "acc_product": 92.01061320754717}}
+[qwen_lm lm_freq_tta_r2_s2023     468s] tta -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/tta/tta_B_r2.npz
+[qwen_lm lm_freq_tta_r2_s2023     468s] DONE
+== 2026年 11月 23日 星期一 14:43:19 CST tta r3
+[qwen_lm lm_freq_tta_r3_s2023       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  test rx [24, 25, 26, 27, 28, 29, 30, 31]
+  train (33040, 2, 256) val (14160, 2, 256)
+[qwen_lm lm_freq_tta_r3_s2023       1s] units all: rxA [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 15, 16, 18, 20, 21, 22, 23] rxB [0, 7, 12, 14, 17, 19]; this stage trains on 33040 packets, selects on 14160
+[qwen_lm lm_freq_tta_r3_s2023       2s] prompt: '<|im_start|>user\nHere is the preamble of a received WiFi packet: <SIGNAL>\nWhich transmitter (0-9) sent it? Answer with one digit.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+[qwen_lm lm_freq_tta_r3_s2023       2s] segments [14, 25] slots 1 digits [15, 16, 17, 18, 19, 20, 21, 22, 23, 24] eos 248046
+[qwen_lm lm_freq_tta_r3_s2023       2s] data ready (2s)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:  87%|████████▋ | 410/473 [00:00<00:00, 4078.33it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4354.12it/s]
+[qwen_lm lm_freq_tta_r3_s2023       8s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_lm_v5/weights/lm_freq_sft_selacc_r3_s2023.pt (epoch 15)
+[qwen_lm lm_freq_tta_r3_s2023       8s] model Qwen3.5-0.8B H=1024 emb_rms=0.0197 tied lm_head True params 752.4 M (trainable 752.43 M, LoRA modules 0) layers 24 torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_lm lm_freq_tta_r3_s2023      50s] tta check seen_same: acc 94.5621 (json 94.5621, tol 0.050)
+[qwen_lm lm_freq_tta_r3_s2023     136s] tta check seen_d34: acc 92.0485 (json 92.0506, tol 0.050)
+[qwen_lm lm_freq_tta_r3_s2023     163s] tta check CR: acc 89.5540 (json 89.5607, tol 0.050)
+[qwen_lm lm_freq_tta_r3_s2023     191s] tta check CRD: acc 84.9691 (json 84.9691, tol 0.050)
+[qwen_lm lm_freq_tta_r3_s2023     260s] tta CR: {"n": 15068, "acc": 89.55402176798513, "shifted": 2987, "v3": {"n": 13556, "acc_plain": 96.49601652404839, "acc_alone": 69.54116258483329, "acc_product": 95.8616110947182}, "rs": {"n": 2987, "acc_plain": 88.18212253096752, "acc_alone": 91.79779042517576, "acc_product": 96.45128891864746}, "v1": {"n": 2987, "acc_plain": 88.18212253096752, "acc_alone": 76.96685637763643, "acc_product": 87.07733511884834}, "v2": {"n": 2987, "acc_plain": 88.18212253096752, "acc_alone": 75.72815533980582, "acc_product": 89.65517241379311}}
+[qwen_lm lm_freq_tta_r3_s2023     334s] tta CRD: {"n": 15375, "acc": 84.96910569105691, "shifted": 3214, "v3": {"n": 13444, "acc_plain": 93.640285629277, "acc_alone": 68.26837250818208, "acc_product": 92.41297232966379}, "rs": {"n": 3214, "acc_plain": 85.59427504667082, "acc_alone": 89.85687616677038, "acc_product": 92.93714996888612}, "v1": {"n": 3214, "acc_plain": 85.59427504667082, "acc_alone": 71.43746110765402, "acc_product": 83.38518979464841}, "v2": {"n": 3214, "acc_plain": 85.59427504667082, "acc_alone": 73.14872433105165, "acc_product": 86.24766645924082}}
+[qwen_lm lm_freq_tta_r3_s2023     403s] tta CRf: {"n": 15000, "acc": 90.00666666666667, "shifted": 3035, "v3": {"n": 13558, "acc_plain": 96.61454491812952, "acc_alone": 70.43811771647735, "acc_product": 96.06874170231598}, "rs": {"n": 3035, "acc_plain": 88.53377265238879, "acc_alone": 92.68533772652388, "acc_product": 96.73805601317957}, "v1": {"n": 3035, "acc_plain": 88.53377265238879, "acc_alone": 76.17792421746293, "acc_product": 86.68863261943986}, "v2": {"n": 3035, "acc_plain": 88.53377265238879, "acc_alone": 77.166392092257, "acc_product": 90.34596375617792}}
+[qwen_lm lm_freq_tta_r3_s2023     472s] tta CRDf: {"n": 15200, "acc": 85.58552631578948, "shifted": 3054, "v3": {"n": 13351, "acc_plain": 94.05287993408733, "acc_alone": 68.49674181709236, "acc_product": 92.8319976031758}, "rs": {"n": 3054, "acc_plain": 87.32809430255402, "acc_alone": 90.34053700065488, "acc_product": 94.07334643091028}, "v1": {"n": 3054, "acc_plain": 87.32809430255402, "acc_alone": 72.98624754420432, "acc_product": 86.31303208906353}, "v2": {"n": 3054, "acc_plain": 87.32809430255402, "acc_alone": 73.31368696791094, "acc_product": 88.89980353634577}}
+[qwen_lm lm_freq_tta_r3_s2023     472s] tta -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/tta/tta_B_r3.npz
+[qwen_lm lm_freq_tta_r3_s2023     472s] DONE
+4-fold mean: CR: B 91.04 / B+2 91.98 / B*V1 90.75 / B*V2 91.08 / B*V3 90.35   CRD: B 89.57 / B+2 90.51 / B*V1 89.28 / B*V2 89.60 / B*V3 89.14   CRf: B 91.27 / B+2 92.20 / B*V1 90.92 / B*V2 91.37 / B*V3 90.67   CRDf: B 89.54 / B+2 90.52 / B*V1 89.31 / B*V2 89.67 / B*V3 89.09
+  CR    B+2 - B: +0.93 [+0.69, +1.19] 31/0  B+2 - B*V1: +1.22 [+0.91, +1.55] 31/1  B+2 - B*V2: +0.90 [+0.68, +1.12] 31/0  B+2 - B*V3: +1.63 [+1.17, +2.07] 28/4
+  CRD   B+2 - B: +0.93 [+0.66, +1.25] 32/0  B+2 - B*V1: +1.23 [+0.83, +1.67] 31/0  B+2 - B*V2: +0.90 [+0.65, +1.18] 30/2  B+2 - B*V3: +1.36 [+0.79, +1.95] 27/5
+  CRf   B+2 - B: +0.93 [+0.67, +1.22] 31/1  B+2 - B*V1: +1.27 [+0.93, +1.64] 31/0  B+2 - B*V2: +0.83 [+0.63, +1.04] 31/1  B+2 - B*V3: +1.53 [+1.10, +1.96] 28/3
+  CRDf  B+2 - B: +0.97 [+0.68, +1.32] 31/0  B+2 - B*V1: +1.20 [+0.80, +1.63] 29/3  B+2 - B*V2: +0.85 [+0.60, +1.12] 28/2  B+2 - B*V3: +1.42 [+0.78, +2.08] 26/6
+rule 'detected offset matters': True; rule 'not just generic TTA': True
+== 2026年 11月 23日 星期一 14:51:15 CST EXP20_TTA_DONE
+== 2026年 11月 23日 星期一 14:51:15 CST P train s2025 r0
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025       0s] train rx [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  test rx [0, 1, 2, 3, 4, 5, 6, 7]
+  train (32527, 2, 256) val (13941, 2, 256)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:  40%|███▉      | 188/473 [00:00<00:00, 1845.98it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 2407.34it/s]
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025       4s] model Qwen3_5TextModel H=1024 emb_rms=0.0197 params 498.2 M, trainable 498.16 M, LoRA modules 0, layers 24, torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025     148s] ep 1 train 1.6695 / 40.00%  val 1.0809 / 61.65%  lr 1.00e-04  143s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025     266s] ep 2 train 0.6016 / 79.53%  val 0.5268 / 82.39%  lr 1.00e-04  118s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025     385s] ep 3 train 0.3243 / 89.13%  val 0.3339 / 89.04%  lr 1.00e-04  118s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025     501s] ep 4 train 0.2498 / 91.87%  val 0.2268 / 92.74%  lr 1.00e-04  116s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025     623s] ep 5 train 0.2062 / 93.30%  val 0.2455 / 92.19%  lr 1.00e-04  122s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025     739s] ep 6 train 0.1655 / 94.47%  val 0.2178 / 93.09%  lr 1.00e-04  115s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025     856s] ep 7 train 0.1391 / 95.35%  val 0.1982 / 93.74%  lr 1.00e-04  117s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025     978s] ep 8 train 0.1251 / 95.91%  val 0.2192 / 93.49%  lr 1.00e-04  122s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1093s] ep 9 train 0.1120 / 96.22%  val 0.2443 / 93.15%  lr 1.00e-04  115s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1217s] ep 10 train 0.1029 / 96.61%  val 0.2082 / 94.18%  lr 1.00e-04  124s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1317s] ep 11 train 0.0952 / 96.82%  val 0.2532 / 93.24%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1418s] ep 12 train 0.0890 / 96.98%  val 0.2491 / 93.68%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1518s] ep 13 train 0.0825 / 97.15%  val 0.2749 / 93.90%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1619s] ep 14 train 0.0570 / 98.03%  val 0.2314 / 94.79%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1720s] ep 15 train 0.0442 / 98.36%  val 0.2555 / 94.87%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1820s] ep 16 train 0.0410 / 98.43%  val 0.2724 / 94.84%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1921s] ep 17 train 0.0389 / 98.56%  val 0.2942 / 94.81%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1921s] stop at epoch 17 (early stopping), best val loss 0.1982
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1922s] saved best (epoch 7) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_pilot/weights/qwen_Qwen3.5-0.8B_pretrained_r0_s2025.pt
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    1980s] eval seen_same 93.74 seen_d34 87.66 CR 78.74 CRD 73.23
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    2506s] probes CR clean 78.7 noise_0.05 74.3 noise_0.1 68.5 noise_0.2 56.4 noise_0.4 39.1
+[qwen_run Qwen3.5-0.8B_pretrained_r0_s2025    2506s] DONE
+== 2026年 11月 23日 星期一 15:33:03 CST P fresh s2025 r0
+[fresh_ext r0      0s] val (13941, 2, 256); test rx [0, 1, 2, 3, 4, 5, 6, 7]
+[fresh_ext r0      1s] sets seen_same 13941, seen_d34 46975, CR 15800, CRD 15800, CRf 15800, CRDf 15800
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4761.75it/s]
+[fresh_ext r0      5s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_pilot/weights/qwen_Qwen3.5-0.8B_pretrained_r0_s2025.pt (epoch 7)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[fresh_ext r0     27s] no teacher file: check 1 skipped (val acc 93.74); check 2 below
+[fresh_ext r0     27s] check seen_same: acc 93.7379 (json 93.7379)
+[fresh_ext r0     56s] check seen_d34: acc 87.6594 (json 87.6594)
+[fresh_ext r0     66s] check CR: acc 78.7405 (json 78.7405)
+[fresh_ext r0     76s] check CRD: acc 73.2278 (json 73.2278)
+[fresh_ext r0     86s] CRf: n 15800 acc 77.72
+[fresh_ext r0     96s] CRDf: n 15800 acc 72.54
+[fresh_ext r0     97s] -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/p_s2025/fresh_p_r0.npz
+[fresh_ext r0     97s] DONE
+== 2026年 11月 23日 星期一 15:34:41 CST P train s2025 r1
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  test rx [8, 9, 10, 11, 12, 13, 14, 15]
+  train (32527, 2, 256) val (13941, 2, 256)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4984.69it/s]
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025       3s] model Qwen3_5TextModel H=1024 emb_rms=0.0197 params 498.2 M, trainable 498.16 M, LoRA modules 0, layers 24, torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     124s] ep 1 train 1.4875 / 45.77%  val 0.9689 / 67.52%  lr 1.00e-04  121s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     225s] ep 2 train 0.4675 / 83.93%  val 0.3237 / 89.57%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     325s] ep 3 train 0.2255 / 92.55%  val 0.2086 / 93.11%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     425s] ep 4 train 0.1472 / 95.36%  val 0.1831 / 94.88%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     524s] ep 5 train 0.1089 / 96.50%  val 0.1602 / 95.65%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     624s] ep 6 train 0.0851 / 97.35%  val 0.1318 / 96.18%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     724s] ep 7 train 0.0682 / 97.85%  val 0.1785 / 95.50%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     824s] ep 8 train 0.0562 / 98.22%  val 0.1506 / 96.43%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025     923s] ep 9 train 0.0455 / 98.58%  val 0.1421 / 96.94%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1023s] ep 10 train 0.0389 / 98.79%  val 0.1424 / 96.73%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1123s] ep 11 train 0.0350 / 98.91%  val 0.1389 / 96.82%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1223s] ep 12 train 0.0322 / 99.07%  val 0.1811 / 95.75%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1323s] ep 13 train 0.0079 / 99.75%  val 0.1140 / 97.86%  lr 1.00e-05  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1422s] ep 14 train 0.0029 / 99.90%  val 0.1162 / 97.78%  lr 1.00e-05  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1522s] ep 15 train 0.0026 / 99.90%  val 0.1174 / 97.83%  lr 1.00e-05  99s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1621s] ep 16 train 0.0025 / 99.90%  val 0.1221 / 97.78%  lr 1.00e-05  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1721s] ep 17 train 0.0025 / 99.90%  val 0.1245 / 97.76%  lr 1.00e-05  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1820s] ep 18 train 0.0021 / 99.92%  val 0.1274 / 97.75%  lr 1.00e-05  99s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    1920s] ep 19 train 0.0021 / 99.91%  val 0.1306 / 97.76%  lr 1.00e-05  99s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2019s] ep 20 train 0.0017 / 99.93%  val 0.1296 / 97.78%  lr 1.00e-06  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2119s] ep 21 train 0.0014 / 99.94%  val 0.1302 / 97.78%  lr 1.00e-06  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2218s] ep 22 train 0.0012 / 99.95%  val 0.1314 / 97.79%  lr 1.00e-06  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2318s] ep 23 train 0.0011 / 99.97%  val 0.1327 / 97.80%  lr 1.00e-06  99s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2318s] stop at epoch 23 (early stopping), best val loss 0.1140
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2319s] saved best (epoch 13) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_pilot/weights/qwen_Qwen3.5-0.8B_pretrained_r1_s2025.pt
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2376s] eval seen_same 97.86 seen_d34 90.19 CR 80.49 CRD 81.18
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2897s] probes CR clean 80.5 noise_0.05 75.6 noise_0.1 70.1 noise_0.2 59.4 noise_0.4 43.6
+[qwen_run Qwen3.5-0.8B_pretrained_r1_s2025    2897s] DONE
+== 2026年 11月 23日 星期一 16:23:00 CST P fresh s2025 r1
+[fresh_ext r1      0s] val (13941, 2, 256); test rx [8, 9, 10, 11, 12, 13, 14, 15]
+[fresh_ext r1      1s] sets seen_same 13941, seen_d34 46975, CR 15800, CRD 15800, CRf 15726, CRDf 15730
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5037.43it/s]
+[fresh_ext r1      5s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_pilot/weights/qwen_Qwen3.5-0.8B_pretrained_r1_s2025.pt (epoch 13)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[fresh_ext r1     26s] no teacher file: check 1 skipped (val acc 97.86); check 2 below
+[fresh_ext r1     26s] check seen_same: acc 97.8624 (json 97.8624)
+[fresh_ext r1     56s] check seen_d34: acc 90.1884 (json 90.1863)
+[fresh_ext r1     66s] check CR: acc 80.5127 (json 80.4937)
+[fresh_ext r1     76s] check CRD: acc 81.1835 (json 81.1835)
+[fresh_ext r1     86s] CRf: n 15726 acc 80.99
+[fresh_ext r1     96s] CRDf: n 15730 acc 81.28
+[fresh_ext r1     97s] -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/p_s2025/fresh_p_r1.npz
+[fresh_ext r1     97s] DONE
+== 2026年 11月 23日 星期一 16:24:38 CST P train s2025 r2
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 24, 25, 26, 27, 28, 29, 30, 31]
+  test rx [16, 17, 18, 19, 20, 21, 22, 23]
+  train (32667, 2, 256) val (14001, 2, 256)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5292.32it/s]
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025       3s] model Qwen3_5TextModel H=1024 emb_rms=0.0197 params 498.2 M, trainable 498.16 M, LoRA modules 0, layers 24, torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     124s] ep 1 train 1.6465 / 41.09%  val 0.9679 / 63.75%  lr 1.00e-04  120s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     224s] ep 2 train 0.6712 / 76.63%  val 0.4331 / 86.07%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     324s] ep 3 train 0.3679 / 87.80%  val 0.3865 / 87.84%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     424s] ep 4 train 0.2495 / 91.84%  val 0.2570 / 91.46%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     524s] ep 5 train 0.1904 / 93.70%  val 0.2139 / 93.40%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     624s] ep 6 train 0.1531 / 94.87%  val 0.2312 / 93.09%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     724s] ep 7 train 0.1354 / 95.45%  val 0.2088 / 93.96%  lr 1.00e-04  100s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     824s] ep 8 train 0.1236 / 95.93%  val 0.2105 / 93.86%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025     924s] ep 9 train 0.1068 / 96.50%  val 0.2412 / 93.86%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1024s] ep 10 train 0.0983 / 96.67%  val 0.2269 / 93.94%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1124s] ep 11 train 0.0882 / 97.03%  val 0.2338 / 94.11%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1224s] ep 12 train 0.0832 / 97.16%  val 0.2542 / 94.29%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1324s] ep 13 train 0.0825 / 97.17%  val 0.2702 / 93.75%  lr 1.00e-04  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1424s] ep 14 train 0.0526 / 98.14%  val 0.2206 / 95.14%  lr 1.00e-05  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1524s] ep 15 train 0.0410 / 98.50%  val 0.2333 / 95.17%  lr 1.00e-05  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1624s] ep 16 train 0.0378 / 98.64%  val 0.2530 / 95.17%  lr 1.00e-05  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1724s] ep 17 train 0.0362 / 98.67%  val 0.2681 / 95.08%  lr 1.00e-05  100s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1724s] stop at epoch 17 (early stopping), best val loss 0.2088
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1725s] saved best (epoch 7) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_pilot/weights/qwen_Qwen3.5-0.8B_pretrained_r2_s2025.pt
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    1782s] eval seen_same 93.96 seen_d34 84.85 CR 83.62 CRD 80.86
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    2301s] probes CR clean 83.6 noise_0.05 77.7 noise_0.1 70.8 noise_0.2 58.1 noise_0.4 41.3
+[qwen_run Qwen3.5-0.8B_pretrained_r2_s2025    2301s] DONE
+== 2026年 11月 23日 星期一 17:03:00 CST P fresh s2025 r2
+[fresh_ext r2      0s] val (14001, 2, 256); test rx [16, 17, 18, 19, 20, 21, 22, 23]
+[fresh_ext r2      1s] sets seen_same 14001, seen_d34 46975, CR 15600, CRD 15800, CRf 15600, CRDf 15767
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5113.44it/s]
+[fresh_ext r2      5s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_pilot/weights/qwen_Qwen3.5-0.8B_pretrained_r2_s2025.pt (epoch 7)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[fresh_ext r2     24s] no teacher file: check 1 skipped (val acc 93.96); check 2 below
+[fresh_ext r2     24s] check seen_same: acc 93.9576 (json 93.9576)
+[fresh_ext r2     56s] check seen_d34: acc 84.8494 (json 84.8494)
+[fresh_ext r2     66s] check CR: acc 83.6218 (json 83.6218)
+[fresh_ext r2     76s] check CRD: acc 80.8608 (json 80.8608)
+[fresh_ext r2     86s] CRf: n 15600 acc 83.74
+[fresh_ext r2     96s] CRDf: n 15767 acc 80.81
+[fresh_ext r2     97s] -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/p_s2025/fresh_p_r2.npz
+[fresh_ext r2     97s] DONE
+== 2026年 11月 23日 星期一 17:04:38 CST P train s2025 r3
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025       0s] train rx [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  test rx [24, 25, 26, 27, 28, 29, 30, 31]
+  train (33040, 2, 256) val (14160, 2, 256)
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 4958.57it/s]
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025       3s] model Qwen3_5TextModel H=1024 emb_rms=0.0197 params 498.2 M, trainable 498.16 M, LoRA modules 0, layers 24, torch 2.6.0+cu124
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     125s] ep 1 train 1.5148 / 46.33%  val 0.8971 / 68.04%  lr 1.00e-04  122s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     227s] ep 2 train 0.5341 / 81.92%  val 0.3706 / 87.92%  lr 1.00e-04  101s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     328s] ep 3 train 0.2961 / 90.16%  val 0.3172 / 89.43%  lr 1.00e-04  101s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     430s] ep 4 train 0.2117 / 93.22%  val 0.2040 / 93.20%  lr 1.00e-04  101s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     531s] ep 5 train 0.1700 / 94.33%  val 0.2067 / 93.47%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     632s] ep 6 train 0.1477 / 95.06%  val 0.1729 / 94.51%  lr 1.00e-04  101s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     734s] ep 7 train 0.1241 / 95.84%  val 0.2305 / 93.34%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     835s] ep 8 train 0.1143 / 96.18%  val 0.1816 / 94.44%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025     936s] ep 9 train 0.1053 / 96.48%  val 0.1824 / 94.58%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1037s] ep 10 train 0.0989 / 96.63%  val 0.1823 / 94.94%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1139s] ep 11 train 0.0910 / 96.77%  val 0.1888 / 95.13%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1240s] ep 12 train 0.0858 / 97.13%  val 0.1826 / 94.87%  lr 1.00e-04  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1341s] ep 13 train 0.0542 / 98.08%  val 0.1703 / 95.82%  lr 1.00e-05  101s  mem 9.3 GB  * best
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1443s] ep 14 train 0.0427 / 98.42%  val 0.1906 / 95.75%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1544s] ep 15 train 0.0393 / 98.53%  val 0.2116 / 95.71%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1645s] ep 16 train 0.0375 / 98.60%  val 0.2245 / 95.55%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1747s] ep 17 train 0.0361 / 98.66%  val 0.2333 / 95.73%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1848s] ep 18 train 0.0350 / 98.66%  val 0.2300 / 95.65%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    1949s] ep 19 train 0.0336 / 98.70%  val 0.2450 / 95.61%  lr 1.00e-05  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2051s] ep 20 train 0.0284 / 98.98%  val 0.2524 / 95.64%  lr 1.00e-06  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2152s] ep 21 train 0.0242 / 99.11%  val 0.2631 / 95.62%  lr 1.00e-06  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2253s] ep 22 train 0.0209 / 99.27%  val 0.2757 / 95.58%  lr 1.00e-06  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2354s] ep 23 train 0.0181 / 99.37%  val 0.2876 / 95.59%  lr 1.00e-06  101s  mem 9.3 GB
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2354s] stop at epoch 23 (early stopping), best val loss 0.1703
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2355s] saved best (epoch 13) to /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_pilot/weights/qwen_Qwen3.5-0.8B_pretrained_r3_s2025.pt
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2413s] eval seen_same 95.82 seen_d34 88.04 CR 84.48 CRD 77.13
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2925s] probes CR clean 84.5 noise_0.05 79.3 noise_0.1 72.8 noise_0.2 60.7 noise_0.4 41.8
+[qwen_run Qwen3.5-0.8B_pretrained_r3_s2025    2925s] DONE
+== 2026年 11月 23日 星期一 17:53:25 CST P fresh s2025 r3
+[fresh_ext r3      0s] val (14160, 2, 256); test rx [24, 25, 26, 27, 28, 29, 30, 31]
+[fresh_ext r3      1s] sets seen_same 14160, seen_d34 47400, CR 15068, CRD 15375, CRf 15000, CRDf 15200
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 5276.46it/s]
+[fresh_ext r3      5s] loaded /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/qwen_pilot/weights/qwen_Qwen3.5-0.8B_pretrained_r3_s2025.pt (epoch 13)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[fresh_ext r3     26s] no teacher file: check 1 skipped (val acc 95.82); check 2 below
+[fresh_ext r3     26s] check seen_same: acc 95.8192 (json 95.8192)
+[fresh_ext r3     56s] check seen_d34: acc 88.0422 (json 88.0380)
+[fresh_ext r3     66s] check CR: acc 84.4969 (json 84.4837)
+[fresh_ext r3     76s] check CRD: acc 77.1252 (json 77.1252)
+[fresh_ext r3     86s] CRf: n 15000 acc 85.57
+[fresh_ext r3     95s] CRDf: n 15200 acc 77.16
+[fresh_ext r3     96s] -> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/p_s2025/fresh_p_r3.npz
+[fresh_ext r3     96s] DONE
+== exp 19 ManyRx seed 2025: 4-fold mean accuracy (folds [0, 1, 2, 3]); readings: X = plain, +2 = read twice (shifted), +3 = x P on flagged, +2+3 = FSR
+  CR    B: 91.91 / 92.65 / 92.46 / 92.98  fan: 90.30 / 91.09 / 91.18 / 91.63  ibrff: 90.04 / 90.74 / 90.96 / 91.26  wavemlp: 90.75 / 90.88 / 91.41 / 91.32  asknet: 91.07 / 91.96 / 91.94 / 92.49
+  CRD   B: 89.64 / 90.49 / 90.30 / 90.93  fan: 89.03 / 89.70 / 89.81 / 90.20  ibrff: 88.72 / 89.65 / 89.56 / 90.11  wavemlp: 88.44 / 88.60 / 88.93 / 88.89  asknet: 88.90 / 89.79 / 89.91 / 90.42
+  CRf   B: 92.11 / 92.84 / 92.77 / 93.22  fan: 90.79 / 91.56 / 91.75 / 92.18  ibrff: 90.49 / 91.16 / 91.44 / 91.73  wavemlp: 91.32 / 91.46 / 92.01 / 91.92  asknet: 91.42 / 92.34 / 92.42 / 92.96
+  CRDf  B: 89.78 / 90.56 / 90.38 / 90.96  fan: 89.01 / 89.70 / 89.76 / 90.18  ibrff: 88.46 / 89.50 / 89.32 / 90.02  wavemlp: 88.35 / 88.51 / 88.86 / 88.82  asknet: 89.08 / 89.97 / 90.04 / 90.62
+== gain of each reading over the same model's plain reading (pooled over receivers, 95 % CI, rx better/worse)
+  CR    B        X+2: +0.73 [+0.54, +0.93] 29/3  X+3: +0.54 [+0.32, +0.78] 27/3  X+2+3: +1.06 [+0.77, +1.36] 29/3
+  CR    fan      X+2: +0.79 [+0.19, +1.29] 27/5  X+3: +0.88 [+0.51, +1.28] 28/1  X+2+3: +1.32 [+0.66, +1.94] 28/4
+  CR    ibrff    X+2: +0.69 [+0.01, +1.28] 23/9  X+3: +0.91 [+0.47, +1.39] 27/4  X+2+3: +1.20 [+0.37, +1.96] 25/7
+  CR    wavemlp  X+2: +0.13 [-0.37, +0.55] 23/7  X+3: +0.65 [+0.33, +1.04] 26/4  X+2+3: +0.56 [-0.04, +1.13] 25/6
+  CR    asknet   X+2: +0.88 [+0.62, +1.16] 28/4  X+3: +0.85 [+0.51, +1.27] 29/1  X+2+3: +1.41 [+0.99, +1.89] 30/1
+  CRD   B        X+2: +0.85 [+0.54, +1.19] 30/2  X+3: +0.66 [+0.37, +0.97] 30/2  X+2+3: +1.28 [+0.87, +1.73] 30/2
+  CRD   fan      X+2: +0.67 [+0.07, +1.22] 24/8  X+3: +0.78 [+0.35, +1.22] 27/4  X+2+3: +1.16 [+0.43, +1.86] 24/8
+  CRD   ibrff    X+2: +0.92 [+0.21, +1.71] 22/10  X+3: +0.83 [+0.40, +1.29] 27/4  X+2+3: +1.38 [+0.51, +2.33] 24/7
+  CRD   wavemlp  X+2: +0.15 [-0.25, +0.53] 21/11  X+3: +0.49 [+0.17, +0.79] 25/4  X+2+3: +0.44 [-0.04, +0.91] 23/9
+  CRD   asknet   X+2: +0.89 [+0.55, +1.29] 27/5  X+3: +1.01 [+0.61, +1.45] 30/2  X+2+3: +1.52 [+1.00, +2.08] 27/4
+  CRf   B        X+2: +0.73 [+0.54, +0.92] 31/1  X+3: +0.66 [+0.41, +0.94] 28/0  X+2+3: +1.10 [+0.80, +1.42] 31/1
+  CRf   fan      X+2: +0.76 [+0.15, +1.29] 25/6  X+3: +0.95 [+0.55, +1.40] 26/1  X+2+3: +1.38 [+0.64, +2.08] 26/5
+  CRf   ibrff    X+2: +0.66 [-0.06, +1.26] 25/7  X+3: +0.94 [+0.53, +1.39] 27/2  X+2+3: +1.23 [+0.40, +1.96] 27/4
+  CRf   wavemlp  X+2: +0.14 [-0.31, +0.52] 24/7  X+3: +0.68 [+0.32, +1.08] 26/1  X+2+3: +0.59 [-0.00, +1.18] 25/6
+  CRf   asknet   X+2: +0.92 [+0.64, +1.21] 30/2  X+3: +0.99 [+0.61, +1.43] 29/3  X+2+3: +1.53 [+1.08, +2.03] 31/1
+  CRDf  B        X+2: +0.78 [+0.49, +1.09] 29/2  X+3: +0.59 [+0.33, +0.86] 27/1  X+2+3: +1.17 [+0.81, +1.54] 29/3
+  CRDf  fan      X+2: +0.69 [+0.12, +1.21] 28/4  X+3: +0.75 [+0.37, +1.11] 29/3  X+2+3: +1.17 [+0.48, +1.79] 27/5
+  CRDf  ibrff    X+2: +1.03 [+0.33, +1.86] 26/6  X+3: +0.86 [+0.42, +1.27] 29/3  X+2+3: +1.56 [+0.70, +2.54] 25/7
+  CRDf  wavemlp  X+2: +0.16 [-0.27, +0.55] 21/9  X+3: +0.51 [+0.17, +0.82] 23/6  X+2+3: +0.46 [-0.03, +0.93] 24/6
+  CRDf  asknet   X+2: +0.88 [+0.55, +1.26] 29/3  X+3: +0.95 [+0.59, +1.34] 28/2  X+2+3: +1.52 [+1.03, +2.05] 29/3
+== B minus each baseline, same reading on both sides
+  CR    B - fan      X: +1.62 [+0.92, +2.38] 27/5  X+2: +1.57 [+0.74, +2.48] 24/8  X+3: +1.28 [+0.67, +1.98] 27/5  X+2+3: +1.36 [+0.60, +2.24] 25/7
+  CR    B - ibrff    X: +1.88 [+1.08, +2.72] 25/7  X+2: +1.92 [+0.84, +3.18] 23/9  X+3: +1.51 [+0.84, +2.26] 25/7  X+2+3: +1.73 [+0.70, +2.96] 24/8
+  CR    B - wavemlp  X: +1.17 [+0.22, +2.17] 20/11  X+2: +1.77 [+0.63, +2.97] 21/11  X+3: +1.06 [+0.18, +2.00] 21/11  X+2+3: +1.67 [+0.59, +2.84] 21/11
+  CR    B - asknet   X: +0.83 [+0.19, +1.48] 20/11  X+2: +0.68 [+0.04, +1.35] 22/10  X+3: +0.52 [-0.02, +1.04] 21/11  X+2+3: +0.48 [-0.08, +1.05] 20/10
+  CRD   B - fan      X: +0.61 [-0.53, +1.74] 20/11  X+2: +0.79 [-0.52, +2.01] 25/7  X+3: +0.49 [-0.60, +1.58] 17/15  X+2+3: +0.73 [-0.48, +1.91] 23/9
+  CRD   B - ibrff    X: +0.92 [-0.06, +1.97] 19/13  X+2: +0.84 [-0.13, +1.76] 24/7  X+3: +0.74 [-0.15, +1.70] 19/13  X+2+3: +0.82 [-0.06, +1.67] 22/9
+  CRD   B - wavemlp  X: +1.20 [+0.45, +2.01] 22/10  X+2: +1.90 [+1.08, +2.73] 27/5  X+3: +1.37 [+0.59, +2.22] 20/11  X+2+3: +2.05 [+1.20, +2.91] 26/6
+  CRD   B - asknet   X: +0.74 [-0.26, +1.67] 19/12  X+2: +0.70 [-0.30, +1.59] 18/14  X+3: +0.39 [-0.64, +1.34] 15/17  X+2+3: +0.51 [-0.54, +1.45] 18/13
+  CRf   B - fan      X: +1.33 [+0.59, +2.12] 23/7  X+2: +1.30 [+0.50, +2.19] 23/9  X+3: +1.03 [+0.35, +1.83] 21/8  X+2+3: +1.05 [+0.29, +1.95] 21/10
+  CRf   B - ibrff    X: +1.63 [+0.77, +2.50] 21/10  X+2: +1.70 [+0.59, +2.99] 21/11  X+3: +1.35 [+0.54, +2.20] 21/10  X+2+3: +1.50 [+0.45, +2.75] 22/10
+  CRf   B - wavemlp  X: +0.80 [-0.17, +1.83] 19/12  X+2: +1.39 [+0.29, +2.55] 23/8  X+3: +0.77 [-0.14, +1.75] 18/13  X+2+3: +1.31 [+0.26, +2.44] 21/9
+  CRf   B - asknet   X: +0.68 [-0.01, +1.37] 18/14  X+2: +0.49 [-0.20, +1.21] 20/12  X+3: +0.35 [-0.27, +0.98] 20/12  X+2+3: +0.25 [-0.38, +0.91] 17/14
+  CRDf  B - fan      X: +0.78 [-0.33, +1.86] 20/11  X+2: +0.86 [-0.40, +2.04] 25/7  X+3: +0.62 [-0.46, +1.68] 19/13  X+2+3: +0.78 [-0.42, +1.92] 23/8
+  CRDf  B - ibrff    X: +1.32 [+0.30, +2.44] 20/12  X+2: +1.07 [+0.09, +2.03] 24/8  X+3: +1.05 [+0.09, +2.10] 19/13  X+2+3: +0.94 [+0.03, +1.83] 23/9
+  CRDf  B - wavemlp  X: +1.44 [+0.73, +2.18] 24/6  X+2: +2.05 [+1.26, +2.85] 28/4  X+3: +1.52 [+0.77, +2.31] 24/6  X+2+3: +2.15 [+1.34, +2.97] 28/4
+  CRDf  B - asknet   X: +0.69 [-0.22, +1.56] 20/12  X+2: +0.59 [-0.33, +1.42] 19/12  X+3: +0.34 [-0.64, +1.22] 18/14  X+2+3: +0.35 [-0.64, +1.22] 17/15
+-> /media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/fair/reports/manyrx_s2025.json
+seeds: ['manyrx_s2023', 'manyrx_s2024', 'manyrx_s2025']
+model | reading | set : mean over seeds (s.d., n seeds) [per seed]
+  B|X+2+3|CR                    92.64 (0.30, n=3)  [92.54 92.40 92.98]
+  B|X+2+3|CRD                   90.97 (0.04, n=3)  [90.98 91.00 90.93]
+  B|X+2+3|CRDf                  91.01 (0.07, n=3)  [91.08 90.98 90.96]
+  B|X+2+3|CRf                   92.90 (0.28, n=3)  [92.75 92.72 93.22]
+  B|X+2|CR                      92.21 (0.39, n=3)  [91.98 91.99 92.65]
+  B|X+2|CRD                     90.48 (0.03, n=3)  [90.51 90.45 90.49]
+  B|X+2|CRDf                    90.51 (0.05, n=3)  [90.52 90.46 90.56]
+  B|X+2|CRf                     92.43 (0.36, n=3)  [92.21 92.25 92.84]
+  B|X+3|CR                      92.05 (0.36, n=3)  [91.89 91.80 92.46]
+  B|X+3|CRD                     90.31 (0.03, n=3)  [90.28 90.34 90.30]
+  B|X+3|CRDf                    90.37 (0.03, n=3)  [90.39 90.34 90.38]
+  B|X+3|CRf                     92.33 (0.38, n=3)  [92.11 92.12 92.77]
+  B|X|CR                        91.34 (0.49, n=3)  [91.04 91.08 91.91]
+  B|X|CRD                       89.58 (0.06, n=3)  [89.57 89.53 89.64]
+  B|X|CRDf                      89.64 (0.13, n=3)  [89.55 89.58 89.78]
+  B|X|CRf                       91.58 (0.46, n=3)  [91.27 91.37 92.11]
+  asknet|X+2+3|CR               92.55 (0.06, n=3)  [92.56 92.62 92.49]
+  asknet|X+2+3|CRD              90.09 (0.42, n=3)  [89.62 90.24 90.42]
+  asknet|X+2+3|CRDf             90.18 (0.49, n=3)  [89.64 90.27 90.62]
+  asknet|X+2+3|CRf              92.99 (0.03, n=3)  [92.98 93.02 92.96]
+  asknet|X+2|CR                 91.96 (0.07, n=3)  [91.89 92.04 91.96]
+  asknet|X+2|CRD                89.43 (0.47, n=3)  [88.90 89.60 89.79]
+  asknet|X+2|CRDf               89.50 (0.53, n=3)  [88.92 89.61 89.97]
+  asknet|X+2|CRf                92.35 (0.04, n=3)  [92.32 92.40 92.34]
+  asknet|X+3|CR                 92.10 (0.14, n=3)  [92.18 92.19 91.94]
+  asknet|X+3|CRD                89.74 (0.19, n=3)  [89.54 89.77 89.91]
+  asknet|X+3|CRDf               89.83 (0.25, n=3)  [89.54 89.89 90.04]
+  asknet|X+3|CRf                92.57 (0.13, n=3)  [92.68 92.60 92.42]
+  asknet|X|CR                   91.20 (0.12, n=3)  [91.23 91.31 91.07]
+  asknet|X|CRD                  88.76 (0.21, n=3)  [88.52 88.88 88.90]
+  asknet|X|CRDf                 88.88 (0.27, n=3)  [88.57 88.97 89.08]
+  asknet|X|CRf                  91.60 (0.17, n=3)  [91.73 91.66 91.42]
+  fan|X+2+3|CR                  90.57 (0.92, n=3)  [90.09 89.99 91.63]
+  fan|X+2+3|CRD                 88.53 (1.59, n=3)  [88.38 87.02 90.20]
+  fan|X+2+3|CRDf                88.56 (1.53, n=3)  [88.36 87.15 90.18]
+  fan|X+2+3|CRf                 91.00 (1.03, n=3)  [90.43 90.38 92.18]
+  fan|X+2|CR                    89.92 (1.02, n=3)  [89.39 89.28 91.09]
+  fan|X+2|CRD                   87.88 (1.69, n=3)  [87.56 86.36 89.70]
+  fan|X+2|CRDf                  87.96 (1.62, n=3)  [87.67 86.49 89.70]
+  fan|X+2|CRf                   90.31 (1.08, n=3)  [89.71 89.68 91.56]
+  fan|X+3|CR                    90.66 (0.49, n=3)  [90.22 90.58 91.18]
+  fan|X+3|CRD                   88.61 (1.19, n=3)  [88.58 87.44 89.81]
+  fan|X+3|CRDf                  88.60 (1.11, n=3)  [88.50 87.55 89.76]
+  fan|X+3|CRf                   91.10 (0.59, n=3)  [90.58 90.99 91.75]
+  fan|X|CR                      89.64 (0.60, n=3)  [89.12 89.50 90.30]
+  fan|X|CRD                     87.60 (1.33, n=3)  [87.35 86.41 89.03]
+  fan|X|CRDf                    87.65 (1.25, n=3)  [87.39 86.55 89.01]
+  fan|X|CRf                     90.07 (0.65, n=3)  [89.51 89.91 90.79]
+  ibrff|X+2+3|CR                90.48 (0.79, n=3)  [90.50 89.68 91.26]
+  ibrff|X+2+3|CRD               88.94 (1.05, n=3)  [88.07 88.63 90.11]
+  ibrff|X+2+3|CRDf              88.96 (0.97, n=3)  [88.11 88.76 90.02]
+  ibrff|X+2+3|CRf               90.90 (0.81, n=3)  [90.85 90.12 91.73]
+  ibrff|X+2|CR                  89.86 (0.87, n=3)  [89.85 89.00 90.74]
+  ibrff|X+2|CRD                 88.32 (1.17, n=3)  [87.42 87.91 89.65]
+  ibrff|X+2|CRDf                88.34 (1.06, n=3)  [87.40 88.11 89.50]
+  ibrff|X+2|CRf                 90.31 (0.81, n=3)  [90.24 89.55 91.16]
+  ibrff|X+3|CR                  90.73 (0.20, n=3)  [90.68 90.57 90.96]
+  ibrff|X+3|CRD                 88.90 (0.58, n=3)  [88.67 88.48 89.56]
+  ibrff|X+3|CRDf                88.83 (0.45, n=3)  [88.70 88.46 89.32]
+  ibrff|X+3|CRf                 91.18 (0.22, n=3)  [91.08 91.03 91.44]
+  ibrff|X|CR                    89.72 (0.29, n=3)  [89.60 89.50 90.04]
+  ibrff|X|CRD                   87.89 (0.72, n=3)  [87.54 87.41 88.72]
+  ibrff|X|CRDf                  87.84 (0.54, n=3)  [87.53 87.51 88.46]
+  ibrff|X|CRf                   90.22 (0.23, n=3)  [90.09 90.09 90.49]
+  wavemlp|X+2+3|CR              91.64 (0.29, n=3)  [91.71 91.88 91.32]
+  wavemlp|X+2+3|CRD             88.89 (0.29, n=3)  [89.19 88.60 88.89]
+  wavemlp|X+2+3|CRDf            88.95 (0.22, n=3)  [89.20 88.83 88.82]
+  wavemlp|X+2+3|CRf             92.09 (0.15, n=3)  [92.12 92.22 91.92]
+  wavemlp|X+2|CR                91.20 (0.28, n=3)  [91.27 91.44 90.88]
+  wavemlp|X+2|CRD               88.41 (0.35, n=3)  [88.63 88.00 88.60]
+  wavemlp|X+2|CRDf              88.47 (0.23, n=3)  [88.68 88.23 88.51]
+  wavemlp|X+2|CRf               91.65 (0.19, n=3)  [91.65 91.84 91.46]
+  wavemlp|X+3|CR                91.47 (0.21, n=3)  [91.70 91.30 91.41]
+  wavemlp|X+3|CRD               88.83 (0.58, n=3)  [89.36 88.21 88.93]
+  wavemlp|X+3|CRDf              88.85 (0.51, n=3)  [89.35 88.33 88.86]
+  wavemlp|X+3|CRf               91.93 (0.19, n=3)  [92.07 91.72 92.01]
+  wavemlp|X|CR                  90.79 (0.21, n=3)  [91.02 90.61 90.75]
+  wavemlp|X|CRD                 88.14 (0.67, n=3)  [88.62 87.37 88.44]
+  wavemlp|X|CRDf                88.15 (0.61, n=3)  [88.64 87.46 88.35]
+  wavemlp|X|CRf                 91.26 (0.16, n=3)  [91.39 91.08 91.32]
+B minus each baseline, same reading: per-seed pooled gain (95 % CI over receivers)
+  CRDf|B X+2+3 - asknet X              s2023: +2.50 [+1.58, +3.41]  s2024: +2.01 [+0.81, +3.13]  s2025: +1.87 [+0.89, +2.77]
+  CRDf|B X+2+3 - asknet X+2+3          s2023: +1.45 [+0.60, +2.31]  s2024: +0.72 [-0.48, +1.95]  s2025: +0.35 [-0.64, +1.22]
+  CRDf|B X+2+3 - fan X                 s2023: +3.69 [+2.44, +4.90]  s2024: +4.41 [+2.94, +5.84]  s2025: +1.95 [+0.72, +3.08]
+  CRDf|B X+2+3 - fan X+2+3             s2023: +2.73 [+1.39, +4.09]  s2024: +3.83 [+2.52, +5.06]  s2025: +0.78 [-0.42, +1.92]
+  CRDf|B X+2+3 - ibrff X               s2023: +3.55 [+2.29, +4.73]  s2024: +3.45 [+1.95, +4.91]  s2025: +2.50 [+1.30, +3.78]
+  CRDf|B X+2+3 - ibrff X+2+3           s2023: +2.99 [+1.58, +4.43]  s2024: +2.21 [+0.89, +3.47]  s2025: +0.94 [+0.03, +1.83]
+  CRDf|B X+2+3 - wavemlp X             s2023: +2.46 [+1.58, +3.32]  s2024: +3.51 [+2.17, +4.93]  s2025: +2.61 [+1.84, +3.38]
+  CRDf|B X+2+3 - wavemlp X+2+3         s2023: +1.90 [+0.87, +2.97]  s2024: +2.15 [+0.87, +3.59]  s2025: +2.15 [+1.34, +2.97]
+  CRD|B X+2+3 - asknet X               s2023: +2.45 [+1.58, +3.30]  s2024: +2.12 [+0.88, +3.32]  s2025: +2.02 [+0.98, +2.99]
+  CRD|B X+2+3 - asknet X+2+3           s2023: +1.37 [+0.50, +2.26]  s2024: +0.76 [-0.49, +2.06]  s2025: +0.51 [-0.54, +1.45]
+  CRD|B X+2+3 - fan X                  s2023: +3.62 [+2.37, +4.81]  s2024: +4.57 [+3.09, +6.03]  s2025: +1.90 [+0.60, +3.09]
+  CRD|B X+2+3 - fan X+2+3              s2023: +2.61 [+1.28, +3.96]  s2024: +3.98 [+2.60, +5.27]  s2025: +0.73 [-0.48, +1.91]
+  CRD|B X+2+3 - ibrff X                s2023: +3.43 [+2.20, +4.60]  s2024: +3.58 [+2.04, +5.06]  s2025: +2.20 [+1.02, +3.44]
+  CRD|B X+2+3 - ibrff X+2+3            s2023: +2.91 [+1.59, +4.29]  s2024: +2.36 [+0.98, +3.68]  s2025: +0.82 [-0.06, +1.67]
+  CRD|B X+2+3 - wavemlp X              s2023: +2.37 [+1.47, +3.24]  s2024: +3.61 [+2.18, +5.07]  s2025: +2.49 [+1.69, +3.31]
+  CRD|B X+2+3 - wavemlp X+2+3          s2023: +1.81 [+0.75, +2.90]  s2024: +2.40 [+1.02, +3.84]  s2025: +2.05 [+1.20, +2.91]
+  CRf|B X+2+3 - asknet X               s2023: +0.99 [-0.13, +1.93]  s2024: +1.04 [+0.14, +1.84]  s2025: +1.78 [+0.97, +2.60]
+  CRf|B X+2+3 - asknet X+2+3           s2023: -0.24 [-1.16, +0.57]  s2024: -0.29 [-1.16, +0.58]  s2025: +0.25 [-0.38, +0.91]
+  CRf|B X+2+3 - fan X                  s2023: +3.24 [+2.06, +4.31]  s2024: +2.78 [+1.62, +3.87]  s2025: +2.43 [+1.58, +3.30]
+  CRf|B X+2+3 - fan X+2+3              s2023: +2.32 [+1.15, +3.44]  s2024: +2.33 [+1.12, +3.57]  s2025: +1.05 [+0.29, +1.95]
+  CRf|B X+2+3 - ibrff X                s2023: +2.65 [+1.43, +3.69]  s2024: +2.61 [+1.54, +3.57]  s2025: +2.73 [+1.75, +3.71]
+  CRf|B X+2+3 - ibrff X+2+3            s2023: +1.90 [+0.67, +3.06]  s2024: +2.59 [+1.42, +3.75]  s2025: +1.50 [+0.45, +2.75]
+  CRf|B X+2+3 - wavemlp X              s2023: +1.35 [+0.35, +2.26]  s2024: +1.64 [+0.73, +2.48]  s2025: +1.90 [+0.85, +2.96]
+  CRf|B X+2+3 - wavemlp X+2+3          s2023: +0.63 [-0.36, +1.59]  s2024: +0.51 [-0.32, +1.37]  s2025: +1.31 [+0.26, +2.44]
+  CR|B X+2+3 - asknet X                s2023: +1.27 [+0.25, +2.23]  s2024: +1.08 [+0.19, +1.85]  s2025: +1.89 [+1.12, +2.67]
+  CR|B X+2+3 - asknet X+2+3            s2023: -0.03 [-0.91, +0.74]  s2024: -0.22 [-1.07, +0.64]  s2025: +0.48 [-0.08, +1.05]
+  CR|B X+2+3 - fan X                   s2023: +3.41 [+2.31, +4.39]  s2024: +2.87 [+1.69, +3.98]  s2025: +2.68 [+1.86, +3.53]
+  CR|B X+2+3 - fan X+2+3               s2023: +2.45 [+1.33, +3.52]  s2024: +2.40 [+1.16, +3.60]  s2025: +1.36 [+0.60, +2.24]
+  CR|B X+2+3 - ibrff X                 s2023: +2.92 [+1.76, +3.92]  s2024: +2.88 [+1.76, +3.88]  s2025: +2.93 [+2.01, +3.88]
+  CR|B X+2+3 - ibrff X+2+3             s2023: +2.04 [+0.83, +3.16]  s2024: +2.71 [+1.45, +3.94]  s2025: +1.73 [+0.70, +2.96]
+  CR|B X+2+3 - wavemlp X               s2023: +1.51 [+0.61, +2.39]  s2024: +1.79 [+0.85, +2.69]  s2025: +2.22 [+1.18, +3.29]
+  CR|B X+2+3 - wavemlp X+2+3           s2023: +0.83 [-0.13, +1.79]  s2024: +0.53 [-0.35, +1.42]  s2025: +1.67 [+0.59, +2.84]
+== 2026年 11月 23日 星期一 17:55:08 CST EXP20_ALL_DONE

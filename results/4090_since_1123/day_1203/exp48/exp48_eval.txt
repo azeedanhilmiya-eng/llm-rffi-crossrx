@@ -1,0 +1,36 @@
+datasets evaluated: ['ManyRx']
+=== ManyRx: accuracy (4 folds pooled), all | aligned / late / truncated / weak (STF found) / no L-STF
+   CR  NB      90.84 |  95.58   92.29   95.45   56.47   31.46 | receivers min 74.0 p10 81.0 median 92.9
+   CR  NB0     89.43 |  95.13   90.27   91.81   46.46   25.71 | receivers min 73.0 p10 79.0 median 91.1
+   CR  TB      90.63 |  96.38   87.63   93.68   43.37   34.81 | receivers min 70.0 p10 81.1 median 92.6
+   CR  bigB    91.04 |  96.30   91.51   93.97   50.85   31.89 | receivers min 71.5 p10 81.3 median 92.6
+   CR  ASKNet  91.26 |  96.83   88.97   95.36   53.95   30.91 | receivers min 73.0 p10 82.1 median 93.4
+   CRD NB      87.96 |  92.58   89.68   94.31   61.38   31.68 | receivers min 62.7 p10 79.7 median 89.1
+   CRD NB0     84.21 |  88.90   87.68   90.03   50.65   26.79 | receivers min 54.4 p10 73.5 median 85.8
+   CRD TB      88.11 |  93.82   85.81   93.85   38.78   35.17 | receivers min 58.1 p10 79.1 median 90.5
+   CRD bigB    89.60 |  94.96   89.33   94.68   53.25   33.71 | receivers min 66.2 p10 80.7 median 91.3
+   CRD ASKNet  88.55 |  93.62   88.26   95.00   52.60   33.76 | receivers min 64.4 p10 80.5 median 88.8
+   differences (bootstrap over 32 receivers)
+   NB0 - NB     all     CR -1.41 [-2.23, -0.50]  CRD -3.75 [-5.35, -2.23]
+   NB0 - NB     aligned CR -0.45 [-1.30, +0.58]  CRD -3.68 [-5.58, -1.79]
+   NB0 - NB     late    CR -2.02 [-4.24, -0.12]  CRD -2.00 [-5.05, +0.66]
+   TB  - bigB   all     CR -0.42 [-1.12, +0.27]  CRD -1.49 [-2.38, -0.63]
+   TB  - bigB   aligned CR +0.08 [-0.57, +0.78]  CRD -1.14 [-2.17, -0.18]
+   TB  - bigB   late    CR -3.88 [-7.19, -0.87]  CRD -3.52 [-6.49, -0.83]
+   TB  - NB0    all     CR +1.19 [+0.00, +2.43]  CRD +3.90 [+2.17, +5.69]
+   TB  - NB0    aligned CR +1.24 [+0.11, +2.49]  CRD +4.92 [+2.94, +6.94]
+   TB  - NB0    late    CR -2.65 [-6.56, +1.24]  CRD -1.88 [-5.49, +1.94]
+   TB  - NB     all     CR -0.22 [-1.34, +1.02]  CRD +0.15 [-1.07, +1.49]
+   TB  - NB     aligned CR +0.79 [-0.26, +2.02]  CRD +1.24 [-0.38, +2.91]
+   TB  - NB     late    CR -4.67 [-7.86, -1.43]  CRD -3.88 [-6.19, -1.46]
+   NB0 - ASKNet all     CR -1.82 [-2.76, -0.93]  CRD -4.34 [-6.00, -2.75]
+   NB0 - ASKNet aligned CR -1.70 [-2.70, -0.81]  CRD -4.72 [-6.83, -2.72]
+   NB0 - ASKNet late    CR +1.30 [-0.58, +3.26]  CRD -0.58 [-2.39, +0.86]
+   TB  - ASKNet all     CR -0.63 [-1.43, +0.20]  CRD -0.44 [-1.57, +0.65]
+   TB  - ASKNet aligned CR -0.46 [-1.39, +0.45]  CRD +0.20 [-1.24, +1.55]
+   TB  - ASKNet late    CR -1.34 [-4.23, +1.66]  CRD -2.46 [-5.37, +0.38]
+   training: NB0|r0 13/3 ep, 100394 par; NB0|r1 15/5 ep, 100394 par; NB0|r2 13/3 ep, 100394 par; NB0|r3 13/3 ep, 100394 par; TB|r0 20/10 ep, 204811 par; TB|r1 21/11 ep, 204811 par; TB|r2 19/9 ep, 204811 par; TB|r3 21/11 ep, 204811 par
+=== readings (registered, ManyRx)
+   P1  (augmentation cost on aligned windows): not supported
+   P2a (no need for 0.8B on cross-day: TB - big B CRD >= -0.5): not supported
+   P2b (B-style input + structure helps cross-day aligned windows: TB - NB0): holds

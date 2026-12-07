@@ -1,0 +1,97 @@
+
+===== ManySig  seeds [2023, 2024, 2025]  (accuracy, mean over 4 folds)
+  CR: s2023: clean 94.54 ours 94.80 ours_P0 94.44 B+2t 94.45 B 93.58 Q alone 61.40 FAN 92.94 IB-RFF 94.62 WaveMLP 94.65 ASKNet 94.43 | s2024: clean 95.10 ours 95.26 ours_P0 95.08 B+2t 95.03 B 94.35 Q alone 56.33 FAN 92.17 IB-RFF 93.95 WaveMLP 92.35 ASKNet 94.69 | s2025: clean 94.82 ours 94.99 ours_P0 94.78 B+2t 94.76 B 93.49 Q alone 59.60 FAN 87.24 IB-RFF 87.90 WaveMLP 93.27 ASKNet 93.84 | mean of 3: clean 94.82 ours 95.02 ours_P0 94.77 B+2t 94.75 B 93.81 Q alone 59.11 FAN 90.78 IB-RFF 92.16 WaveMLP 93.43 ASKNet 94.32
+  CR hard windows (snr0 < 10 dB): s2023: clean 53.7 ours 56.7 ours_P0 45.3 B+2t 48.0 Q alone 48.1 | s2024: clean 53.9 ours 51.4 ours_P0 46.4 B+2t 44.7 Q alone 43.9 | s2025: clean 57.0 ours 55.2 ours_P0 50.0 B+2t 49.6 Q alone 44.2
+    s2023 clean - FAN      +1.60 [-1.12, +4.04]  rx +9/-3 of 12  打平
+    s2023 clean - IB-RFF   -0.08 [-2.97, +2.47]  rx +8/-4 of 12  打平
+    s2023 clean - WaveMLP  -0.11 [-1.76, +1.44]  rx +6/-5 of 12  打平
+    s2023 clean - ASKNet   +0.11 [-1.74, +1.95]  rx +7/-5 of 12  打平
+    s2023 clean - ours     -0.26 [-0.60, +0.02]  rx +3/-6 of 12  打平
+    s2024 clean - FAN      +2.92 [+0.55, +5.38]  rx +11/-1 of 12  显著更好
+    s2024 clean - IB-RFF   +1.15 [-0.60, +3.00]  rx +9/-3 of 12  打平
+    s2024 clean - WaveMLP  +2.74 [+0.88, +4.71]  rx +10/-2 of 12  显著更好
+    s2024 clean - ASKNet   +0.41 [-0.45, +1.26]  rx +9/-3 of 12  打平
+    s2024 clean - ours     -0.16 [-0.67, +0.24]  rx +5/-4 of 12  打平
+    s2025 clean - FAN      +7.58 [+3.43, +12.67]  rx +11/-1 of 12  显著更好
+    s2025 clean - IB-RFF   +6.92 [+2.48, +11.99]  rx +10/-2 of 12  显著更好
+    s2025 clean - WaveMLP  +1.55 [-1.15, +4.10]  rx +9/-3 of 12  打平
+    s2025 clean - ASKNet   +0.98 [-0.95, +2.99]  rx +7/-5 of 12  打平
+    s2025 clean - ours     -0.17 [-0.45, +0.06]  rx +5/-6 of 12  打平
+    pooled 2023+2024+2025 clean - FAN      +4.03 [+1.82, +6.50]  rx +9/-3 of 12  显著更好
+    pooled 2023+2024+2025 clean - IB-RFF   +2.66 [+0.35, +5.13]  rx +8/-4 of 12  显著更好
+    pooled 2023+2024+2025 clean - WaveMLP  +1.39 [+0.03, +2.61]  rx +10/-2 of 12  显著更好
+    pooled 2023+2024+2025 clean - ASKNet   +0.50 [-0.69, +1.76]  rx +7/-4 of 12  打平
+    pooled 2023+2024+2025 clean - ours     -0.20 [-0.52, +0.07]  rx +4/-6 of 12  打平
+    s2023 ours - FAN      +1.85 [-0.88, +4.31]  rx +9/-3 of 12  打平
+    s2023 ours - IB-RFF   +0.18 [-2.73, +2.77]  rx +8/-4 of 12  打平
+    s2023 ours - WaveMLP  +0.15 [-1.37, +1.60]  rx +5/-6 of 12  打平
+    s2023 ours - ASKNet   +0.37 [-1.48, +2.20]  rx +7/-5 of 12  打平
+    s2023 ours - ours_P0  +0.36 [+0.11, +0.67]  rx +9/-1 of 12  显著更好
+    s2024 ours - FAN      +3.08 [+0.74, +5.43]  rx +10/-2 of 12  显著更好
+    s2024 ours - IB-RFF   +1.31 [-0.48, +3.07]  rx +9/-3 of 12  打平
+    s2024 ours - WaveMLP  +2.90 [+1.21, +4.78]  rx +11/-1 of 12  显著更好
+    s2024 ours - ASKNet   +0.57 [-0.44, +1.53]  rx +9/-3 of 12  打平
+    s2024 ours - ours_P0  +0.17 [-0.04, +0.52]  rx +5/-3 of 12  打平
+    s2025 ours - FAN      +7.76 [+3.47, +13.03]  rx +11/-1 of 12  显著更好
+    s2025 ours - IB-RFF   +7.10 [+2.53, +12.36]  rx +10/-1 of 12  显著更好
+    s2025 ours - WaveMLP  +1.72 [-0.90, +4.19]  rx +9/-3 of 12  打平
+    s2025 ours - ASKNet   +1.15 [-0.77, +3.11]  rx +8/-3 of 12  打平
+    s2025 ours - ours_P0  +0.21 [+0.01, +0.49]  rx +6/-1 of 12  显著更好
+    pooled 2023+2024+2025 ours - FAN      +4.23 [+1.93, +6.86]  rx +9/-3 of 12  显著更好
+    pooled 2023+2024+2025 ours - IB-RFF   +2.86 [+0.47, +5.47]  rx +8/-4 of 12  显著更好
+    pooled 2023+2024+2025 ours - WaveMLP  +1.59 [+0.34, +2.73]  rx +10/-2 of 12  显著更好
+    pooled 2023+2024+2025 ours - ASKNet   +0.70 [-0.54, +2.05]  rx +7/-4 of 12  打平
+    pooled 2023+2024+2025 ours - ours_P0  +0.25 [+0.04, +0.55]  rx +10/-1 of 12  显著更好
+  CRD: s2023: clean 92.40 ours 92.72 ours_P0 92.69 B+2t 92.79 B 92.12 Q alone 56.94 FAN 91.06 IB-RFF 94.06 WaveMLP 93.03 ASKNet 93.48 | s2024: clean 93.22 ours 93.58 ours_P0 93.52 B+2t 93.45 B 92.89 Q alone 53.80 FAN 91.05 IB-RFF 94.48 WaveMLP 90.22 ASKNet 93.49 | s2025: clean 93.58 ours 93.96 ours_P0 93.93 B+2t 93.99 B 92.74 Q alone 56.66 FAN 86.70 IB-RFF 86.72 WaveMLP 92.01 ASKNet 93.54 | mean of 3: clean 93.07 ours 93.42 ours_P0 93.38 B+2t 93.41 B 92.58 Q alone 55.80 FAN 89.60 IB-RFF 91.75 WaveMLP 91.75 ASKNet 93.50
+  CRD hard windows (snr0 < 10 dB): s2023: clean 50.7 ours 53.7 ours_P0 50.8 B+2t 56.4 Q alone 30.3 | s2024: clean 54.6 ours 49.6 ours_P0 51.7 B+2t 51.4 Q alone 38.4 | s2025: clean 58.8 ours 52.6 ours_P0 51.2 B+2t 57.9 Q alone 37.2
+    s2023 clean - FAN      +1.35 [-2.79, +5.13]  rx +8/-4 of 12  打平
+    s2023 clean - IB-RFF   -1.65 [-5.26, +1.38]  rx +5/-6 of 12  打平
+    s2023 clean - WaveMLP  -0.62 [-2.75, +1.57]  rx +5/-7 of 12  打平
+    s2023 clean - ASKNet   -1.08 [-4.06, +1.62]  rx +5/-7 of 12  打平
+    s2023 clean - ours     -0.32 [-0.51, -0.15]  rx +0/-10 of 12  显著更差
+    s2024 clean - FAN      +2.17 [-0.49, +5.02]  rx +8/-4 of 12  打平
+    s2024 clean - IB-RFF   -1.26 [-3.39, +0.60]  rx +4/-8 of 12  打平
+    s2024 clean - WaveMLP  +3.01 [+0.76, +5.42]  rx +8/-3 of 12  显著更好
+    s2024 clean - ASKNet   -0.27 [-1.74, +1.12]  rx +6/-6 of 12  打平
+    s2024 clean - ours     -0.36 [-0.80, -0.05]  rx +2/-8 of 12  显著更差
+    s2025 clean - FAN      +6.88 [+0.43, +13.56]  rx +10/-2 of 12  显著更好
+    s2025 clean - IB-RFF   +6.87 [+0.58, +13.09]  rx +10/-2 of 12  显著更好
+    s2025 clean - WaveMLP  +1.57 [-1.03, +4.07]  rx +7/-4 of 12  打平
+    s2025 clean - ASKNet   +0.04 [-2.69, +2.44]  rx +7/-4 of 12  打平
+    s2025 clean - ours     -0.38 [-0.72, -0.08]  rx +1/-9 of 12  显著更差
+    pooled 2023+2024+2025 clean - FAN      +3.47 [+0.61, +6.53]  rx +10/-2 of 12  显著更好
+    pooled 2023+2024+2025 clean - IB-RFF   +1.32 [-2.25, +4.37]  rx +8/-4 of 12  打平
+    pooled 2023+2024+2025 clean - WaveMLP  +1.32 [-0.34, +2.88]  rx +8/-4 of 12  打平
+    pooled 2023+2024+2025 clean - ASKNet   -0.44 [-2.61, +1.46]  rx +6/-6 of 12  打平
+    pooled 2023+2024+2025 clean - ours     -0.35 [-0.64, -0.12]  rx +1/-10 of 12  显著更差
+    s2023 ours - FAN      +1.67 [-2.49, +5.48]  rx +8/-4 of 12  打平
+    s2023 ours - IB-RFF   -1.33 [-4.99, +1.76]  rx +6/-5 of 12  打平
+    s2023 ours - WaveMLP  -0.31 [-2.44, +1.92]  rx +5/-7 of 12  打平
+    s2023 ours - ASKNet   -0.76 [-3.79, +1.94]  rx +6/-6 of 12  打平
+    s2023 ours - ours_P0  +0.03 [-0.10, +0.15]  rx +5/-3 of 12  打平
+    s2024 ours - FAN      +2.53 [+0.01, +5.33]  rx +8/-3 of 12  显著更好
+    s2024 ours - IB-RFF   -0.90 [-3.03, +1.00]  rx +4/-8 of 12  打平
+    s2024 ours - WaveMLP  +3.37 [+1.13, +5.78]  rx +8/-3 of 12  显著更好
+    s2024 ours - ASKNet   +0.09 [-1.53, +1.78]  rx +6/-6 of 12  打平
+    s2024 ours - ours_P0  +0.06 [-0.06, +0.20]  rx +4/-5 of 12  打平
+    s2025 ours - FAN      +7.26 [+0.90, +13.85]  rx +11/-1 of 12  显著更好
+    s2025 ours - IB-RFF   +7.24 [+0.99, +13.34]  rx +10/-2 of 12  显著更好
+    s2025 ours - WaveMLP  +1.94 [-0.57, +4.47]  rx +8/-4 of 12  打平
+    s2025 ours - ASKNet   +0.42 [-2.31, +2.94]  rx +7/-5 of 12  打平
+    s2025 ours - ours_P0  +0.03 [-0.08, +0.12]  rx +5/-3 of 12  打平
+    pooled 2023+2024+2025 ours - FAN      +3.82 [+1.01, +6.88]  rx +11/-1 of 12  显著更好
+    pooled 2023+2024+2025 ours - IB-RFF   +1.67 [-1.97, +4.80]  rx +9/-3 of 12  打平
+    pooled 2023+2024+2025 ours - WaveMLP  +1.67 [+0.00, +3.35]  rx +8/-3 of 12  显著更好
+    pooled 2023+2024+2025 ours - ASKNet   -0.08 [-2.30, +1.97]  rx +6/-6 of 12  打平
+    pooled 2023+2024+2025 ours - ours_P0  +0.04 [-0.01, +0.09]  rx +6/-3 of 12  打平
+  P-aug probes s2023 (CR, all): clean 61.40 noise_0.1 57.35 noise_0.2 53.79 noise_0.4 46.94
+  P-aug probes s2024 (CR, all): clean 56.33 noise_0.1 52.03 noise_0.2 48.47 noise_0.4 42.11
+  P-aug probes s2025 (CR, all): clean 59.60 noise_0.1 55.42 noise_0.2 51.95 noise_0.4 46.02
+
+MAIN (supplementary registration 11-29, method 'clean'):
+J1c (ManySig, 3 seeds pooled, clean - ASKNet, CR and CRD above 0): {'passed': False, 'CR': '打平', 'CRD': '打平'}
+J2c (ManyRx s2024 and s2025, clean - each baseline, all above 0): 数据不全，不判
+ORIGINAL registration (two-reading version 'ours'):
+J1 (ManySig, 3 seeds pooled, ours - ASKNet, CR and CRD above 0): {'passed': False, 'CR': '打平', 'CRD': '打平'}
+J2 (ManyRx s2024 and s2025, ours - each baseline, all above 0): 数据不全，不判
+-> night_1129/exp38_eval_ManySig.json

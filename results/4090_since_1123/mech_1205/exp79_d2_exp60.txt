@@ -1,0 +1,53 @@
+=== experiment 79 D2: experiment 60 fold 0 (ManyRx, seed 2023) by window state; S - T0, CR / CRD
+   CR: 8 receivers; windows per state [12165, 1753, 1274, 266, 342]; aligned snr0 tertile cuts 25.9 / 29.5 dB
+   CRD: 8 receivers; windows per state [12369, 1744, 1148, 240, 299]; aligned snr0 tertile cuts 26.0 / 29.8 dB
+   accuracy CR / CRD: [all]  [aligned]  [late]  [truncated]  [weak]  [no L-STF]  [aligned low snr]  [aligned mid snr]  [aligned top snr]
+   T0    93.4/ 91.2   95.4/ 92.4   97.6/ 95.8   94.3/ 93.5   48.5/ 50.0   32.5/ 38.5   96.8/ 93.2   93.1/ 91.4   96.4/ 92.8
+   RL    92.0/ 90.4   93.7/ 91.6   92.8/ 92.5   95.5/ 92.5   63.2/ 61.7   36.3/ 41.8   95.2/ 93.0   90.4/ 90.8   95.6/ 91.0
+   RX    90.3/ 86.1   91.6/ 86.9   90.8/ 87.5   91.1/ 87.3   78.6/ 76.2   49.1/ 49.8   92.7/ 87.1   88.7/ 87.2   93.4/ 86.5
+   RM    89.7/ 87.4   89.7/ 87.2   96.9/ 95.8   89.9/ 85.5   78.9/ 76.7   59.9/ 66.6   88.8/ 86.9   86.4/ 84.6   94.1/ 90.1
+   TAc   95.0/ 93.9   95.7/ 94.2   98.7/ 97.7   95.5/ 94.9   84.6/ 86.7   59.1/ 62.9   97.1/ 94.8   93.4/ 92.4   96.5/ 95.4
+--- RL - T0
+   all              CR  -1.41 [ -3.29,  +0.18]  CRD  -0.86 [ -2.73,  +0.76]
+   aligned          CR  -1.69 [ -4.15,  +0.77]  CRD  -0.86 [ -3.12,  +0.95]
+   late             CR  -4.85 [-11.47,  -0.34]  CRD  -3.27 [ -9.33,  +0.81]
+   truncated        CR  +1.26 [ +0.07,  +2.82]  CRD  -0.96 [ -3.25,  +0.73]
+   weak             CR +14.66 [ +7.19, +22.41]  CRD +11.67 [ +3.54, +25.58]
+   no L-STF         CR  +3.80 [ -0.66, +20.64]  CRD  +3.34 [ -3.79,  +9.55]
+   aligned low snr  CR  -1.63 [ -3.13,  +0.17]  CRD  -0.19 [ -2.52,  +2.73]
+   aligned mid snr  CR  -2.69 [ -8.00,  +2.06]  CRD  -0.56 [ -5.10,  +3.55]
+   aligned top snr  CR  -0.76 [ -2.81,  +0.52]  CRD  -1.82 [ -5.00,  +1.47]
+--- RX - T0
+   all              CR  -3.11 [ -5.59,  -0.97]  CRD  -5.08 [ -6.56,  -3.06]
+   aligned          CR  -3.84 [ -6.98,  -1.48]  CRD  -5.54 [ -7.93,  -2.82]
+   late             CR  -6.85 [-17.66,  +0.35]  CRD  -8.26 [-17.64,  -0.23]
+   truncated        CR  -3.22 [ -7.80,  +0.09]  CRD  -6.18 [-11.62,  -0.32]
+   weak             CR +30.08 [+19.30, +35.41]  CRD +26.25 [+11.39, +31.69]
+   no L-STF         CR +16.67 [ +9.91, +27.90]  CRD +11.37 [-14.97, +22.34]
+   aligned low snr  CR  -4.12 [ -6.25,  -1.93]  CRD  -6.09 [ -8.43,  -3.22]
+   aligned mid snr  CR  -4.44 [ -8.53,  -0.67]  CRD  -4.20 [ -9.01,  +0.45]
+   aligned top snr  CR  -2.96 [ -8.98,  +0.52]  CRD  -6.33 [-10.16,  -2.26]
+--- RM - T0
+   all              CR  -3.71 [ -6.76,  -0.72]  CRD  -3.77 [ -6.18,  -1.07]
+   aligned          CR  -5.69 [ -9.18,  -2.16]  CRD  -5.28 [ -7.77,  -2.42]
+   late             CR  -0.74 [ -3.04,  +1.01]  CRD  +0.00 [ -1.48,  +1.28]
+   truncated        CR  -4.40 [ -8.47,  -0.70]  CRD  -7.93 [-10.39,  -5.23]
+   weak             CR +30.45 [+23.33, +38.58]  CRD +26.67 [+19.59, +30.85]
+   no L-STF         CR +27.49 [+17.57, +40.91]  CRD +28.09 [+14.94, +35.56]
+   aligned low snr  CR  -8.01 [-14.00,  -2.98]  CRD  -6.26 [-10.01,  -2.09]
+   aligned mid snr  CR  -6.76 [-13.02,  -0.24]  CRD  -6.84 [-12.58,  -0.49]
+   aligned top snr  CR  -2.29 [ -5.27,  -0.02]  CRD  -2.74 [ -4.99,  -0.31]
+--- TAc - T0
+   all              CR  +1.59 [ +0.14,  +2.77]  CRD  +2.70 [ -0.26,  +5.48]
+   aligned          CR  +0.25 [ -1.09,  +1.23]  CRD  +1.74 [ -1.19,  +4.68]
+   late             CR  +1.08 [ +0.36,  +1.83]  CRD  +1.95 [ +0.59,  +3.50]
+   truncated        CR  +1.26 [ +0.00,  +2.76]  CRD  +1.39 [ -1.94,  +4.10]
+   weak             CR +36.09 [+21.84, +43.73]  CRD +36.67 [+31.73, +42.46]
+   no L-STF         CR +26.61 [+19.24, +36.60]  CRD +24.41 [ +8.84, +28.57]
+   aligned low snr  CR  +0.27 [ -0.60,  +1.18]  CRD  +1.60 [ -1.32,  +4.33]
+   aligned mid snr  CR  +0.27 [ -2.45,  +2.38]  CRD  +0.99 [ -3.37,  +6.50]
+   aligned top snr  CR  +0.20 [ -0.60,  +1.15]  CRD  +2.62 [ +0.03,  +6.09]
+=== readings (registered), RL / RX / RM
+   RL: top-snr aligned <= -0.5 on both: True; weak <= -2.0 on both: False -> information loss on clean windows
+   RX: top-snr aligned <= -0.5 on both: True; weak <= -2.0 on both: False -> information loss on clean windows
+   RM: top-snr aligned <= -0.5 on both: True; weak <= -2.0 on both: False -> information loss on clean windows

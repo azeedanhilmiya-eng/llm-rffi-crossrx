@@ -1,0 +1,15 @@
+=== experiment 71: LoRa, seeds [0, 1, 2, 3, 4, 5]; seed-averaged single-packet accuracy
+   reproduction: T0 seed 0 unseen mean 87.01 vs experiment 65 86.65
+   arm      unseen 15   RTL 8   non-RTL 7   worst   seen 5   | per seed (unseen)
+   T0          86.30   76.35     97.67   62.75   99.16   | 87.0 85.0 86.2 86.6 86.6 86.5
+   TQ20        86.95   77.10     98.21   61.00   98.86   | 84.0 86.6 88.4 91.6 82.4 88.8
+   TQ40        79.18   65.19     95.18   46.73   96.87   | 84.8 77.9 78.6 80.9 77.8 75.1
+   TPh20       84.26   73.25     96.85   61.25   98.06   | 88.7 80.2 85.7 84.8 84.5 81.6
+   TMag6       86.85   77.41     97.65   63.38   99.17   | 87.7 87.7 85.3 87.5 86.4 86.4
+   TQ20 - T0: unseen +0.65 [-0.88, +2.41] (8/7)  RTL +0.75  non-RTL +0.54
+   TQ40 - T0: unseen -7.12 [-10.35, -4.17] (1/14)  RTL -11.17  non-RTL -2.49
+   TPh20 - T0: unseen -2.04 [-4.00, -0.17] (5/10)  RTL -3.11  non-RTL -0.82
+   TMag6 - T0: unseen +0.55 [+0.15, +1.02] (11/3)  RTL +1.06  non-RTL -0.03
+=== readings (registered)
+   valid True; G1 False; G2 False; G3 False
+   neither G1 nor G2 holds: no resolvable effect of phase perturbation on LoRa

@@ -1,0 +1,292 @@
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/env/rffi/lib/python3.10/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Wavelet init: randn, kernel_size=16
+use_wavelet=1, wavelet_levels=4, wavelet_learnable=1
+Train receivers: [0, 1, 2, 6, 7, 8, 9, 10, 11]
+Test receivers:  [3, 4, 5]
+Save path: weights/ManySig_CRD_noeq_tx6_wave1_lvl4_learn1_randn_k16_wlrm1.0_date1_2_round1_seed2023.pth
+Train Epoch: 1	Loss: 1.504281, Acc: 2096/7560 (27.72%)
+
+Validation set: Loss: 1.3936, Acc: 925/3240 (28.55%)
+
+Validation loss improved inf -> 1.393575. Saving model...
+------------------------------------------------
+Train Epoch: 2	Loss: 1.347696, Acc: 2467/7560 (32.63%)
+
+Validation set: Loss: 1.2688, Acc: 1327/3240 (40.96%)
+
+Validation loss improved 1.393575 -> 1.268789. Saving model...
+------------------------------------------------
+Train Epoch: 3	Loss: 1.137597, Acc: 3839/7560 (50.78%)
+
+Validation set: Loss: 0.9137, Acc: 2177/3240 (67.19%)
+
+Validation loss improved 1.268789 -> 0.913675. Saving model...
+------------------------------------------------
+Train Epoch: 4	Loss: 0.755562, Acc: 5415/7560 (71.63%)
+
+Validation set: Loss: 0.6072, Acc: 2443/3240 (75.40%)
+
+Validation loss improved 0.913675 -> 0.607170. Saving model...
+------------------------------------------------
+Train Epoch: 5	Loss: 0.502324, Acc: 6250/7560 (82.67%)
+
+Validation set: Loss: 0.3085, Acc: 2993/3240 (92.38%)
+
+Validation loss improved 0.607170 -> 0.308531. Saving model...
+------------------------------------------------
+Train Epoch: 6	Loss: 0.323920, Acc: 6824/7560 (90.26%)
+
+Validation set: Loss: 0.2121, Acc: 3053/3240 (94.23%)
+
+Validation loss improved 0.308531 -> 0.212069. Saving model...
+------------------------------------------------
+Train Epoch: 7	Loss: 0.251101, Acc: 6982/7560 (92.35%)
+
+Validation set: Loss: 0.1613, Acc: 3108/3240 (95.93%)
+
+Validation loss improved 0.212069 -> 0.161329. Saving model...
+------------------------------------------------
+Train Epoch: 8	Loss: 0.226032, Acc: 7040/7560 (93.12%)
+
+Validation set: Loss: 0.1467, Acc: 3119/3240 (96.27%)
+
+Validation loss improved 0.161329 -> 0.146655. Saving model...
+------------------------------------------------
+Train Epoch: 9	Loss: 0.167807, Acc: 7178/7560 (94.95%)
+
+Validation set: Loss: 0.1131, Acc: 3145/3240 (97.07%)
+
+Validation loss improved 0.146655 -> 0.113104. Saving model...
+------------------------------------------------
+Train Epoch: 10	Loss: 0.180142, Acc: 7141/7560 (94.46%)
+
+Validation set: Loss: 0.1139, Acc: 3141/3240 (96.94%)
+
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 11	Loss: 0.150066, Acc: 7235/7560 (95.70%)
+
+Validation set: Loss: 0.1273, Acc: 3116/3240 (96.17%)
+
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 12	Loss: 0.137543, Acc: 7245/7560 (95.83%)
+
+Validation set: Loss: 0.1016, Acc: 3150/3240 (97.22%)
+
+Validation loss improved 0.113104 -> 0.101635. Saving model...
+------------------------------------------------
+Train Epoch: 13	Loss: 0.127801, Acc: 7287/7560 (96.39%)
+
+Validation set: Loss: 0.0991, Acc: 3159/3240 (97.50%)
+
+Validation loss improved 0.101635 -> 0.099104. Saving model...
+------------------------------------------------
+Train Epoch: 14	Loss: 0.109653, Acc: 7318/7560 (96.80%)
+
+Validation set: Loss: 0.1064, Acc: 3142/3240 (96.98%)
+
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 15	Loss: 0.106681, Acc: 7317/7560 (96.79%)
+
+Validation set: Loss: 0.0925, Acc: 3166/3240 (97.72%)
+
+Validation loss improved 0.099104 -> 0.092543. Saving model...
+------------------------------------------------
+Train Epoch: 16	Loss: 0.084176, Acc: 7379/7560 (97.61%)
+
+Validation set: Loss: 0.0938, Acc: 3157/3240 (97.44%)
+
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 17	Loss: 0.090495, Acc: 7371/7560 (97.50%)
+
+Validation set: Loss: 0.1022, Acc: 3152/3240 (97.28%)
+
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 18	Loss: 0.089518, Acc: 7352/7560 (97.25%)
+
+Validation set: Loss: 0.0828, Acc: 3179/3240 (98.12%)
+
+Validation loss improved 0.092543 -> 0.082806. Saving model...
+------------------------------------------------
+Train Epoch: 19	Loss: 0.082383, Acc: 7379/7560 (97.61%)
+
+Validation set: Loss: 0.0823, Acc: 3178/3240 (98.09%)
+
+Validation loss improved 0.082806 -> 0.082258. Saving model...
+------------------------------------------------
+Train Epoch: 20	Loss: 0.076304, Acc: 7387/7560 (97.71%)
+
+Validation set: Loss: 0.0926, Acc: 3160/3240 (97.53%)
+
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 21	Loss: 0.070677, Acc: 7397/7560 (97.84%)
+
+Validation set: Loss: 0.0888, Acc: 3173/3240 (97.93%)
+
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 22	Loss: 0.069997, Acc: 7411/7560 (98.03%)
+
+Validation set: Loss: 0.0807, Acc: 3175/3240 (97.99%)
+
+Validation loss improved 0.082258 -> 0.080750. Saving model...
+------------------------------------------------
+Train Epoch: 23	Loss: 0.073463, Acc: 7394/7560 (97.80%)
+
+Validation set: Loss: 0.0782, Acc: 3186/3240 (98.33%)
+
+Validation loss improved 0.080750 -> 0.078241. Saving model...
+------------------------------------------------
+Train Epoch: 24	Loss: 0.068348, Acc: 7419/7560 (98.13%)
+
+Validation set: Loss: 0.0830, Acc: 3180/3240 (98.15%)
+
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 25	Loss: 0.067029, Acc: 7394/7560 (97.80%)
+
+Validation set: Loss: 0.0816, Acc: 3176/3240 (98.02%)
+
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 26	Loss: 0.061037, Acc: 7419/7560 (98.13%)
+
+Validation set: Loss: 0.0782, Acc: 3185/3240 (98.30%)
+
+Validation loss improved 0.078241 -> 0.078159. Saving model...
+------------------------------------------------
+Train Epoch: 27	Loss: 0.052972, Acc: 7435/7560 (98.35%)
+
+Validation set: Loss: 0.0850, Acc: 3170/3240 (97.84%)
+
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 28	Loss: 0.061423, Acc: 7413/7560 (98.06%)
+
+Validation set: Loss: 0.0779, Acc: 3182/3240 (98.21%)
+
+Validation loss improved 0.078159 -> 0.077870. Saving model...
+------------------------------------------------
+Train Epoch: 29	Loss: 0.048955, Acc: 7441/7560 (98.43%)
+
+Validation set: Loss: 0.0866, Acc: 3179/3240 (98.12%)
+
+No improvement for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 30	Loss: 0.053080, Acc: 7444/7560 (98.47%)
+
+Validation set: Loss: 0.0872, Acc: 3177/3240 (98.06%)
+
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 31	Loss: 0.053540, Acc: 7429/7560 (98.27%)
+
+Validation set: Loss: 0.0902, Acc: 3173/3240 (97.93%)
+
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch: 32	Loss: 0.051738, Acc: 7423/7560 (98.19%)
+
+Validation set: Loss: 0.0864, Acc: 3178/3240 (98.09%)
+
+No improvement for 4 epoch(s).
+------------------------------------------------
+Train Epoch: 33	Loss: 0.045476, Acc: 7450/7560 (98.54%)
+
+Validation set: Loss: 0.0831, Acc: 3180/3240 (98.15%)
+
+No improvement for 5 epoch(s).
+------------------------------------------------
+Train Epoch: 34	Loss: 0.040023, Acc: 7468/7560 (98.78%)
+
+Validation set: Loss: 0.0835, Acc: 3172/3240 (97.90%)
+
+No improvement for 6 epoch(s).
+------------------------------------------------
+Train Epoch: 35	Loss: 0.031129, Acc: 7481/7560 (98.96%)
+
+Validation set: Loss: 0.0744, Acc: 3189/3240 (98.43%)
+
+Validation loss improved 0.077870 -> 0.074385. Saving model...
+------------------------------------------------
+Train Epoch: 36	Loss: 0.024001, Acc: 7504/7560 (99.26%)
+
+Validation set: Loss: 0.0735, Acc: 3192/3240 (98.52%)
+
+Validation loss improved 0.074385 -> 0.073548. Saving model...
+------------------------------------------------
+Train Epoch: 37	Loss: 0.031070, Acc: 7493/7560 (99.11%)
+
+Validation set: Loss: 0.0729, Acc: 3192/3240 (98.52%)
+
+Validation loss improved 0.073548 -> 0.072882. Saving model...
+------------------------------------------------
+Train Epoch: 38	Loss: 0.023249, Acc: 7507/7560 (99.30%)
+
+Validation set: Loss: 0.0738, Acc: 3190/3240 (98.46%)
+
+No improvement for 1 epoch(s).
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/WaveMLP-RFF/main.py:429: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(save_path, map_location="cpu")
+------------------------------------------------
+Train Epoch: 39	Loss: 0.028509, Acc: 7494/7560 (99.13%)
+
+Validation set: Loss: 0.0747, Acc: 3187/3240 (98.36%)
+
+No improvement for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 40	Loss: 0.026202, Acc: 7500/7560 (99.21%)
+
+Validation set: Loss: 0.0756, Acc: 3187/3240 (98.36%)
+
+No improvement for 3 epoch(s).
+------------------------------------------------
+Train Epoch: 41	Loss: 0.022195, Acc: 7507/7560 (99.30%)
+
+Validation set: Loss: 0.0745, Acc: 3189/3240 (98.43%)
+
+No improvement for 4 epoch(s).
+------------------------------------------------
+Train Epoch: 42	Loss: 0.022869, Acc: 7503/7560 (99.25%)
+
+Validation set: Loss: 0.0753, Acc: 3185/3240 (98.30%)
+
+No improvement for 5 epoch(s).
+------------------------------------------------
+Train Epoch: 43	Loss: 0.022043, Acc: 7513/7560 (99.38%)
+
+Validation set: Loss: 0.0739, Acc: 3192/3240 (98.52%)
+
+No improvement for 6 epoch(s).
+------------------------------------------------
+Train Epoch: 44	Loss: 0.019421, Acc: 7519/7560 (99.46%)
+
+Validation set: Loss: 0.0739, Acc: 3192/3240 (98.52%)
+
+No improvement for 7 epoch(s).
+------------------------------------------------
+Train Epoch: 45	Loss: 0.023998, Acc: 7511/7560 (99.35%)
+
+Validation set: Loss: 0.0738, Acc: 3192/3240 (98.52%)
+
+No improvement for 8 epoch(s).
+------------------------------------------------
+Train Epoch: 46	Loss: 0.021475, Acc: 7513/7560 (99.38%)
+
+Validation set: Loss: 0.0738, Acc: 3192/3240 (98.52%)
+
+No improvement for 9 epoch(s).
+------------------------------------------------
+Train Epoch: 47	Loss: 0.021600, Acc: 7510/7560 (99.34%)
+
+Validation set: Loss: 0.0739, Acc: 3192/3240 (98.52%)
+
+No improvement for 10 epoch(s).
+Early stopping at epoch 47.
+Test Accuracy: 0.8967

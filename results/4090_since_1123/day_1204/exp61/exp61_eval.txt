@@ -1,0 +1,80 @@
+=== stage A, ManyRx seed 2023; folds present {'T0': 4, 'TA': 4, 'TK': 4, 'TAc': 4, 'OP41': 4, 'OP9': 4}
+   fold 0 (T0 93.42 / 91.22, TA 96.35 / 95.10): OP41 94.27 / 91.96; OP9 94.33 / 92.56
+   accuracy (4 folds pooled), all | aligned / late / truncated / weak / no L-STF
+   seen_same T0    93.72 |  98.31   92.39   97.48   55.67   46.74
+   seen_same TA    95.92 |  98.49   94.39   99.31   81.47   66.45
+   seen_same TK    95.45 |  98.46   94.33   99.09   79.24   59.97
+   seen_same TAc   96.07 |  98.53   94.29   99.27   83.54   68.20
+   seen_same OP41  95.84 |  98.49   94.12   99.19   82.13   65.63
+   seen_same OP9   95.51 |  98.42   93.86   98.88   80.40   62.23
+   seen_d34  T0    90.19 |  95.34   89.67   95.14   46.72   39.42
+   seen_d34  TA    94.16 |  97.73   92.93   98.38   75.31   56.08
+   seen_d34  TK    93.50 |  97.33   92.37   97.41   74.61   52.75
+   seen_d34  TAc   93.98 |  97.30   92.91   98.03   76.64   58.08
+   seen_d34  OP41  92.95 |  96.23   92.45   97.45   76.34   55.49
+   seen_d34  OP9   93.46 |  97.27   92.43   97.87   72.52   52.57
+   CR        T0    90.63 |  96.38   87.63   93.68   43.37   34.81 | receivers min 70.0 p10 81.1 median 92.6
+   CR        TA    93.52 |  97.07   93.19   96.80   72.17   50.69 | receivers min 72.2 p10 83.2 median 96.6
+   CR        TK    92.54 |  96.46   91.04   96.39   69.65   47.11 | receivers min 71.5 p10 81.7 median 95.6
+   CR        TAc   93.28 |  96.65   93.01   96.58   74.37   51.82 | receivers min 71.1 p10 83.4 median 95.8
+   CR        OP41  92.99 |  96.52   93.43   96.39   71.68   48.53 | receivers min 75.2 p10 83.7 median 95.0
+   CR        OP9   92.64 |  96.46   93.04   95.81   68.84   45.78 | receivers min 72.2 p10 82.9 median 95.3
+   CRD       T0    88.11 |  93.82   85.81   93.85   38.78   35.17 | receivers min 58.1 p10 79.1 median 90.5
+   CRD       TA    92.53 |  96.44   92.32   97.73   70.24   48.25 | receivers min 73.5 p10 83.0 median 94.3
+   CRD       TK    91.67 |  95.99   89.13   97.14   69.43   46.63 | receivers min 71.0 p10 81.3 median 93.5
+   CRD       TAc   92.37 |  96.32   90.94   97.31   71.87   49.77 | receivers min 73.1 p10 84.5 median 93.7
+   CRD       OP41  91.23 |  94.82   91.91   97.02   71.54   47.16 | receivers min 72.0 p10 83.3 median 91.6
+   CRD       OP9   91.30 |  95.55   90.52   96.37   68.62   44.42 | receivers min 72.4 p10 82.8 median 92.2
+   differences on CR / CRD (bootstrap over 32 receivers)
+   OP41 - TA  all      CR -0.53 [-1.14, +0.00]  CRD -1.30 [-2.28, -0.43]
+   OP41 - TA  aligned  CR -0.55 [-1.30, +0.04]  CRD -1.62 [-2.91, -0.48]
+   OP41 - TA  late     CR +0.24 [-0.26, +0.80]  CRD -0.41 [-1.32, +0.55]
+   OP41 - TA  no L-STF CR -2.17 [-4.26, +0.16]  CRD -1.09 [-3.63, +0.95]
+   OP41 - T0  all      CR +2.36 [+1.61, +3.10]  CRD +3.12 [+2.00, +4.19]
+   OP41 - T0  aligned  CR +0.15 [-0.40, +0.73]  CRD +1.00 [-0.12, +2.09]
+   OP41 - T0  late     CR +5.81 [+2.61, +9.33]  CRD +6.10 [+2.86, +9.64]
+   OP41 - T0  no L-STF CR +13.72 [+10.89, +16.42]  CRD +11.99 [+8.85, +15.04]
+   OP9 - TA  all      CR -0.88 [-1.37, -0.44]  CRD -1.23 [-2.04, -0.55]
+   OP9 - TA  aligned  CR -0.61 [-1.19, -0.12]  CRD -0.88 [-1.87, -0.07]
+   OP9 - TA  late     CR -0.15 [-0.67, +0.42]  CRD -1.80 [-2.95, -0.70]
+   OP9 - TA  no L-STF CR -4.91 [-7.87, -1.50]  CRD -3.83 [-7.23, +0.00]
+   OP9 - T0  all      CR +2.01 [+1.23, +2.73]  CRD +3.18 [+2.13, +4.26]
+   OP9 - T0  aligned  CR +0.09 [-0.46, +0.55]  CRD +1.73 [+0.57, +2.94]
+   OP9 - T0  late     CR +5.41 [+2.39, +8.66]  CRD +4.71 [+2.37, +7.31]
+   OP9 - T0  no L-STF CR +10.98 [+7.45, +14.27]  CRD +9.25 [+6.69, +11.69]
+   TA  - T0  all      CR +2.89 [+2.24, +3.56]  CRD +4.42 [+3.25, +5.64]
+   TA  - T0  aligned  CR +0.70 [+0.22, +1.23]  CRD +2.61 [+1.23, +4.08]
+   TA  - T0  late     CR +5.56 [+2.62, +8.72]  CRD +6.51 [+3.83, +9.26]
+   TA  - T0  no L-STF CR +15.89 [+12.73, +19.03]  CRD +13.08 [+9.32, +16.74]
+   OP41 - TK  all      CR +0.45 [-0.41, +1.23]  CRD -0.44 [-1.74, +0.76]
+   OP41 - TK  aligned  CR +0.07 [-0.94, +0.98]  CRD -1.18 [-2.72, +0.26]
+   OP41 - TK  late     CR +2.39 [+0.72, +4.29]  CRD +2.78 [+0.49, +5.42]
+   OP41 - TK  no L-STF CR +1.42 [-1.71, +4.43]  CRD +0.53 [-2.74, +3.67]
+   OP9 - TK  all      CR +0.10 [-0.64, +0.78]  CRD -0.37 [-1.46, +0.64]
+   OP9 - TK  aligned  CR +0.01 [-0.87, +0.77]  CRD -0.44 [-1.67, +0.72]
+   OP9 - TK  late     CR +1.99 [+0.55, +3.55]  CRD +1.39 [-0.10, +3.06]
+   OP9 - TK  no L-STF CR -1.33 [-4.37, +1.58]  CRD -2.20 [-5.72, +0.72]
+   OP41 - TAc all      CR -0.29 [-0.77, +0.20]  CRD -1.14 [-2.13, -0.24]
+   OP41 - TAc aligned  CR -0.13 [-0.67, +0.36]  CRD -1.50 [-2.76, -0.37]
+   OP41 - TAc late     CR +0.42 [-0.36, +1.41]  CRD +0.97 [-0.66, +2.95]
+   OP41 - TAc no L-STF CR -3.29 [-6.06, -0.54]  CRD -2.61 [-5.15, -0.35]
+   OP9 - TAc all      CR -0.65 [-1.00, -0.30]  CRD -1.08 [-1.76, -0.43]
+   OP9 - TAc aligned  CR -0.19 [-0.57, +0.17]  CRD -0.76 [-1.54, -0.04]
+   OP9 - TAc late     CR +0.03 [-0.69, +0.95]  CRD -0.42 [-1.79, +0.95]
+   OP9 - TAc no L-STF CR -6.04 [-9.05, -2.56]  CRD -5.35 [-7.60, -3.31]
+   TAc - TA  all      CR -0.24 [-0.56, +0.09]  CRD -0.16 [-0.56, +0.28]
+   TAc - TA  aligned  CR -0.42 [-0.77, -0.12]  CRD -0.12 [-0.59, +0.36]
+   TAc - TA  late     CR -0.18 [-0.81, +0.32]  CRD -1.38 [-2.91, -0.06]
+   TAc - TA  no L-STF CR +1.13 [-1.05, +4.01]  CRD +1.52 [-1.30, +4.80]
+   late windows by detector offset D (1-10 / 11-20 / > 20), accuracy:
+   CR : T0 76.8 / 91.9 / 81.9; TA 79.7 / 96.2 / 93.0; TK 75.8 / 94.2 / 91.9; TAc 79.1 / 95.7 / 94.3; OP41 79.5 / 96.4 / 93.9; OP9 79.2 / 96.2 / 92.7
+   CRD: T0 76.3 / 91.8 / 71.2; TA 79.3 / 96.4 / 88.6; TK 74.8 / 93.2 / 86.9; TAc 77.8 / 94.6 / 88.9; OP41 79.9 / 96.3 / 86.1; OP9 76.2 / 95.4 / 85.0
+   CR clean / zero-padded shift 8 / 16 (mean over folds): T0 90.63 / 82.70 / 50.50; TA 93.52 / 93.31 / 92.61; TK 92.54 / 91.27 / 83.70; TAc 93.29 / 92.48 / 90.65; OP41 92.99 / 92.05 / 88.50; OP9 92.65 / 91.49 / 87.70
+   OP41 per fold (CR / CRD / shift 16; epochs/best): r0 94.27 / 91.96 / 86.85 (23/13); r1 88.54 / 89.75 / 84.56 (32/22); r2 96.73 / 95.32 / 93.29 (29/19); r3 92.43 / 87.80 / 89.30 (30/20)
+      start-up self-check, fold 0: {'params': 204811, 'n_shifts': 41, 'orbit_vs_rolled_f64': 4.440892098500626e-16, 'logit_maxdiff_circ7_untrained': 0.03250618278980255, 'logit_maxdiff_zshift7_untrained': 0.04356122016906738}
+   OP9 per fold (CR / CRD / shift 16; epochs/best): r0 94.33 / 92.56 / 88.51 (28/18); r1 87.10 / 89.15 / 81.13 (23/13); r2 96.50 / 95.59 / 91.65 (26/16); r3 92.66 / 87.79 / 89.53 (30/20)
+      start-up self-check, fold 0: {'params': 204811, 'n_shifts': 9, 'orbit_vs_rolled_f64': 6.661338147750939e-16, 'logit_maxdiff_circ7_untrained': 0.27674025297164917, 'logit_maxdiff_zshift7_untrained': 0.2945433259010315}
+=== readings (registered)
+   OP41: X1 accuracy part False, shift part False (need >= 91.99) -> X1 False; X2 True; recovered (S - T0) / (TA - T0): CR 0.82, CRD 0.71 -> X2
+   OP9: X1 accuracy part False, shift part False (need >= 91.65) -> X1 False; X2 True; recovered (S - T0) / (TA - T0): CR 0.70, CRD 0.72 -> X2
+   S* (best X1 candidate): None

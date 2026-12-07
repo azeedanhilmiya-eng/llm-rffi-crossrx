@@ -1,0 +1,89 @@
+[align_run] align=none eq=non_equalized workdir=/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/manysig/ibrff train=[0, 1, 2, 6, 7, 8, 9, 10, 11] test=[3, 4, 5]
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/IB-RFF/main.py:226: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model = torch.load(pretrain_model_path)
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/env/rffi/lib/python3.10/site-packages/torch/optim/lr_scheduler.py:62: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/IB-RFF/main.py:235: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model = torch.load(model_path)
+Train receivers: [0, 1, 2, 6, 7, 8, 9, 10, 11]
+Test receivers:  [3, 4, 5]
+Train Epoch: 1 	Loss: 0.326432, Accuracy: 7300/7560 (96.56%), Avg HSIC Data: 54.276562
+
+Validation set: Loss: 0.1455, Accuracy: 3145/3240 (97.07%)
+
+Validation loss improved from inf to 0.145510, saving model.
+------------------------------------------------
+Train Epoch: 2 	Loss: 0.311925, Accuracy: 7340/7560 (97.09%), Avg HSIC Data: 54.399705
+
+Validation set: Loss: 0.1423, Accuracy: 3151/3240 (97.25%)
+
+Validation loss improved from 0.145510 to 0.142308, saving model.
+------------------------------------------------
+Train Epoch: 3 	Loss: 0.314610, Accuracy: 7326/7560 (96.90%), Avg HSIC Data: 54.361383
+
+Validation set: Loss: 0.1405, Accuracy: 3150/3240 (97.22%)
+
+Validation loss improved from 0.142308 to 0.140502, saving model.
+------------------------------------------------
+Train Epoch: 4 	Loss: 0.291902, Accuracy: 7388/7560 (97.72%), Avg HSIC Data: 54.266731
+
+Validation set: Loss: 0.1426, Accuracy: 3149/3240 (97.19%)
+
+No improvement in validation loss for 1 epoch(s).
+------------------------------------------------
+Train Epoch: 5 	Loss: 0.286569, Accuracy: 7392/7560 (97.78%), Avg HSIC Data: 54.222107
+
+Validation set: Loss: 0.1561, Accuracy: 3152/3240 (97.28%)
+
+No improvement in validation loss for 2 epoch(s).
+------------------------------------------------
+Train Epoch: 6 	Loss: 0.279452, Accuracy: 7409/7560 (98.00%), Avg HSIC Data: 54.348215
+
+Validation set: Loss: 0.1518, Accuracy: 3158/3240 (97.47%)
+
+No improvement in validation loss for 3 epoch(s).
+------------------------------------------------
+Train Epoch: 7 	Loss: 0.279904, Accuracy: 7400/7560 (97.88%), Avg HSIC Data: 54.382237
+
+Validation set: Loss: 0.1535, Accuracy: 3158/3240 (97.47%)
+
+No improvement in validation loss for 4 epoch(s).
+------------------------------------------------
+Train Epoch: 8 	Loss: 0.272407, Accuracy: 7421/7560 (98.16%), Avg HSIC Data: 54.266424
+
+Validation set: Loss: 0.1617, Accuracy: 3155/3240 (97.38%)
+
+No improvement in validation loss for 5 epoch(s).
+------------------------------------------------
+Train Epoch: 9 	Loss: 0.264158, Accuracy: 7461/7560 (98.69%), Avg HSIC Data: 54.281402
+
+Validation set: Loss: 0.1578, Accuracy: 3156/3240 (97.41%)
+
+No improvement in validation loss for 6 epoch(s).
+------------------------------------------------
+Train Epoch: 10 	Loss: 0.257065, Accuracy: 7462/7560 (98.70%), Avg HSIC Data: 54.369970
+
+Validation set: Loss: 0.1582, Accuracy: 3158/3240 (97.47%)
+
+No improvement in validation loss for 7 epoch(s).
+------------------------------------------------
+Train Epoch: 11 	Loss: 0.256198, Accuracy: 7471/7560 (98.82%), Avg HSIC Data: 54.353984
+
+Validation set: Loss: 0.1613, Accuracy: 3158/3240 (97.47%)
+
+No improvement in validation loss for 8 epoch(s).
+------------------------------------------------
+Train Epoch: 12 	Loss: 0.251607, Accuracy: 7479/7560 (98.93%), Avg HSIC Data: 54.329734
+
+Validation set: Loss: 0.1612, Accuracy: 3158/3240 (97.47%)
+
+No improvement in validation loss for 9 epoch(s).
+------------------------------------------------
+Train Epoch: 13 	Loss: 0.248288, Accuracy: 7496/7560 (99.15%), Avg HSIC Data: 54.425590
+
+Validation set: Loss: 0.1610, Accuracy: 3158/3240 (97.47%)
+
+No improvement in validation loss for 10 epoch(s).
+Early stopping triggered at epoch 13.
+------------------CR Testing------------------
+Test Accuracy: 0.9011

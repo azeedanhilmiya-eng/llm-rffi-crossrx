@@ -1,0 +1,348 @@
+== 2026年 12月 05日 星期六 11:10:51 CST exp78l start
+92bcda27b8ef0cc4d448c1b474fb5139  pilot/q1205_01_exp78l.sh
+ee31d430702c469033b8e173b8e12b8b  pilot/lora_run5.py
+613 MiB, 24564 MiB
+== 2026年 12月 05日 星期六 11:10:51 CST exp78l self-check
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] device cuda, torch 2.6.0+cu124; self-check ramp vs roll (<= 1e-4): 4.77e-07; parameters (219147): 219147
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] self-check exp67 (offset 0 == spectrum <= 1e-3; power kept <= 1e-4): 3.30e-07, 3.01e-07; train offsets (0, 0), test levels [(0, 0)]
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] train ['pluto_1', 'b200_1', 'b200_mini_1', 'b210_1']: 28800 train / 3200 val packets
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] self-check exp71 (TPh): {'mean_group_delay_within_1': 1.0, 'mag_change': 3.631469494187087e-16, 'rows_checked': 64, 'num_vs_formula': 7.501534143727895e-05}
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] self-check only: done
+== 2026年 12月 05日 星期六 11:10:52 CST exp78l smoke
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      0s] device cuda, torch 2.6.0+cu124; self-check ramp vs roll (<= 1e-4): 4.77e-07; parameters (219147): 219147
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      0s] self-check exp67 (offset 0 == spectrum <= 1e-3; power kept <= 1e-4): 3.30e-07, 3.01e-07; train offsets (0, 0), test levels [(0, 0)]
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      0s] train ['pluto_1', 'b200_1', 'b200_mini_1', 'b210_1']: 28800 train / 3200 val packets
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      0s] self-check exp71 (TPh): {'mean_group_delay_within_1': 1.0, 'mag_change': 3.631469494187087e-16, 'rows_checked': 64, 'num_vs_formula': 7.501534143727895e-05}
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      1s] ep 1 train 2.3335 / 10.12%  val 2.3095 / 10.59%  lr 1.00e-04  0.3s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      1s] stop at epoch 1 (max_steps), best val loss 2.3095
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      1s] level 0,0: unseen mean 8.70
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      1s] test: rtl_1 8.7 | unseen mean 8.70
+[lora_run lora_TPh5_hortl_1R_hetero_s0_smoke      1s] DONE
+== 2026年 12月 05日 星期六 11:10:54 CST exp78l smoke ok
+== 2026年 12月 05日 星期六 11:10:54 CST run lora_T0_hortl_1R_hetero_s0
+[lora_run lora_T0_hortl_1R_hetero_s0      0s] device cuda, torch 2.6.0+cu124; self-check ramp vs roll (<= 1e-4): 4.77e-07; parameters (219147): 219147
+[lora_run lora_T0_hortl_1R_hetero_s0      0s] self-check exp67 (offset 0 == spectrum <= 1e-3; power kept <= 1e-4): 3.30e-07, 3.01e-07; train offsets (0, 0), test levels [(0, 0)]
+[lora_run lora_T0_hortl_1R_hetero_s0      0s] train ['pluto_1', 'b200_1', 'b200_mini_1', 'b210_1']: 28800 train / 3200 val packets
+[lora_run lora_T0_hortl_1R_hetero_s0      2s] ep 1 train 1.9499 / 21.75%  val 1.2444 / 49.97%  lr 1.00e-03  1.0s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0      2s] ep 2 train 1.2585 / 58.92%  val 0.7592 / 69.59%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0      3s] ep 3 train 0.9704 / 75.48%  val 0.6511 / 75.22%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0      4s] ep 4 train 0.8739 / 80.64%  val 0.4235 / 84.62%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0      5s] ep 5 train 0.8223 / 83.40%  val 0.4694 / 81.28%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0      6s] ep 6 train 0.7874 / 85.46%  val 0.3399 / 89.34%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0      6s] ep 7 train 0.7460 / 87.92%  val 0.3798 / 86.44%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0      7s] ep 8 train 0.7294 / 89.03%  val 0.3245 / 88.56%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0      8s] ep 9 train 0.7137 / 89.63%  val 0.2379 / 93.12%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0      9s] ep 10 train 0.6892 / 90.97%  val 0.2670 / 92.31%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0      9s] ep 11 train 0.6785 / 91.41%  val 0.2965 / 90.09%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     10s] ep 12 train 0.6743 / 92.05%  val 0.2866 / 90.62%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     11s] ep 13 train 0.6638 / 92.32%  val 0.3209 / 88.78%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     12s] ep 14 train 0.6501 / 93.17%  val 0.2468 / 92.94%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     13s] ep 15 train 0.6435 / 93.41%  val 0.2147 / 94.34%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     13s] ep 16 train 0.6472 / 93.11%  val 0.2213 / 94.06%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     14s] ep 17 train 0.6245 / 94.31%  val 0.1999 / 94.56%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     15s] ep 18 train 0.6210 / 94.52%  val 0.2970 / 91.09%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     16s] ep 19 train 0.6179 / 94.68%  val 0.2328 / 93.69%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     16s] ep 20 train 0.6173 / 94.62%  val 0.2011 / 94.94%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     17s] ep 21 train 0.6117 / 95.17%  val 0.1889 / 95.09%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     18s] ep 22 train 0.6184 / 94.67%  val 0.2132 / 94.03%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     19s] ep 23 train 0.6050 / 95.39%  val 0.1900 / 95.16%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     20s] ep 24 train 0.6088 / 95.29%  val 0.1864 / 95.16%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     20s] ep 25 train 0.5971 / 95.71%  val 0.1943 / 95.41%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     21s] ep 26 train 0.5895 / 96.11%  val 0.2278 / 93.69%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     22s] ep 27 train 0.5978 / 95.72%  val 0.1997 / 94.97%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     23s] ep 28 train 0.5985 / 95.62%  val 0.2916 / 92.16%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     24s] ep 29 train 0.5945 / 95.84%  val 0.1671 / 95.94%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     24s] ep 30 train 0.5981 / 95.61%  val 0.1707 / 96.03%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     25s] ep 31 train 0.5944 / 95.85%  val 0.2075 / 94.69%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     26s] ep 32 train 0.5783 / 96.65%  val 0.1624 / 96.75%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     27s] ep 33 train 0.5797 / 96.49%  val 0.1600 / 96.56%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     27s] ep 34 train 0.5716 / 97.02%  val 0.2153 / 94.41%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     28s] ep 35 train 0.5754 / 96.75%  val 0.1919 / 95.59%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     29s] ep 36 train 0.5874 / 96.20%  val 0.1594 / 96.59%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     30s] ep 37 train 0.5792 / 96.72%  val 0.1664 / 96.56%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     31s] ep 38 train 0.5814 / 96.50%  val 0.1765 / 96.16%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     31s] ep 39 train 0.5665 / 97.24%  val 0.1551 / 96.66%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     32s] ep 40 train 0.5730 / 97.01%  val 0.1667 / 96.22%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     33s] ep 41 train 0.5695 / 97.06%  val 0.1444 / 97.28%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     34s] ep 42 train 0.5679 / 97.14%  val 0.1406 / 97.41%  lr 1.00e-03  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     34s] ep 43 train 0.5693 / 97.03%  val 0.1495 / 97.06%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     35s] ep 44 train 0.5743 / 96.77%  val 0.1850 / 95.81%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     36s] ep 45 train 0.5721 / 96.92%  val 0.1926 / 95.19%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     37s] ep 46 train 0.5673 / 97.19%  val 0.1537 / 96.81%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     38s] ep 47 train 0.5699 / 97.10%  val 0.1980 / 95.09%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     38s] ep 48 train 0.5614 / 97.50%  val 0.1637 / 96.59%  lr 1.00e-03  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     39s] ep 49 train 0.5262 / 99.16%  val 0.1205 / 98.19%  lr 1.00e-04  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     40s] ep 50 train 0.5222 / 99.32%  val 0.1197 / 98.31%  lr 1.00e-04  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     41s] ep 51 train 0.5188 / 99.51%  val 0.1188 / 98.31%  lr 1.00e-04  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     42s] ep 52 train 0.5185 / 99.56%  val 0.1174 / 98.34%  lr 1.00e-04  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     42s] ep 53 train 0.5176 / 99.55%  val 0.1176 / 98.34%  lr 1.00e-04  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     43s] ep 54 train 0.5170 / 99.54%  val 0.1175 / 98.25%  lr 1.00e-04  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     44s] ep 55 train 0.5169 / 99.55%  val 0.1206 / 98.28%  lr 1.00e-04  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     45s] ep 56 train 0.5180 / 99.55%  val 0.1189 / 98.19%  lr 1.00e-04  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     45s] ep 57 train 0.5173 / 99.54%  val 0.1180 / 98.34%  lr 1.00e-04  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     46s] ep 58 train 0.5164 / 99.58%  val 0.1223 / 98.28%  lr 1.00e-04  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     47s] ep 59 train 0.5146 / 99.67%  val 0.1148 / 98.31%  lr 1.00e-05  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     48s] ep 60 train 0.5143 / 99.67%  val 0.1150 / 98.41%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     49s] ep 61 train 0.5134 / 99.72%  val 0.1151 / 98.47%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     49s] ep 62 train 0.5138 / 99.68%  val 0.1154 / 98.44%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     50s] ep 63 train 0.5140 / 99.69%  val 0.1147 / 98.41%  lr 1.00e-05  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     51s] ep 64 train 0.5127 / 99.75%  val 0.1148 / 98.31%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     52s] ep 65 train 0.5137 / 99.69%  val 0.1142 / 98.53%  lr 1.00e-05  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     53s] ep 66 train 0.5131 / 99.75%  val 0.1152 / 98.31%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     53s] ep 67 train 0.5131 / 99.73%  val 0.1152 / 98.38%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     54s] ep 68 train 0.5133 / 99.74%  val 0.1162 / 98.38%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     55s] ep 69 train 0.5133 / 99.71%  val 0.1148 / 98.38%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     56s] ep 70 train 0.5129 / 99.77%  val 0.1150 / 98.44%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     56s] ep 71 train 0.5129 / 99.74%  val 0.1141 / 98.47%  lr 1.00e-05  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     57s] ep 72 train 0.5130 / 99.75%  val 0.1146 / 98.44%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     58s] ep 73 train 0.5126 / 99.74%  val 0.1147 / 98.41%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     59s] ep 74 train 0.5132 / 99.73%  val 0.1153 / 98.41%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     60s] ep 75 train 0.5134 / 99.68%  val 0.1141 / 98.47%  lr 1.00e-05  0.8s  * best
+[lora_run lora_T0_hortl_1R_hetero_s0     60s] ep 76 train 0.5132 / 99.72%  val 0.1148 / 98.41%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     61s] ep 77 train 0.5124 / 99.77%  val 0.1149 / 98.44%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     62s] ep 78 train 0.5126 / 99.76%  val 0.1145 / 98.53%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     63s] ep 79 train 0.5130 / 99.73%  val 0.1155 / 98.47%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     64s] ep 80 train 0.5125 / 99.74%  val 0.1154 / 98.34%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     64s] ep 81 train 0.5124 / 99.77%  val 0.1149 / 98.44%  lr 1.00e-05  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     65s] ep 82 train 0.5124 / 99.76%  val 0.1146 / 98.44%  lr 1.00e-06  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     66s] ep 83 train 0.5121 / 99.80%  val 0.1146 / 98.44%  lr 1.00e-06  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     67s] ep 84 train 0.5118 / 99.79%  val 0.1146 / 98.50%  lr 1.00e-06  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     67s] ep 85 train 0.5123 / 99.75%  val 0.1148 / 98.47%  lr 1.00e-06  0.8s
+[lora_run lora_T0_hortl_1R_hetero_s0     67s] stop at epoch 85 (early stopping), best val loss 0.1141
+[lora_run lora_T0_hortl_1R_hetero_s0     67s] level 0,0: unseen mean 74.30
+[lora_run lora_T0_hortl_1R_hetero_s0     67s] test: rtl_1 74.3 | unseen mean 74.30
+[lora_run lora_T0_hortl_1R_hetero_s0     67s] DONE
+== 2026年 12月 05日 星期六 11:12:03 CST run lora_TPh5_hortl_1R_hetero_s0
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] device cuda, torch 2.6.0+cu124; self-check ramp vs roll (<= 1e-4): 4.77e-07; parameters (219147): 219147
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] self-check exp67 (offset 0 == spectrum <= 1e-3; power kept <= 1e-4): 3.30e-07, 3.01e-07; train offsets (0, 0), test levels [(0, 0)]
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] train ['pluto_1', 'b200_1', 'b200_mini_1', 'b210_1']: 28800 train / 3200 val packets
+[lora_run lora_TPh5_hortl_1R_hetero_s0      0s] self-check exp71 (TPh): {'mean_group_delay_within_1': 1.0, 'mag_change': 3.631469494187087e-16, 'rows_checked': 64, 'num_vs_formula': 7.501534143727895e-05}
+[lora_run lora_TPh5_hortl_1R_hetero_s0      2s] ep 1 train 1.9729 / 20.31%  val 1.3989 / 41.97%  lr 1.00e-03  1.1s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0      3s] ep 2 train 1.4186 / 49.56%  val 0.9704 / 60.50%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0      4s] ep 3 train 1.2086 / 61.53%  val 0.7242 / 70.47%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0      5s] ep 4 train 1.1038 / 68.35%  val 0.5754 / 77.38%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0      6s] ep 5 train 1.0379 / 71.67%  val 0.6154 / 76.03%  lr 1.00e-03  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0      6s] ep 6 train 0.9912 / 74.60%  val 0.4923 / 82.19%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0      7s] ep 7 train 0.9389 / 77.63%  val 0.4846 / 81.72%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0      8s] ep 8 train 0.9292 / 78.41%  val 0.4459 / 83.44%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0      9s] ep 9 train 0.8975 / 79.89%  val 0.3966 / 86.59%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     10s] ep 10 train 0.8738 / 81.40%  val 0.5095 / 80.47%  lr 1.00e-03  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     11s] ep 11 train 0.8478 / 82.92%  val 0.3861 / 87.38%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     12s] ep 12 train 0.8329 / 83.69%  val 0.3183 / 90.16%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     13s] ep 13 train 0.8133 / 84.45%  val 0.4104 / 85.19%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     14s] ep 14 train 0.8110 / 84.70%  val 0.3413 / 88.44%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     15s] ep 15 train 0.8055 / 85.16%  val 0.2966 / 90.88%  lr 1.00e-03  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     16s] ep 16 train 0.7897 / 86.08%  val 0.3273 / 88.69%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     17s] ep 17 train 0.7720 / 86.95%  val 0.2931 / 90.59%  lr 1.00e-03  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     18s] ep 18 train 0.7723 / 86.66%  val 0.2799 / 91.78%  lr 1.00e-03  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     19s] ep 19 train 0.7738 / 86.98%  val 0.2668 / 92.25%  lr 1.00e-03  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     20s] ep 20 train 0.7508 / 87.88%  val 0.2562 / 92.09%  lr 1.00e-03  1.1s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     21s] ep 21 train 0.7536 / 87.91%  val 0.2870 / 90.69%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     22s] ep 22 train 0.7479 / 88.32%  val 0.3132 / 90.16%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     23s] ep 23 train 0.7459 / 88.16%  val 0.3085 / 90.75%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     24s] ep 24 train 0.7370 / 88.53%  val 0.2987 / 90.44%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     25s] ep 25 train 0.7315 / 89.00%  val 0.2624 / 92.09%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     26s] ep 26 train 0.7251 / 89.26%  val 0.2868 / 90.91%  lr 1.00e-03  1.0s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     27s] ep 27 train 0.6619 / 92.59%  val 0.1722 / 96.28%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     28s] ep 28 train 0.6462 / 93.45%  val 0.1677 / 96.38%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     29s] ep 29 train 0.6431 / 93.69%  val 0.1635 / 96.25%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     30s] ep 30 train 0.6375 / 93.76%  val 0.1629 / 96.34%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     31s] ep 31 train 0.6352 / 93.90%  val 0.1576 / 96.53%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     32s] ep 32 train 0.6370 / 93.88%  val 0.1594 / 96.38%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     33s] ep 33 train 0.6339 / 94.08%  val 0.1616 / 96.34%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     34s] ep 34 train 0.6318 / 94.00%  val 0.1615 / 96.28%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     35s] ep 35 train 0.6307 / 94.23%  val 0.1598 / 96.62%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     35s] ep 36 train 0.6297 / 94.24%  val 0.1539 / 96.28%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     36s] ep 37 train 0.6287 / 94.18%  val 0.1571 / 96.53%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     37s] ep 38 train 0.6263 / 94.34%  val 0.1563 / 96.59%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     38s] ep 39 train 0.6258 / 94.34%  val 0.1632 / 96.34%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     39s] ep 40 train 0.6240 / 94.53%  val 0.1498 / 96.81%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     40s] ep 41 train 0.6242 / 94.44%  val 0.1554 / 96.62%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     41s] ep 42 train 0.6197 / 94.75%  val 0.1484 / 97.06%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     42s] ep 43 train 0.6193 / 94.85%  val 0.1530 / 96.91%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     43s] ep 44 train 0.6188 / 94.74%  val 0.1499 / 96.81%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     44s] ep 45 train 0.6164 / 94.83%  val 0.1486 / 96.81%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     45s] ep 46 train 0.6210 / 94.55%  val 0.1492 / 96.94%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     46s] ep 47 train 0.6163 / 94.85%  val 0.1473 / 96.91%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     47s] ep 48 train 0.6154 / 94.90%  val 0.1605 / 96.34%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     47s] ep 49 train 0.6144 / 95.00%  val 0.1498 / 96.66%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     48s] ep 50 train 0.6144 / 95.00%  val 0.1462 / 97.25%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     49s] ep 51 train 0.6116 / 95.08%  val 0.1415 / 97.19%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     50s] ep 52 train 0.6118 / 95.01%  val 0.1594 / 96.59%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     51s] ep 53 train 0.6129 / 95.10%  val 0.1466 / 97.06%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     52s] ep 54 train 0.6127 / 94.94%  val 0.1560 / 96.47%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     53s] ep 55 train 0.6101 / 95.10%  val 0.1442 / 97.38%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     54s] ep 56 train 0.6096 / 95.03%  val 0.1446 / 97.12%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     55s] ep 57 train 0.6077 / 95.33%  val 0.1456 / 96.97%  lr 1.00e-04  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     56s] ep 58 train 0.6008 / 95.65%  val 0.1361 / 97.56%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     57s] ep 59 train 0.5980 / 95.72%  val 0.1358 / 97.50%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     58s] ep 60 train 0.5960 / 95.87%  val 0.1345 / 97.69%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     58s] ep 61 train 0.5974 / 95.94%  val 0.1354 / 97.53%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     59s] ep 62 train 0.5977 / 95.76%  val 0.1342 / 97.62%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     60s] ep 63 train 0.5950 / 95.85%  val 0.1341 / 97.53%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     61s] ep 64 train 0.5970 / 95.80%  val 0.1331 / 97.53%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     62s] ep 65 train 0.5963 / 95.94%  val 0.1336 / 97.72%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     63s] ep 66 train 0.5942 / 95.88%  val 0.1340 / 97.75%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     64s] ep 67 train 0.5973 / 95.83%  val 0.1335 / 97.62%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     65s] ep 68 train 0.5955 / 95.90%  val 0.1321 / 97.72%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     66s] ep 69 train 0.5960 / 95.87%  val 0.1322 / 97.62%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     67s] ep 70 train 0.5951 / 95.98%  val 0.1319 / 97.69%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     68s] ep 71 train 0.5932 / 96.03%  val 0.1318 / 97.72%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     69s] ep 72 train 0.5967 / 95.93%  val 0.1321 / 97.56%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     69s] ep 73 train 0.5964 / 95.88%  val 0.1313 / 97.69%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     70s] ep 74 train 0.5944 / 95.97%  val 0.1299 / 97.78%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     71s] ep 75 train 0.5977 / 95.84%  val 0.1310 / 97.69%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     72s] ep 76 train 0.5940 / 95.86%  val 0.1307 / 97.78%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     73s] ep 77 train 0.5956 / 95.87%  val 0.1299 / 97.75%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     74s] ep 78 train 0.5924 / 96.15%  val 0.1308 / 97.75%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     75s] ep 79 train 0.5933 / 96.06%  val 0.1304 / 97.72%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     76s] ep 80 train 0.5936 / 95.98%  val 0.1304 / 97.72%  lr 1.00e-05  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     77s] ep 81 train 0.5943 / 95.99%  val 0.1300 / 97.78%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     78s] ep 82 train 0.5925 / 96.10%  val 0.1298 / 97.75%  lr 1.00e-06  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     79s] ep 83 train 0.5923 / 96.03%  val 0.1299 / 97.78%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     80s] ep 84 train 0.5931 / 96.01%  val 0.1299 / 97.75%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     80s] ep 85 train 0.5937 / 95.92%  val 0.1297 / 97.78%  lr 1.00e-06  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     81s] ep 86 train 0.5918 / 96.13%  val 0.1299 / 97.84%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     82s] ep 87 train 0.5923 / 96.08%  val 0.1298 / 97.84%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     83s] ep 88 train 0.5925 / 96.07%  val 0.1300 / 97.78%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     84s] ep 89 train 0.5932 / 96.00%  val 0.1297 / 97.75%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     85s] ep 90 train 0.5890 / 96.18%  val 0.1297 / 97.75%  lr 1.00e-06  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     86s] ep 91 train 0.5925 / 96.02%  val 0.1295 / 97.69%  lr 1.00e-06  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     87s] ep 92 train 0.5911 / 96.17%  val 0.1293 / 97.75%  lr 1.00e-06  0.9s  * best
+[lora_run lora_TPh5_hortl_1R_hetero_s0     88s] ep 93 train 0.5919 / 95.99%  val 0.1296 / 97.75%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     89s] ep 94 train 0.5916 / 96.07%  val 0.1297 / 97.69%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     90s] ep 95 train 0.5932 / 96.02%  val 0.1295 / 97.72%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     91s] ep 96 train 0.5936 / 95.95%  val 0.1295 / 97.75%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     92s] ep 97 train 0.5907 / 96.21%  val 0.1295 / 97.72%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     92s] ep 98 train 0.5925 / 96.06%  val 0.1297 / 97.72%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     93s] ep 99 train 0.5905 / 96.15%  val 0.1297 / 97.78%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     94s] ep 100 train 0.5914 / 96.14%  val 0.1299 / 97.75%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     95s] ep 101 train 0.5907 / 96.11%  val 0.1298 / 97.75%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     96s] ep 102 train 0.5922 / 96.12%  val 0.1297 / 97.72%  lr 1.00e-06  0.9s
+[lora_run lora_TPh5_hortl_1R_hetero_s0     96s] stop at epoch 102 (early stopping), best val loss 0.1293
+[lora_run lora_TPh5_hortl_1R_hetero_s0     96s] level 0,0: unseen mean 67.50
+[lora_run lora_TPh5_hortl_1R_hetero_s0     96s] test: rtl_1 67.5 | unseen mean 67.50
+[lora_run lora_TPh5_hortl_1R_hetero_s0     96s] DONE
+== 2026年 12月 05日 星期六 11:13:40 CST run lora_TPh10_hortl_1R_hetero_s0
+[lora_run lora_TPh10_hortl_1R_hetero_s0      0s] device cuda, torch 2.6.0+cu124; self-check ramp vs roll (<= 1e-4): 4.77e-07; parameters (219147): 219147
+[lora_run lora_TPh10_hortl_1R_hetero_s0      0s] self-check exp67 (offset 0 == spectrum <= 1e-3; power kept <= 1e-4): 3.30e-07, 3.01e-07; train offsets (0, 0), test levels [(0, 0)]
+[lora_run lora_TPh10_hortl_1R_hetero_s0      0s] train ['pluto_1', 'b200_1', 'b200_mini_1', 'b210_1']: 28800 train / 3200 val packets
+[lora_run lora_TPh10_hortl_1R_hetero_s0      0s] self-check exp71 (TPh): {'mean_group_delay_within_1': 1.0, 'mag_change': 3.631469494187087e-16, 'rows_checked': 64, 'num_vs_formula': 7.501534143727895e-05}
+[lora_run lora_TPh10_hortl_1R_hetero_s0      2s] ep 1 train 1.9788 / 20.00%  val 1.4155 / 42.66%  lr 1.00e-03  1.2s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0      3s] ep 2 train 1.4598 / 46.70%  val 0.9178 / 63.53%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0      4s] ep 3 train 1.2297 / 60.53%  val 0.7534 / 70.44%  lr 1.00e-03  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0      5s] ep 4 train 1.1116 / 68.27%  val 0.5893 / 77.75%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0      6s] ep 5 train 1.0326 / 73.21%  val 0.5731 / 78.91%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0      7s] ep 6 train 0.9872 / 75.30%  val 0.5386 / 80.56%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0      7s] ep 7 train 0.9626 / 77.02%  val 0.4312 / 86.09%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0      8s] ep 8 train 0.9223 / 78.92%  val 0.4075 / 86.62%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0      9s] ep 9 train 0.9014 / 80.05%  val 0.3905 / 87.22%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     10s] ep 10 train 0.8852 / 80.97%  val 0.3771 / 88.22%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     11s] ep 11 train 0.8776 / 81.48%  val 0.4649 / 82.84%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     12s] ep 12 train 0.8639 / 81.87%  val 0.3929 / 87.47%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     13s] ep 13 train 0.8496 / 82.69%  val 0.4391 / 84.94%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     14s] ep 14 train 0.8363 / 83.60%  val 0.3659 / 87.88%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     15s] ep 15 train 0.8231 / 84.33%  val 0.3377 / 88.81%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     16s] ep 16 train 0.8291 / 83.96%  val 0.3547 / 88.34%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     16s] ep 17 train 0.8096 / 84.92%  val 0.3083 / 89.66%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     17s] ep 18 train 0.8121 / 84.65%  val 0.3655 / 87.78%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     18s] ep 19 train 0.8103 / 84.87%  val 0.3314 / 89.25%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     19s] ep 20 train 0.7967 / 85.48%  val 0.2865 / 91.59%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     20s] ep 21 train 0.7779 / 86.60%  val 0.2797 / 91.06%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     21s] ep 22 train 0.7760 / 86.74%  val 0.2632 / 92.50%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     22s] ep 23 train 0.7697 / 87.02%  val 0.3185 / 89.97%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     23s] ep 24 train 0.7781 / 86.49%  val 0.3215 / 89.97%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     24s] ep 25 train 0.7548 / 87.68%  val 0.2526 / 93.22%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     24s] ep 26 train 0.7449 / 88.27%  val 0.2436 / 92.88%  lr 1.00e-03  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     25s] ep 27 train 0.7355 / 88.77%  val 0.2529 / 92.53%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     26s] ep 28 train 0.7336 / 88.90%  val 0.2717 / 92.28%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     27s] ep 29 train 0.7201 / 89.59%  val 0.2189 / 94.16%  lr 1.00e-03  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     28s] ep 30 train 0.7174 / 89.70%  val 0.2296 / 92.84%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     29s] ep 31 train 0.7146 / 89.91%  val 0.2213 / 93.91%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     30s] ep 32 train 0.7122 / 89.99%  val 0.2406 / 92.91%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     31s] ep 33 train 0.7085 / 90.27%  val 0.2583 / 92.41%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     32s] ep 34 train 0.7034 / 90.43%  val 0.2570 / 92.47%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     33s] ep 35 train 0.6891 / 91.23%  val 0.1920 / 94.88%  lr 1.00e-03  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     34s] ep 36 train 0.6939 / 90.88%  val 0.2133 / 94.50%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     35s] ep 37 train 0.6936 / 90.77%  val 0.2080 / 94.47%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     36s] ep 38 train 0.6861 / 91.51%  val 0.2325 / 93.19%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     37s] ep 39 train 0.6777 / 91.58%  val 0.1870 / 94.88%  lr 1.00e-03  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     38s] ep 40 train 0.6846 / 91.32%  val 0.2165 / 93.88%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     39s] ep 41 train 0.6762 / 91.90%  val 0.2144 / 94.16%  lr 1.00e-03  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     40s] ep 42 train 0.6779 / 91.58%  val 0.1967 / 95.28%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     41s] ep 43 train 0.6720 / 92.00%  val 0.2041 / 94.41%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     42s] ep 44 train 0.6664 / 92.33%  val 0.2045 / 94.78%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     43s] ep 45 train 0.6644 / 92.34%  val 0.2285 / 93.75%  lr 1.00e-03  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     44s] ep 46 train 0.6166 / 94.94%  val 0.1451 / 97.16%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     45s] ep 47 train 0.6013 / 95.61%  val 0.1409 / 97.53%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     46s] ep 48 train 0.5964 / 95.80%  val 0.1391 / 97.22%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     47s] ep 49 train 0.5942 / 95.97%  val 0.1353 / 97.28%  lr 1.00e-04  1.1s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     48s] ep 50 train 0.5932 / 95.97%  val 0.1329 / 97.69%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     49s] ep 51 train 0.5898 / 96.17%  val 0.1311 / 97.59%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     50s] ep 52 train 0.5872 / 96.22%  val 0.1328 / 97.81%  lr 1.00e-04  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     51s] ep 53 train 0.5914 / 96.03%  val 0.1414 / 97.06%  lr 1.00e-04  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     52s] ep 54 train 0.5861 / 96.29%  val 0.1310 / 97.62%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     53s] ep 55 train 0.5862 / 96.29%  val 0.1311 / 97.50%  lr 1.00e-04  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     54s] ep 56 train 0.5853 / 96.31%  val 0.1283 / 97.75%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     55s] ep 57 train 0.5837 / 96.43%  val 0.1284 / 97.91%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     56s] ep 58 train 0.5821 / 96.47%  val 0.1265 / 97.72%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     57s] ep 59 train 0.5834 / 96.39%  val 0.1268 / 97.75%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     57s] ep 60 train 0.5780 / 96.73%  val 0.1238 / 98.12%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     58s] ep 61 train 0.5800 / 96.66%  val 0.1226 / 97.94%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     59s] ep 62 train 0.5808 / 96.56%  val 0.1239 / 97.94%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     60s] ep 63 train 0.5775 / 96.76%  val 0.1237 / 98.00%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     61s] ep 64 train 0.5774 / 96.71%  val 0.1183 / 98.22%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     62s] ep 65 train 0.5756 / 96.89%  val 0.1215 / 98.03%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     63s] ep 66 train 0.5753 / 96.73%  val 0.1196 / 98.09%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     64s] ep 67 train 0.5725 / 96.95%  val 0.1186 / 98.19%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     65s] ep 68 train 0.5744 / 96.82%  val 0.1176 / 98.31%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     66s] ep 69 train 0.5700 / 97.06%  val 0.1164 / 98.31%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     66s] ep 70 train 0.5716 / 96.89%  val 0.1145 / 98.47%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     67s] ep 71 train 0.5734 / 96.99%  val 0.1177 / 98.34%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     68s] ep 72 train 0.5717 / 97.03%  val 0.1158 / 98.38%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     69s] ep 73 train 0.5713 / 96.97%  val 0.1149 / 98.25%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     70s] ep 74 train 0.5684 / 97.10%  val 0.1163 / 98.44%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     71s] ep 75 train 0.5700 / 97.12%  val 0.1142 / 98.50%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     72s] ep 76 train 0.5675 / 97.16%  val 0.1123 / 98.47%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     73s] ep 77 train 0.5678 / 97.15%  val 0.1187 / 98.34%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     74s] ep 78 train 0.5664 / 97.26%  val 0.1141 / 98.44%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     74s] ep 79 train 0.5655 / 97.31%  val 0.1119 / 98.38%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     75s] ep 80 train 0.5641 / 97.35%  val 0.1161 / 98.25%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     76s] ep 81 train 0.5620 / 97.45%  val 0.1079 / 98.69%  lr 1.00e-04  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     77s] ep 82 train 0.5645 / 97.35%  val 0.1092 / 98.72%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     78s] ep 83 train 0.5639 / 97.48%  val 0.1137 / 98.31%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     79s] ep 84 train 0.5617 / 97.47%  val 0.1102 / 98.47%  lr 1.00e-04  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     80s] ep 85 train 0.5634 / 97.43%  val 0.1065 / 98.84%  lr 1.00e-04  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     81s] ep 86 train 0.5627 / 97.45%  val 0.1134 / 98.62%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     82s] ep 87 train 0.5611 / 97.46%  val 0.1113 / 98.44%  lr 1.00e-04  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     83s] ep 88 train 0.5617 / 97.43%  val 0.1079 / 98.59%  lr 1.00e-04  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     84s] ep 89 train 0.5624 / 97.43%  val 0.1077 / 98.50%  lr 1.00e-04  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     85s] ep 90 train 0.5594 / 97.58%  val 0.1083 / 98.72%  lr 1.00e-04  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     86s] ep 91 train 0.5622 / 97.44%  val 0.1118 / 98.66%  lr 1.00e-04  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     87s] ep 92 train 0.5522 / 98.00%  val 0.1031 / 98.78%  lr 1.00e-05  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     88s] ep 93 train 0.5505 / 98.03%  val 0.1023 / 98.81%  lr 1.00e-05  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     89s] ep 94 train 0.5499 / 98.08%  val 0.1010 / 98.97%  lr 1.00e-05  1.0s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     90s] ep 95 train 0.5491 / 98.01%  val 0.1006 / 98.88%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     91s] ep 96 train 0.5513 / 97.95%  val 0.1006 / 98.94%  lr 1.00e-05  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     91s] ep 97 train 0.5482 / 98.20%  val 0.1007 / 98.91%  lr 1.00e-05  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     92s] ep 98 train 0.5497 / 98.07%  val 0.1016 / 98.88%  lr 1.00e-05  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     93s] ep 99 train 0.5511 / 97.95%  val 0.1001 / 98.91%  lr 1.00e-05  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0     94s] ep 100 train 0.5486 / 98.11%  val 0.1007 / 98.91%  lr 1.00e-05  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     95s] ep 101 train 0.5497 / 98.04%  val 0.1006 / 98.94%  lr 1.00e-05  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     96s] ep 102 train 0.5524 / 97.95%  val 0.1013 / 98.88%  lr 1.00e-05  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     97s] ep 103 train 0.5512 / 97.99%  val 0.1008 / 98.91%  lr 1.00e-05  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     98s] ep 104 train 0.5502 / 97.97%  val 0.1003 / 98.88%  lr 1.00e-05  1.0s
+[lora_run lora_TPh10_hortl_1R_hetero_s0     99s] ep 105 train 0.5504 / 98.03%  val 0.1001 / 98.81%  lr 1.00e-05  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    100s] ep 106 train 0.5490 / 98.08%  val 0.0997 / 98.91%  lr 1.00e-06  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0    101s] ep 107 train 0.5482 / 98.12%  val 0.0998 / 98.91%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    102s] ep 108 train 0.5498 / 98.04%  val 0.0996 / 98.88%  lr 1.00e-06  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0    103s] ep 109 train 0.5482 / 98.10%  val 0.0994 / 98.94%  lr 1.00e-06  0.9s  * best
+[lora_run lora_TPh10_hortl_1R_hetero_s0    103s] ep 110 train 0.5455 / 98.23%  val 0.0997 / 98.91%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    104s] ep 111 train 0.5484 / 98.17%  val 0.0997 / 98.97%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    105s] ep 112 train 0.5499 / 98.10%  val 0.0996 / 98.91%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    106s] ep 113 train 0.5476 / 98.24%  val 0.0995 / 98.91%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    107s] ep 114 train 0.5467 / 98.23%  val 0.0995 / 98.94%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    108s] ep 115 train 0.5493 / 98.05%  val 0.0996 / 98.97%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    109s] ep 116 train 0.5482 / 98.12%  val 0.0996 / 98.94%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    110s] ep 117 train 0.5483 / 98.11%  val 0.0998 / 98.97%  lr 1.00e-06  0.9s
+[lora_run lora_TPh10_hortl_1R_hetero_s0    111s] ep 118 train 0.5494 / 98.02%  val 0.0996 / 98.94%  lr 1.00e-06  0.9s

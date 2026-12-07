@@ -1,0 +1,40 @@
+=== stage A, ManyRx seed 2023, fold 0 only; models ['T0', 'TA', 'TK', 'TKP']
+   accuracy, all | aligned / late / truncated / weak / no L-STF
+   CR  T0     93.42 |  95.42   97.60   94.27   48.50   32.46 | receivers min 90.5 p10 91.4 median 92.7
+   CR  TA     96.35 |  97.01   98.80   97.33   89.47   61.99 | receivers min 91.0 p10 93.4 median 97.0
+   CR  TK     95.91 |  96.80   98.92   96.39   87.97   53.22 | receivers min 91.8 p10 94.3 median 96.1
+   CR  TKP    95.01 |  96.65   99.14   95.29   65.41   37.43 | receivers min 88.8 p10 91.6 median 95.7
+   CRD T0     91.22 |  92.45   95.76   93.47   50.00   38.46 | receivers min 81.6 p10 86.5 median 92.1
+   CRD TA     95.10 |  95.58   97.99   95.56   86.67   63.55 | receivers min 89.2 p10 90.5 median 96.0
+   CRD TK     95.20 |  95.75   98.17   95.56   87.50   60.20 | receivers min 88.5 p10 90.0 median 96.6
+   CRD TKP    90.97 |  91.12   98.22   94.08   69.58   47.83 | receivers min 80.7 p10 86.2 median 91.8
+   differences (bootstrap over 8 receivers)
+   TKP  - TA   all      CR -1.34 [-2.24, -0.49]  CRD -4.13 [-7.03, -1.22]
+   TKP  - TA   aligned  CR -0.35 [-1.07, +0.17]  CRD -4.45 [-7.79, -1.33]
+   TKP  - TA   late     CR +0.34 [-0.27, +0.92]  CRD +0.23 [-1.14, +2.12]
+   TKP  - TA   no L-STF CR -24.56 [-30.42, -15.29]  CRD -15.72 [-19.29, -5.15]
+   TKP  - T0   all      CR +1.59 [-0.02, +2.88]  CRD -0.25 [-1.33, +0.79]
+   TKP  - T0   aligned  CR +1.23 [-0.79, +2.91]  CRD -1.33 [-2.73, -0.02]
+   TKP  - T0   late     CR +1.54 [+0.81, +2.36]  CRD +2.47 [+1.78, +3.23]
+   TKP  - T0   no L-STF CR +4.97 [+1.08, +11.37]  CRD +9.36 [+2.30, +11.75]
+   TA   - T0   all      CR +2.93 [+1.55, +4.09]  CRD +3.88 [+0.84, +6.84]
+   TA   - T0   aligned  CR +1.59 [+0.10, +3.04]  CRD +3.13 [-0.06, +6.48]
+   TA   - T0   late     CR +1.20 [+0.48, +1.84]  CRD +2.24 [+0.75, +3.63]
+   TA   - T0   no L-STF CR +29.53 [+22.98, +34.83]  CRD +25.08 [+9.47, +30.58]
+   TKP  - TK   all      CR -0.90 [-2.15, +0.49]  CRD -4.23 [-6.81, -1.54]
+   TKP  - TK   aligned  CR -0.15 [-1.54, +1.35]  CRD -4.62 [-7.59, -1.66]
+   TKP  - TK   late     CR +0.23 [-0.26, +0.89]  CRD +0.06 [-0.97, +1.35]
+   TKP  - TK   no L-STF CR -15.79 [-21.74, -7.39]  CRD -12.37 [-15.45, -1.08]
+   late windows by detector offset D (1-10 / 11-20 / > 20), accuracy:
+   CR : T0 94.1 / 99.4 / 95.9; TA 98.7 / 100.0 / 97.1; TK 98.7 / 99.7 / 97.9; TKP 98.7 / 99.9 / 98.2
+      late by transmitter (n >= 30, diagnostic only), TA / TKP: tx4 100.0/98.3; tx9 99.9/100.0
+   CRD: T0 95.0 / 99.2 / 88.4; TA 94.0 / 100.0 / 95.2; TK 94.0 / 99.4 / 97.1; TKP 96.0 / 99.5 / 96.3
+      late by transmitter (n >= 30, diagnostic only), TA / TKP: tx4 78.8/78.8; tx5 97.0/97.0; tx6 87.1/64.5; tx8 100.0/100.0; tx9 99.9/99.7
+   tau of TK: CR corr 0.107 slope 0.121 aligned spread 6.9; CRD corr 0.156 slope 0.167 aligned spread 6.1
+   tau of TKP: CR corr 0.967 slope 1.037 aligned spread 2.8; CRD corr 0.971 slope 1.072 aligned spread 2.6
+   CR clean / zero-padded shift 8 / 16 (mean over folds): T0 93.42 / 83.06 / 53.87; TA 96.35 / 95.68 / 94.99; TK 95.91 / 94.69 / 90.80; TKP 95.02 / 93.75 / 86.48
+   per fold TKP (CR / CRD / shift 16; start-up tracking corr, slope): r0 95.02 / 90.97 / 86.48 (0.863, 1.131)
+   training (epochs / best, minutes): TKP|r0 24/14, 0.5
+=== readings (registered)
+   fold-0 rule (TKP fold-0 CR >= 94.89 and CRD >= 93.16): CR 95.02, CRD 90.97 -> FAIL
+   -> fold-0 rule failed: criteria not evaluated

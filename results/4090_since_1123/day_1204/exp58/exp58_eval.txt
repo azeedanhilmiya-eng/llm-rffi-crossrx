@@ -1,0 +1,74 @@
+mode: 4 folds; models ['T0', 'TA', 'TK', 'TKA', 'TKF']
+=== ManyRx, folds pooled: accuracy, all | aligned / late / truncated / weak / no L-STF
+   CR  T0      90.63 |  96.38   87.63   93.68   43.37   34.81 | receivers min 70.0 p10 81.1 median 92.6
+   CR  TA      93.52 |  97.07   93.19   96.80   72.17   50.69 | receivers min 72.2 p10 83.2 median 96.6
+   CR  TK      92.54 |  96.46   91.04   96.39   69.65   47.11 | receivers min 71.5 p10 81.7 median 95.6
+   CR  TKA     93.14 |  96.68   93.69   96.96   71.68   47.78 | receivers min 74.0 p10 83.3 median 95.7
+   CR  TKF     85.36 |  91.16   78.93   84.14   48.41   39.37 | receivers min 61.5 p10 66.9 median 89.8
+   CR  ASKNet  91.26 |  96.83   88.97   95.36   53.95   30.91 | receivers min 73.0 p10 82.1 median 93.4
+   CRD T0      88.11 |  93.82   85.81   93.85   38.78   35.17 | receivers min 58.1 p10 79.1 median 90.5
+   CRD TA      92.53 |  96.44   92.32   97.73   70.24   48.25 | receivers min 73.5 p10 83.0 median 94.3
+   CRD TK      91.67 |  95.99   89.13   97.14   69.43   46.63 | receivers min 71.0 p10 81.3 median 93.5
+   CRD TKA     92.53 |  96.39   92.63   97.76   73.74   47.06 | receivers min 72.1 p10 84.3 median 93.5
+   CRD TKF     84.51 |  91.19   76.39   84.29   47.48   36.62 | receivers min 64.0 p10 71.8 median 86.4
+   CRD ASKNet  88.55 |  93.62   88.26   95.00   52.60   33.76 | receivers min 64.4 p10 80.5 median 88.8
+   differences (bootstrap over 32 receivers)
+   TK  - TA     all      CR -0.98 [-1.48, -0.51]  CRD -0.86 [-1.60, -0.13]
+   TK  - TA     aligned  CR -0.61 [-1.12, -0.17]  CRD -0.44 [-1.23, +0.34]
+   TK  - TA     late     CR -2.14 [-3.77, -0.68]  CRD -3.19 [-5.22, -1.37]
+   TK  - TA     no L-STF CR -3.58 [-6.43, -0.83]  CRD -1.62 [-4.56, +1.40]
+   TK  - T0     all      CR +1.91 [+1.23, +2.62]  CRD +3.55 [+2.47, +4.70]
+   TK  - T0     aligned  CR +0.08 [-0.55, +0.79]  CRD +2.17 [+0.81, +3.60]
+   TK  - T0     late     CR +3.42 [+0.93, +5.88]  CRD +3.32 [+1.12, +5.30]
+   TK  - T0     no L-STF CR +12.31 [+8.68, +16.24]  CRD +11.45 [+8.30, +15.12]
+   TA  - T0     all      CR +2.89 [+2.24, +3.56]  CRD +4.42 [+3.25, +5.64]
+   TA  - T0     aligned  CR +0.70 [+0.22, +1.23]  CRD +2.61 [+1.23, +4.08]
+   TA  - T0     late     CR +5.56 [+2.62, +8.72]  CRD +6.51 [+3.83, +9.26]
+   TA  - T0     no L-STF CR +15.89 [+12.73, +19.03]  CRD +13.08 [+9.32, +16.74]
+   TKA - TA     all      CR -0.38 [-0.84, +0.04]  CRD -0.00 [-0.47, +0.47]
+   TKA - TA     aligned  CR -0.39 [-0.89, +0.01]  CRD -0.05 [-0.58, +0.48]
+   TKA - TA     late     CR +0.50 [-0.04, +0.98]  CRD +0.31 [-0.64, +1.14]
+   TKA - TA     no L-STF CR -2.92 [-6.31, +1.03]  CRD -1.19 [-4.27, +2.18]
+   TKA - TK     all      CR +0.60 [-0.12, +1.28]  CRD +0.86 [-0.08, +1.77]
+   TKA - TK     aligned  CR +0.23 [-0.59, +0.95]  CRD +0.39 [-0.62, +1.37]
+   TKA - TK     late     CR +2.65 [+1.14, +4.36]  CRD +3.50 [+1.34, +5.83]
+   TKA - TK     no L-STF CR +0.66 [-1.81, +2.90]  CRD +0.43 [-2.56, +2.92]
+   TKF - TK     all      CR -7.18 [-9.10, -5.52]  CRD -7.16 [-8.97, -5.40]
+   TKF - TK     aligned  CR -5.29 [-7.45, -3.54]  CRD -4.80 [-6.83, -2.94]
+   TKF - TK     late     CR -12.12 [-17.07, -8.08]  CRD -12.73 [-17.59, -7.98]
+   TKF - TK     no L-STF CR -7.74 [-10.71, -5.25]  CRD -10.01 [-14.49, -6.35]
+   T0  - ASKNet all      CR -0.63 [-1.43, +0.20]  CRD -0.44 [-1.57, +0.65]
+   T0  - ASKNet aligned  CR -0.46 [-1.39, +0.45]  CRD +0.20 [-1.24, +1.55]
+   T0  - ASKNet late     CR -1.34 [-4.23, +1.66]  CRD -2.46 [-5.37, +0.38]
+   T0  - ASKNet no L-STF CR +3.90 [+0.13, +8.15]  CRD +1.42 [-1.73, +4.94]
+   TA  - ASKNet all      CR +2.26 [+1.32, +3.17]  CRD +3.98 [+2.79, +5.18]
+   TA  - ASKNet aligned  CR +0.24 [-0.57, +0.97]  CRD +2.82 [+1.34, +4.25]
+   TA  - ASKNet late     CR +4.22 [+2.57, +6.02]  CRD +4.05 [+2.89, +5.43]
+   TA  - ASKNet no L-STF CR +19.79 [+15.92, +23.74]  CRD +14.50 [+10.91, +18.74]
+   TK  - ASKNet all      CR +1.28 [+0.27, +2.26]  CRD +3.12 [+1.75, +4.46]
+   TK  - ASKNet aligned  CR -0.38 [-1.24, +0.37]  CRD +2.37 [+0.79, +3.88]
+   TK  - ASKNet late     CR +2.08 [+0.29, +4.01]  CRD +0.86 [-1.50, +3.10]
+   TK  - ASKNet no L-STF CR +16.20 [+11.03, +21.46]  CRD +12.87 [+9.00, +17.56]
+   TKA - ASKNet all      CR +1.88 [+0.75, +2.89]  CRD +3.98 [+2.63, +5.25]
+   TKA - ASKNet aligned  CR -0.15 [-1.34, +0.82]  CRD +2.77 [+1.05, +4.39]
+   TKA - ASKNet late     CR +4.72 [+2.98, +6.53]  CRD +4.36 [+3.16, +5.63]
+   TKA - ASKNet no L-STF CR +16.87 [+12.47, +21.67]  CRD +13.30 [+10.00, +17.33]
+   TKF - ASKNet all      CR -5.90 [-8.29, -3.81]  CRD -4.04 [-6.44, -1.84]
+   TKF - ASKNet aligned  CR -5.67 [-8.12, -3.67]  CRD -2.43 [-4.99, -0.05]
+   TKF - ASKNet late     CR -10.04 [-15.64, -5.27]  CRD -11.87 [-17.16, -6.66]
+   TKF - ASKNet no L-STF CR +8.46 [+3.23, +13.58]  CRD +2.86 [-0.50, +5.82]
+   late windows by detector offset D (1-10 / 11-20 / > 20; n), accuracy:
+   CR  (n [1060, 4763, 1547]): T0 76.8 / 91.9 / 81.9; TA 79.7 / 96.2 / 93.0; TK 75.8 / 94.2 / 91.9; TKA 79.4 / 96.2 / 95.7; TKF 62.8 / 81.1 / 83.3
+      late windows by transmitter (n >= 30; diagnostic only): tx0 n147 TA 67.3 TK 48.3; tx1 n160 TA 56.9 TK 80.6; tx2 n99 TA 40.4 TK 39.4; tx3 n113 TA 42.5 TK 49.6; tx4 n253 TA 83.0 TK 74.7; tx5 n588 TA 95.7 TK 84.2; tx6 n126 TA 69.8 TK 71.4; tx7 n92 TA 23.9 TK 26.1; tx8 n153 TA 68.0 TK 68.0; tx9 n5639 TA 99.4 TK 97.8
+   CRD (n [1199, 4951, 1255]): T0 76.3 / 91.8 / 71.2; TA 79.3 / 96.4 / 88.6; TK 74.8 / 93.2 / 86.9; TKA 79.4 / 96.0 / 91.8; TKF 62.5 / 79.7 / 76.5
+      late windows by transmitter (n >= 30; diagnostic only): tx0 n151 TA 68.9 TK 45.7; tx1 n122 TA 59.0 TK 72.1; tx2 n111 TA 43.2 TK 42.3; tx3 n111 TA 44.1 TK 57.7; tx4 n263 TA 74.9 TK 48.3; tx5 n610 TA 94.6 TK 85.7; tx6 n165 TA 69.1 TK 66.1; tx7 n115 TA 34.8 TK 35.7; tx8 n186 TA 66.1 TK 67.7; tx9 n5571 TA 98.9 TK 97.0
+   TK tau on CR: |v| percentiles 0/1/10/50/90 [0.11, 6.17, 20.31, 42.55, 80.94]; aligned + late windows: corr(tau, D) 0.083, slope 0.233 (1 = tau follows the packet start); 90th percentile |tau - circular mean| on aligned windows 9.5
+   TK tau on CRD: |v| percentiles 0/1/10/50/90 [0.57, 6.27, 20.65, 41.79, 81.21]; aligned + late windows: corr(tau, D) 0.087, slope 0.235 (1 = tau follows the packet start); 90th percentile |tau - circular mean| on aligned windows 8.7
+   CR clean / zero-padded shift 8 / 16 samples (mean over folds): T0 90.63 / 82.70 / 50.50; TA 93.52 / 93.31 / 92.61; TK 92.54 / 91.27 / 83.70; TKA 93.15 / 93.14 / 92.78; TKF 85.39 / 83.16 / 75.31
+   training (epochs / best epoch, minutes, parameters): T0|r0 20/10, 0.3, 204811; T0|r1 21/11, 0.4, 204811; T0|r2 19/9, 0.3, 204811; T0|r3 21/11, 0.4, 204811; TA|r0 43/33, 0.8, 204811; TA|r1 50/40, 1.0, 204811; TA|r2 47/37, 0.9, 204811; TA|r3 46/36, 0.9, 204811; TKA|r0 46/36, 1.1, 205347; TKA|r1 52/42, 1.2, 205347; TKA|r2 50/40, 1.2, 205347; TKA|r3 45/35, 1.1, 205347; TKF|r0 24/14, 0.5, 204811; TKF|r1 26/16, 0.5, 204811; TKF|r2 29/19, 0.6, 204811; TKF|r3 24/14, 0.5, 204811; TK|r0 40/30, 0.8, 205347; TK|r1 47/37, 1.0, 205347; TK|r2 38/28, 0.8, 205347; TK|r3 51/41, 1.1, 205347
+   arm K start-up self-check (fold 0): TK {'params': 205347, 'params_expected': 205347, 'circular': {'7': {'logit': 3.6338987374762155e-14, 'tau': 7.105427357601002e-14}, '-13': {'logit': 3.674838211509268e-14, 'tau': 1.1368683772161603e-13}, '100': {'logit': 1.7785772854495008e-13, 'tau': 4.547473508864641e-13}}, 'phase_tau': 1.1368683772161603e-13, 'canon_vs_numpy': 2.220446049250313e-15, 'logit_maxdiff_zshift7_untrained': 0.6373538374900818, 'fastpath_was': True, 'vabs_init': {'min': 1.2161543369293213, 'median': 8.259971618652344, 'max': 59.45051956176758}, 'tau_init': {'min': -126.52213287353516, 'median': 87.80240631103516, 'max': 127.98106384277344}}; TKA {'params': 205347, 'params_expected': 205347, 'circular': {'7': {'logit': 3.6338987374762155e-14, 'tau': 7.105427357601002e-14}, '-13': {'logit': 3.674838211509268e-14, 'tau': 1.1368683772161603e-13}, '100': {'logit': 1.7785772854495008e-13, 'tau': 4.547473508864641e-13}}, 'phase_tau': 1.1368683772161603e-13, 'canon_vs_numpy': 2.220446049250313e-15, 'logit_maxdiff_zshift7_untrained': 0.6373538374900818, 'fastpath_was': True, 'vabs_init': {'min': 1.2161543369293213, 'median': 8.259971618652344, 'max': 59.45051956176758}, 'tau_init': {'min': -126.52213287353516, 'median': 87.80240631103516, 'max': 127.98106384277344}}; TKF {'params': 204811, 'params_expected': 204811, 'circular': {'7': {'logit': 9.037215420448774e-14, 'tau': 3.126388037344441e-13}, '-13': {'logit': 5.3734794391857577e-14, 'tau': 1.8474111129762605e-13}, '100': {'logit': 9.474643292151086e-13, 'tau': 3.268496584496461e-12}}, 'phase_tau': 2.8421709430404007e-13, 'canon_vs_numpy': 2.6645352591003757e-15, 'logit_maxdiff_zshift7_untrained': 0.608474850654602, 'fastpath_was': True, 'vabs_init': {'min': 0.21103540062904358, 'median': 8.086562156677246, 'max': 77.48149108886719}, 'tau_init': {'min': -127.5748062133789, 'median': 11.876242637634277, 'max': 127.87578582763672}}
+=== readings (registered)
+   fold-0 rule (TK fold-0 CR >= 94.89 and CRD >= 93.16): CR 95.91, CRD 95.20 -> pass
+   W1 accuracy part (TK - TA all windows >= -0.3 on CR and CRD): False; shift part (TK CR after shifts 8 and 16 >= clean - 1.0 = 91.54): False -> W1 False
+   W2 (not W1; TK - T0 > 0 with lower bounds > 0 on CR and CRD): True; recovered fraction (TK - T0) / (TA - T0): CR 0.66, CRD 0.80
+   -> W2: the structure replaces part of the augmentation (report as is)

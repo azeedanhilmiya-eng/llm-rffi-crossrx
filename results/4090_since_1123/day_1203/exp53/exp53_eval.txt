@@ -1,0 +1,22 @@
+=== ManyRx: 125043 windows, 88850 aligned; CFO over aligned windows: median -18.14 kHz, 5-95 % -28.32 .. -0.56
+   day 1: 272 cells | receiver LO c: std 1.85, range 8.44, max|c| 4.49 kHz | transmitter a: std 8.34, min gap 0.03 kHz (0 missing) | residual std 2.45 kHz
+   day 2: 277 cells | receiver LO c: std 2.17, range 10.37, max|c| 6.11 kHz | transmitter a: std 8.83, min gap 0.12 kHz (0 missing) | residual std 4.75 kHz
+   day 3: 271 cells | receiver LO c: std 2.17, range 10.43, max|c| 6.41 kHz | transmitter a: std 8.83, min gap 0.04 kHz (0 missing) | residual std 4.61 kHz
+   day 4: 276 cells | receiver LO c: std 1.83, range 7.83, max|c| 4.57 kHz | transmitter a: std 8.44, min gap 0.30 kHz (0 missing) | residual std 2.19 kHz
+   transmitter CFO a by day (kHz): tx0 -3.4/-1.4/-1.1/-4.5; tx1 -26.5/-27.4/-26.1/-27.1; tx2 -25.6/-24.8/-24.7/-24.6; tx3 -19.1/-19.9/-20.1/-20.1; tx4 -20.4/-20.3/-21.4/-22.5; tx5 -17.4/-16.9/-17.3/-16.9; tx6 -19.3/-20.0/-20.0/-19.8; tx7 -4.4/-3.8/-3.9/-3.8; tx8 -3.4/-3.5/-2.8/-3.4; tx9 -15.5/-12.9/-14.0/-14.3
+   receiver c: correlation of day 1 with days 2/3/4 0.72/0.69/0.89; transmitter a: largest relative drift vs day 1 2.14/1.95/1.93 kHz
+   CFO-only nearest-centroid accuracy (4 folds pooled): CR 31.49, CR_aligned 32.63, CRD 31.61, CRD_aligned 33.20
+   summary: receiver LO std (median over days) 2.01 kHz, largest |c| 6.41 kHz
+=== ManySig: 28800 windows, 20683 aligned; CFO over aligned windows: median -18.42 kHz, 5-95 % -26.98 .. -9.64
+   day 1: 60 cells | receiver LO c: std 2.21, range 8.09, max|c| 4.05 kHz | transmitter a: std 4.97, min gap 0.01 kHz (1 missing) | residual std 2.04 kHz
+   day 2: 60 cells | receiver LO c: std 2.07, range 6.85, max|c| 3.69 kHz | transmitter a: std 4.78, min gap 0.49 kHz (1 missing) | residual std 2.17 kHz
+   day 3: 60 cells | receiver LO c: std 2.10, range 7.09, max|c| 3.60 kHz | transmitter a: std 4.60, min gap 0.52 kHz (1 missing) | residual std 2.08 kHz
+   day 4: 61 cells | receiver LO c: std 1.82, range 5.89, max|c| 3.48 kHz | transmitter a: std 4.58, min gap 0.78 kHz (0 missing) | residual std 2.21 kHz
+   transmitter CFO a by day (kHz): tx0 -25.2/-24.5/-24.6/-24.6; tx1 -19.4/-20.0/-19.7/-19.8; tx2 -17.3/-16.9/-17.2/-17.4; tx3 -19.4/-20.5/-20.2/-20.6; tx4 -9.8/-10.1/-10.6/-10.1; tx5 +nan/+nan/+nan/-14.9
+   receiver c: correlation of day 1 with days 2/3/4 0.97/0.98/0.95; transmitter a: largest relative drift vs day 1 0.87/0.82/0.85 kHz
+   CFO-only nearest-centroid accuracy (4 folds pooled): CR 43.55, CR_aligned 50.72, CRD 43.54, CRD_aligned 50.05
+   summary: receiver LO std (median over days) 2.09 kHz, largest |c| 4.05 kHz
+=== readings (registered, ManyRx)
+   R1 (std(c) median <= 1 kHz and max|c| <= 2.5 kHz): False
+   R2 (std(c) median >= 2.5 kHz): False
+   -> in between: report only

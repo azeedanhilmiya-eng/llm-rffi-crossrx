@@ -1,0 +1,18 @@
+=== experiment 80, WiSig (ManyRx, seed 2023): accuracy all (aligned / late / truncated / weak / no L-STF / hard)
+   fold-0 rule: stopped none
+   T0  CR  90.63 (96.4 / 87.6 / 93.7 / 43.4 / 34.8 / 37.0)  CRD  88.11 (93.8 / 85.8 / 93.8 / 38.8 / 35.2 / 36.0)
+   B0  CR  90.63 (96.4 / 87.6 / 93.7 / 43.4 / 34.8 / 37.0)  CRD  88.11 (93.8 / 85.8 / 93.8 / 38.8 / 35.2 / 36.0)
+   B1  incomplete: folds []
+   B2  CR  93.60 (96.6 / 93.7 / 96.0 / 78.2 / 56.3 / 62.0)  CRD  92.94 (96.3 / 92.5 / 97.6 / 78.4 / 53.9 / 59.7)
+   B3  incomplete: folds []
+   B0 per fold (CR / CRD): r0 93.42 / 91.22; r1 85.69 / 86.22; r2 93.71 / 90.84; r3 89.68 / 84.07
+   B1 per fold (CR / CRD): 
+   B2 per fold (CR / CRD): r0 96.10 / 95.03; r1 87.30 / 89.94; r2 97.46 / 97.30; r3 93.60 / 89.39
+   B3 per fold (CR / CRD): 
+   B2-B0: all CR +2.97 [+2.16, +3.85] CRD +4.83 [+3.30, +6.37]; aligned +0.23 / +2.46; weak +34.83 / +39.59; no L-STF +21.49 / +18.70; hard +24.98 / +23.67
+      receivers better / worse: 30 / 2 of 32; min -2.35
+   B0-T0: all CR +0.00 [+0.00, +0.00] CRD +0.00 [+0.00, +0.00]; aligned +0.00 / +0.00; weak +0.00 / +0.00; no L-STF +0.00 / +0.00; hard +0.00 / +0.00
+      receivers better / worse: 0 / 0 of 32; min +0.00
+=== readings (registered)
+   valid True; W1 not evaluated; W2 True; W3 not evaluated; W4 M1 given M2 not evaluated; W4 M2 given M1 not evaluated
+   W1 not evaluated; W2 True; W3 not evaluated

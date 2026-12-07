@@ -1,0 +1,25 @@
+{
+ "cwd": "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/hook",
+ "env": {
+  "PYTHONPATH": "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/_shims",
+  "PYTHONUTF8": "1"
+ },
+ "steps": [
+  [
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/bl/train/ADV0_r2_CR_CRD.log",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/hook/fan_adv_run.py",
+   "--code",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/train/IB-RFF",
+   "--workdir",
+   "/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/baselines/runs_fanadv",
+   "--round",
+   "2",
+   "--lam",
+   "0",
+   "--seed",
+   "2023",
+   "--epochs",
+   "200"
+  ]
+ ]
+}

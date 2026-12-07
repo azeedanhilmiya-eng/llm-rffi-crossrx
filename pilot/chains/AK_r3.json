@@ -1,0 +1,22 @@
+{
+ "cwd": "D:\\rffi\\baselines\\train\\ASKNet-RFF\\WiSig",
+ "env": {
+  "PYTHONUTF8": "1"
+ },
+ "steps": [
+  [
+   "D:\\rffi\\runs\\baselines\\train\\ASKNet_CRD_r3.log",
+   "main.py",
+   "--dataset_name",
+   "ManyRx",
+   "--exp",
+   "CRD",
+   "--test_round",
+   "3",
+   "--seed",
+   "2023",
+   "--gpu",
+   "0"
+  ]
+ ]
+}

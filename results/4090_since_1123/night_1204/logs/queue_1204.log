@@ -1,0 +1,6 @@
+nohup: 忽略输入
+== 2026年 12月 04日 星期五 22:53:53 CST queue runner 1204: waiting for pilot/queue_1204.ready (at most 4 h)
+== 2026年 12月 04日 星期五 23:05:53 CST ready file found, running pilot/queue_1204.sh
+== 2026年 12月 04日 星期五 23:05:53 CST queue 1204 start
+2d77f7cc78e493e857e7ac6ccfa69d58  pilot/queue_1204.sh
+== 2026年 12月 04日 星期五 23:05:53 CST stage q1204_01_exp70 start (md5 a398807e)

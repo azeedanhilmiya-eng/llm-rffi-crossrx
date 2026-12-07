@@ -1,0 +1,26 @@
+=== experiment 80, WiSig (ManyRx, seed 2023): accuracy all (aligned / late / truncated / weak / no L-STF / hard)
+   fold-0 rule: stopped none
+   T0  CR  90.63 (96.4 / 87.6 / 93.7 / 43.4 / 34.8 / 37.0)  CRD  88.11 (93.8 / 85.8 / 93.8 / 38.8 / 35.2 / 36.0)
+   B0  CR  90.63 (96.4 / 87.6 / 93.7 / 43.4 / 34.8 / 37.0)  CRD  88.11 (93.8 / 85.8 / 93.8 / 38.8 / 35.2 / 36.0)
+   B1  CR  90.52 (96.0 / 89.9 / 93.3 / 45.9 / 32.4 / 36.0)  CRD  88.54 (94.4 / 88.2 / 91.4 / 44.8 / 32.9 / 35.8)
+   B2  CR  93.60 (96.6 / 93.7 / 96.0 / 78.2 / 56.3 / 62.0)  CRD  92.94 (96.3 / 92.5 / 97.6 / 78.4 / 53.9 / 59.7)
+   B3  CR  94.04 (97.0 / 93.8 / 96.9 / 81.6 / 56.4 / 63.0)  CRD  92.76 (96.0 / 92.7 / 97.3 / 80.8 / 53.8 / 60.2)
+   B0 per fold (CR / CRD): r0 93.42 / 91.22; r1 85.69 / 86.22; r2 93.71 / 90.84; r3 89.68 / 84.07
+   B1 per fold (CR / CRD): r0 94.23 / 92.74; r1 84.02 / 83.08; r2 94.78 / 94.22; r3 89.06 / 84.00
+   B2 per fold (CR / CRD): r0 96.10 / 95.03; r1 87.30 / 89.94; r2 97.46 / 97.30; r3 93.60 / 89.39
+   B3 per fold (CR / CRD): r0 95.94 / 92.82; r1 88.44 / 90.63; r2 97.97 / 97.79; r3 93.85 / 89.70
+   B1-B0: all CR -0.10 [-0.78, +0.55] CRD +0.43 [-0.70, +1.58]; aligned -0.36 / +0.55; weak +2.52 / +6.02; no L-STF -2.37 / -2.23; hard -1.09 / -0.27
+      receivers better / worse: 16 / 16 of 32; min -5.15
+   B2-B0: all CR +2.97 [+2.16, +3.85] CRD +4.83 [+3.30, +6.37]; aligned +0.23 / +2.46; weak +34.83 / +39.59; no L-STF +21.49 / +18.70; hard +24.98 / +23.67
+      receivers better / worse: 30 / 2 of 32; min -2.35
+   B3-B0: all CR +3.42 [+2.61, +4.24] CRD +4.65 [+3.05, +6.18]; aligned +0.61 / +2.15; weak +38.24 / +42.03; no L-STF +21.55 / +18.60; hard +25.92 / +24.17
+      receivers better / worse: 29 / 3 of 32; min -3.20
+   B3-B2: all CR +0.44 [-0.31, +1.30] CRD -0.18 [-1.22, +0.68]; aligned +0.39 / -0.31; weak +3.42 / +2.44; no L-STF +0.06 / -0.10; hard +0.94 / +0.50
+      receivers better / worse: 16 / 16 of 32; min -6.03
+   B3-B1: all CR +3.52 [+2.57, +4.48] CRD +4.22 [+2.34, +6.02]; aligned +0.98 / +1.60; weak +35.72 / +36.02; no L-STF +23.92 / +20.83; hard +27.01 / +24.44
+      receivers better / worse: 28 / 4 of 32; min -3.75
+   B0-T0: all CR +0.00 [+0.00, +0.00] CRD +0.00 [+0.00, +0.00]; aligned +0.00 / +0.00; weak +0.00 / +0.00; no L-STF +0.00 / +0.00; hard +0.00 / +0.00
+      receivers better / worse: 0 / 0 of 32; min +0.00
+=== readings (registered)
+   valid True; W1 False; W2 True; W3 True; W4 M1 given M2 no; W4 M2 given M1 confirmed
+   W1 False; W2 True; W3 True

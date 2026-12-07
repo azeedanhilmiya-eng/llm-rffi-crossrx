@@ -1,0 +1,70 @@
+self-test: e5_eval pre - shuffled reproduced exactly: CR +6.35 [4.82, 7.93], CRD +8.20 [6.24, 10.18]
+== A: P alone on the new receivers, R = mean_rx(variant - shuffled) / mean_rx(pretrained - shuffled), 95 % CI
+  keep deltanet             4 folds   CR R 0.95 [0.78, 1.15] (num +6.07 / den +6.41, 32 rx)  CRD R 0.92 [0.80, 1.05] (num +7.44 / den +8.11, 32 rx)
+  keep deltanet             folds 1-3 CR R 0.81 [0.65, 0.98] (num +5.85 / den +7.18, 24 rx)  CRD R 0.86 [0.73, 1.03] (num +6.56 / den +7.59, 24 rx)
+    verdict: recovers at least half on 4 folds
+    P alone  CR  all: pre 87.07 shuf 80.71 var 86.72 | var-pre -0.35 [-1.49, 0.83] var-shuf +6.00 [4.55, 7.5]
+    complete CR  all: pre 92.85 shuf 92.51 var 92.59 | var-pre -0.26 [-0.46, -0.08] var-shuf +0.09 [-0.04, 0.21]
+    P alone  CR  bad: pre 54.86 shuf 48.13 var 49.54 | var-pre -5.32 [-8.57, -2.02] var-shuf +1.41 [-1.2, 4.12]
+    complete CR  bad: pre 55.74 shuf 51.14 var 52.30 | var-pre -3.44 [-5.54, -1.3] var-shuf +1.15 [-0.45, 2.9]
+    P alone  CRD all: pre 86.25 shuf 78.05 var 85.54 | var-pre -0.71 [-1.79, 0.36] var-shuf +7.49 [5.98, 9.19]
+    complete CRD all: pre 91.41 shuf 90.99 var 91.11 | var-pre -0.30 [-0.56, -0.09] var-shuf +0.12 [0.02, 0.24]
+    P alone  CRD bad: pre 55.95 shuf 46.65 var 49.68 | var-pre -6.28 [-10.55, -1.51] var-shuf +3.03 [0.29, 6.17]
+    complete CRD bad: pre 54.75 shuf 49.58 var 51.10 | var-pre -3.65 [-5.83, -1.35] var-shuf +1.52 [0.22, 3.1]
+    train r0: {'epochs': 44, 'best_epoch': 34, 'minutes': 73.2, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet', 'n_shuffled': 139, 'n_kept': 180}, 'json_acc': {'seen_same': 95.789, 'seen_d34': 92.673, 'CR': 88.747, 'CRD': 84.899}}
+    train r1: {'epochs': 45, 'best_epoch': 35, 'minutes': 75.7, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet', 'n_shuffled': 139, 'n_kept': 180}, 'json_acc': {'seen_same': 98.601, 'seen_d34': 93.497, 'CR': 80.291, 'CRD': 84.886}}
+    train r2: {'epochs': 41, 'best_epoch': 31, 'minutes': 68.4, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet', 'n_shuffled': 139, 'n_kept': 180}, 'json_acc': {'seen_same': 96.207, 'seen_d34': 91.989, 'CR': 91.788, 'CRD': 90.943}}
+    train r3: {'epochs': 52, 'best_epoch': 42, 'minutes': 87.7, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet', 'n_shuffled': 139, 'n_kept': 180}, 'json_acc': {'seen_same': 95.932, 'seen_d34': 91.116, 'CR': 86.076, 'CRD': 81.301}}
+  keep first_half           4 folds   CR R 0.90 [0.71, 1.09] (num +5.74 / den +6.41, 32 rx)  CRD R 0.82 [0.68, 0.95] (num +6.61 / den +8.11, 32 rx)
+  keep first_half           folds 1-3 CR R 0.77 [0.58, 0.96] (num +5.55 / den +7.18, 24 rx)  CRD R 0.76 [0.60, 0.93] (num +5.80 / den +7.59, 24 rx)
+    verdict: recovers at least half on 4 folds
+    P alone  CR  all: pre 87.07 shuf 80.71 var 86.42 | var-pre -0.65 [-1.9, 0.54] var-shuf +5.71 [4.07, 7.34]
+    complete CR  all: pre 92.85 shuf 92.51 var 92.73 | var-pre -0.12 [-0.23, -0.02] var-shuf +0.22 [0.09, 0.38]
+    P alone  CR  bad: pre 54.86 shuf 48.13 var 54.56 | var-pre -0.30 [-2.93, 2.16] var-shuf +6.43 [4.15, 8.55]
+    complete CR  bad: pre 55.74 shuf 51.14 var 54.13 | var-pre -1.60 [-3.0, -0.35] var-shuf +2.99 [1.42, 4.6]
+    P alone  CRD all: pre 86.25 shuf 78.05 var 84.71 | var-pre -1.54 [-2.81, -0.39] var-shuf +6.66 [4.93, 8.53]
+    complete CRD all: pre 91.41 shuf 90.99 var 91.27 | var-pre -0.15 [-0.32, 0.0] var-shuf +0.28 [0.13, 0.44]
+    P alone  CRD bad: pre 55.95 shuf 46.65 var 52.30 | var-pre -3.65 [-7.41, -0.43] var-shuf +5.65 [3.52, 7.56]
+    complete CRD bad: pre 54.75 shuf 49.58 var 52.94 | var-pre -1.81 [-3.75, 0.02] var-shuf +3.36 [1.89, 4.72]
+    train r0: {'epochs': 36, 'best_epoch': 26, 'minutes': 59.9, 'v8': {'init': 'shuffled', 'keep_pretrained': 'first_half', 'n_shuffled': 160, 'n_kept': 159}, 'json_acc': {'seen_same': 95.732, 'seen_d34': 92.324, 'CR': 88.354, 'CRD': 83.88}}
+    train r1: {'epochs': 41, 'best_epoch': 31, 'minutes': 68.5, 'v8': {'init': 'shuffled', 'keep_pretrained': 'first_half', 'n_shuffled': 160, 'n_kept': 159}, 'json_acc': {'seen_same': 98.881, 'seen_d34': 93.311, 'CR': 79.519, 'CRD': 82.316}}
+    train r2: {'epochs': 29, 'best_epoch': 19, 'minutes': 48.5, 'v8': {'init': 'shuffled', 'keep_pretrained': 'first_half', 'n_shuffled': 160, 'n_kept': 159}, 'json_acc': {'seen_same': 96.172, 'seen_d34': 91.223, 'CR': 89.814, 'CRD': 89.734}}
+    train r3: {'epochs': 30, 'best_epoch': 20, 'minutes': 50.7, 'v8': {'init': 'shuffled', 'keep_pretrained': 'first_half', 'n_shuffled': 160, 'n_kept': 159}, 'json_acc': {'seen_same': 96.476, 'seen_d34': 91.371, 'CR': 88.101, 'CRD': 82.855}}
+  keep deltanet_first_half  4 folds   CR R 1.13 [0.96, 1.37] (num +7.25 / den +6.41, 32 rx)  CRD R 1.09 [0.97, 1.25] (num +8.84 / den +8.11, 32 rx)
+  keep deltanet_first_half  folds 1-3 CR R 1.05 [0.89, 1.28] (num +7.57 / den +7.18, 24 rx)  CRD R 1.12 [0.96, 1.34] (num +8.50 / den +7.59, 24 rx)
+    verdict: recovers at least half on 4 folds
+    P alone  CR  all: pre 87.07 shuf 80.71 var 87.89 | var-pre +0.83 [-0.25, 2.05] var-shuf +7.18 [5.54, 8.9]
+    complete CR  all: pre 92.85 shuf 92.51 var 92.82 | var-pre -0.04 [-0.11, 0.04] var-shuf +0.31 [0.17, 0.46]
+    P alone  CR  bad: pre 54.86 shuf 48.13 var 55.50 | var-pre +0.64 [-1.1, 2.46] var-shuf +7.37 [4.97, 10.01]
+    complete CR  bad: pre 55.74 shuf 51.14 var 55.27 | var-pre -0.47 [-1.42, 0.58] var-shuf +4.12 [2.77, 5.6]
+    P alone  CRD all: pre 86.25 shuf 78.05 var 86.96 | var-pre +0.71 [-0.26, 1.78] var-shuf +8.91 [7.09, 10.77]
+    complete CRD all: pre 91.41 shuf 90.99 var 91.33 | var-pre -0.08 [-0.2, 0.03] var-shuf +0.34 [0.14, 0.56]
+    P alone  CRD bad: pre 55.95 shuf 46.65 var 55.47 | var-pre -0.49 [-2.46, 1.35] var-shuf +8.82 [5.66, 11.94]
+    complete CRD bad: pre 54.75 shuf 49.58 var 53.74 | var-pre -1.01 [-2.4, 0.43] var-shuf +4.16 [2.17, 6.09]
+    train r0: {'epochs': 41, 'best_epoch': 31, 'minutes': 74.5, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet_first_half', 'n_shuffled': 229, 'n_kept': 90}, 'json_acc': {'seen_same': 95.825, 'seen_d34': 92.592, 'CR': 88.247, 'CRD': 84.665}}
+    train r1: {'epochs': 50, 'best_epoch': 40, 'minutes': 83.1, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet_first_half', 'n_shuffled': 229, 'n_kept': 90}, 'json_acc': {'seen_same': 98.53, 'seen_d34': 93.654, 'CR': 82.487, 'CRD': 86.968}}
+    train r2: {'epochs': 35, 'best_epoch': 25, 'minutes': 58.5, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet_first_half', 'n_shuffled': 229, 'n_kept': 90}, 'json_acc': {'seen_same': 96.007, 'seen_d34': 92.13, 'CR': 91.756, 'CRD': 91.728}}
+    train r3: {'epochs': 36, 'best_epoch': 26, 'minutes': 60.8, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet_first_half', 'n_shuffled': 229, 'n_kept': 90}, 'json_acc': {'seen_same': 96.469, 'seen_d34': 92.753, 'CR': 89.209, 'CRD': 84.403}}
+== B (fold 0): P alone CR+CRD pooled, R as experiment 43; complete reading CR / CRD / bad
+  pretrained                    85.33 R  1.00 | bad  70.42 R  1.00 | complete 94.36 / 93.33 / 74.91
+  shuffled                      78.37 R  0.00 | bad  58.27 R  0.00 | complete 94.11 / 93.06 / 67.61
+  keep mlp                      75.12 R -0.47 | bad  48.59 R -0.80 | complete 94.01 / 92.98 / 65.14
+  keep deltanet                 86.81 R  1.21 | bad  67.43 R  0.75 | complete 94.31 / 93.34 / 74.38
+  keep full_attn                79.51 R  0.16 | bad  55.46 R -0.23 | complete 94.05 / 93.06 / 66.90
+  keep first_half               86.13 R  1.11 | bad  68.49 R  0.84 | complete 94.39 / 93.34 / 75.35
+  keep second_half              78.65 R  0.04 | bad  53.35 R -0.41 | complete 94.06 / 93.02 / 66.37
+  keep deltanet_first_half      86.46 R  1.16 | bad  69.89 R  0.96 | complete 94.37 / 93.35 / 75.35 | train {'epochs': 41, 'best_epoch': 31, 'minutes': 74.5, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet_first_half', 'n_shuffled': 229, 'n_kept': 90}, 'json_acc': {'seen_same': 95.825, 'seen_d34': 92.592, 'CR': 88.247, 'CRD': 84.665}}
+  keep deltanet_second_half     78.41 R  0.01 | bad  55.55 R -0.22 | complete 94.11 / 93.12 / 68.57 | train {'epochs': 29, 'best_epoch': 19, 'minutes': 52.6, 'v8': {'init': 'shuffled', 'keep_pretrained': 'deltanet_second_half', 'n_shuffled': 229, 'n_kept': 90}, 'json_acc': {'seen_same': 95.667, 'seen_d34': 89.72, 'CR': 81.778, 'CRD': 75.051}}
+  verdict B: support: the structure sits mainly in the DeltaNet layers of the first half -> extend deltanet_first_half to folds 1-3 (registered) (R first 1.16, second 0.01; differences < ~0.4 not interpreted)
+== C (fold 0): heads with PI5 > 1.5 (of 48, good windows), max PI5, hidden period contrast (input tokens; max over decoder layers 1-24 and where)
+  pretrained                 recovered heads 12  max PI5   46.84  contrast input +0.768, max +0.550 after layer 1  CR mech 86.09 / fresh 86.14
+  shuffled                   not       heads  1  max PI5    1.51  contrast input +0.766, max +0.649 after layer 1  CR mech 82.07 / fresh 82.05
+  keep-mlp                   not       heads  0  max PI5    1.38  contrast input +0.769, max +0.719 after layer 1  CR mech 78.86 / fresh 78.85
+  keep-deltanet              recovered heads  4  max PI5    3.47  contrast input +0.770, max +0.568 after layer 1  CR mech 88.74 / fresh 88.74
+  keep-full_attn             not       heads 15  max PI5    4.04  contrast input +0.774, max +0.663 after layer 1  CR mech 82.21 / fresh 82.23
+  keep-first_half            recovered heads 11  max PI5    5.74  contrast input +0.764, max +0.648 after layer 1  CR mech 88.35 / fresh 88.37
+  keep-second_half           not       heads  0  max PI5    1.25  contrast input +0.769, max +0.625 after layer 1  CR mech 81.96 / fresh 81.94
+  keep-deltanet_first_half   recovered heads  2  max PI5    1.64  contrast input +0.764, max +0.619 after layer 1  CR mech 88.24 / fresh 88.25
+  keep-deltanet_second_half  not       heads  0  max PI5    0.96  contrast input +0.761, max +0.659 after layer 1  CR mech 81.77 / fresh 81.78
+  verdict C: not supported: periodic look-back heads do not separate the two groups; left out: []
+missing: []

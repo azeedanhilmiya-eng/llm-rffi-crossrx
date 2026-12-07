@@ -1,0 +1,96 @@
+
+ManyRx s2023 CR (time path = P-aug); overall: B 91.04  B+align 91.80  clean 92.67  FAN 89.12  IB-RFF 89.61  WaveMLP 91.02  ASKNet 91.26
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     71.60  96.3  96.3  96.3   96.8  | -0.37; +0.00
+  cls1 exempt       9.08  99.7  99.7  99.7   97.9  | +0.16; +0.00
+  cls1 re-aligned  13.76  82.1  87.7  87.7   82.5  | +0.71; +0.76
+  cls2 no L-STF     5.56  31.9  31.9  47.4   30.9  | +0.92; +0.86
+  total clean-ASKNet +1.41; clean-B +1.62
+
+ManyRx s2023 CRD (time path = P-aug); overall: B 89.60  B+align 90.15  clean 91.12  FAN 87.38  IB-RFF 87.57  WaveMLP 88.64  ASKNet 88.55
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     70.60  94.9  94.9  94.9   93.6  | +0.95; +0.00
+  cls1 exempt       8.87  99.4  99.4  99.4   98.6  | +0.07; +0.00
+  cls1 re-aligned  14.24  81.8  85.7  85.7   81.6  | +0.58; +0.55
+  cls2 no L-STF     6.29  33.7  33.7  49.1   33.8  | +0.97; +0.97
+  total clean-ASKNet +2.57; clean-B +1.51
+
+ManyRx s2024 CR (time path = old P); overall: B 91.09  B+align 91.78  clean 92.00  FAN 89.53  IB-RFF 89.52  WaveMLP 90.61  ASKNet 91.32
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     71.60  96.3  96.3  96.3   96.8  | -0.34; +0.00
+  cls1 exempt       9.01  99.3  99.3  99.3   98.4  | +0.08; +0.00
+  cls1 re-aligned  13.82  81.2  86.3  86.3   82.5  | +0.52; +0.69
+  cls2 no L-STF     5.56  35.2  35.2  39.1   31.7  | +0.41; +0.22
+  total clean-ASKNet +0.68; clean-B +0.91
+
+ManyRx s2024 CRD (time path = old P); overall: B 89.56  B+align 90.22  clean 90.55  FAN 86.45  IB-RFF 87.45  WaveMLP 87.41  ASKNet 88.90
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     70.60  94.9  94.9  94.9   94.2  | +0.52; +0.00
+  cls1 exempt       8.82  99.0  99.0  99.0   98.3  | +0.06; +0.00
+  cls1 re-aligned  14.29  81.1  85.7  85.7   81.5  | +0.59; +0.66
+  cls2 no L-STF     6.29  35.8  35.8  41.0   33.5  | +0.47; +0.33
+  total clean-ASKNet +1.65; clean-B +0.99
+
+ManyRx s2025 CR (time path = old P); overall: B 91.91  B+align 92.43  clean 92.42  FAN 90.29  IB-RFF 90.04  WaveMLP 90.75  ASKNet 91.09
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     71.60  96.5  96.5  96.5   96.5  | +0.00; +0.00
+  cls1 exempt       9.09  99.4  99.4  99.4   98.5  | +0.08; +0.00
+  cls1 re-aligned  13.75  84.4  88.2  88.2   81.9  | +0.86; +0.52
+  cls2 no L-STF     5.56  39.2  39.2  39.1   31.9  | +0.40; -0.01
+  total clean-ASKNet +1.34; clean-B +0.51
+
+ManyRx s2025 CRD (time path = old P); overall: B 89.66  B+align 90.26  clean 90.38  FAN 89.05  IB-RFF 88.75  WaveMLP 88.46  ASKNet 88.93
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     70.60  94.7  94.7  94.7   94.2  | +0.30; +0.00
+  cls1 exempt       8.84  99.1  99.1  99.1   98.3  | +0.08; +0.00
+  cls1 re-aligned  14.27  82.2  86.4  86.4   81.3  | +0.73; +0.60
+  cls2 no L-STF     6.29  37.0  37.0  38.9   33.3  | +0.35; +0.12
+  total clean-ASKNet +1.46; clean-B +0.72
+
+ManySig s2023 CR (time path = P-aug); overall: B 93.58  B+align 94.33  clean 94.54  FAN 92.94  IB-RFF 94.62  WaveMLP 94.65  ASKNet 94.43
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     72.06  95.4  95.4  95.4   96.3  | -0.65; +0.00
+  cls1 exempt      16.03  99.0  99.0  99.0   98.9  | +0.01; +0.00
+  cls1 re-aligned  10.44  82.3  89.5  89.5   83.5  | +0.62; +0.75
+  cls2 no L-STF     1.47  25.6  25.6  40.3   31.8  | +0.12; +0.22
+  total clean-ASKNet +0.11; clean-B +0.97
+
+ManySig s2023 CRD (time path = P-aug); overall: B 92.12  B+align 92.42  clean 92.40  FAN 91.06  IB-RFF 94.06  WaveMLP 93.03  ASKNet 93.48
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     71.65  93.1  93.1  93.1   95.4  | -1.63; +0.00
+  cls1 exempt      15.97  98.8  98.8  98.8   98.3  | +0.08; +0.00
+  cls1 re-aligned  11.16  82.9  85.7  85.7   81.5  | +0.47; +0.31
+  cls2 no L-STF     1.22  29.5  29.5  27.8   27.3  | +0.01; -0.02
+  total clean-ASKNet -1.08; clean-B +0.28
+
+ManySig s2024 CR (time path = P-aug); overall: B 94.35  B+align 94.82  clean 95.10  FAN 92.17  IB-RFF 93.95  WaveMLP 92.35  ASKNet 94.69
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     72.06  96.3  96.3  96.3   96.4  | -0.08; +0.00
+  cls1 exempt      16.06  99.1  99.1  99.1   98.7  | +0.06; +0.00
+  cls1 re-aligned  10.42  83.6  88.1  88.1   85.4  | +0.28; +0.47
+  cls2 no L-STF     1.47  23.2  23.2  42.2   32.2  | +0.15; +0.28
+  total clean-ASKNet +0.41; clean-B +0.75
+
+ManySig s2024 CRD (time path = P-aug); overall: B 92.89  B+align 93.03  clean 93.22  FAN 91.05  IB-RFF 94.48  WaveMLP 90.22  ASKNet 93.49
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     71.65  94.2  94.2  94.2   95.6  | -0.99; +0.00
+  cls1 exempt      15.94  98.8  98.8  98.8   98.4  | +0.06; +0.00
+  cls1 re-aligned  11.19  83.3  84.6  84.6   79.7  | +0.55; +0.15
+  cls2 no L-STF     1.22  27.8  27.8  43.2   34.7  | +0.10; +0.19
+  total clean-ASKNet -0.27; clean-B +0.33
+
+ManySig s2025 CR (time path = P-aug); overall: B 93.49  B+align 94.58  clean 94.82  FAN 87.24  IB-RFF 87.90  WaveMLP 93.27  ASKNet 93.84
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     72.06  95.8  95.8  95.8   95.5  | +0.19; +0.00
+  cls1 exempt      15.78  99.6  99.6  99.6   98.5  | +0.17; +0.00
+  cls1 re-aligned  10.70  78.8  89.0  89.0   84.4  | +0.49; +1.09
+  cls2 no L-STF     1.47  21.8  21.8  37.9   28.9  | +0.13; +0.24
+  total clean-ASKNet +0.98; clean-B +1.33
+
+ManySig s2025 CRD (time path = P-aug); overall: B 92.74  B+align 93.58  clean 93.58  FAN 86.70  IB-RFF 86.72  WaveMLP 92.01  ASKNet 93.54
+  category         share  B     B+al  clean  ASKNet | contribution to clean-ASKNet; to clean-B
+  cls0 aligned     71.65  94.4  94.4  94.4   95.6  | -0.86; +0.00
+  cls1 exempt      15.79  99.5  99.5  99.5   98.5  | +0.15; +0.00
+  cls1 re-aligned  11.34  79.8  87.1  87.1   80.3  | +0.78; +0.83
+  cls2 no L-STF     1.22  27.3  27.3  27.8   30.1  | -0.03; +0.01
+  total clean-ASKNet +0.04; clean-B +0.84

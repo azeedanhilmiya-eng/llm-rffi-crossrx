@@ -1,0 +1,27 @@
+=== experiment 79 D1 (LoRa); self-checks {'cis_shape': [3, 52, 126], 'cis_gain': 2.8677438201896166e-09, 'cis_loop': 0.0, 'time_fit_recovery': 0.049177391646004556, 'op_t_idempotent_gap': 0.0008314658095674412, 'op_f_residual_gap': 0.0054894640393150125}
+   stand-in accuracy (unseen 15 mean | RTL 8 | other 7 | seen 5 test | training fit)
+   0:  72.15 |  67.78 |  77.14 |  72.96 |  76.77
+   T:  71.59 |  67.70 |  76.04 |  71.98 |  76.46
+   F:  76.33 |  72.47 |  80.73 |  76.78 |  80.57
+   Ftau:  72.77 |  69.09 |  76.99 |  73.20 |  77.26
+   Fsmooth:  73.35 |  69.91 |  77.29 |  72.54 |  77.51
+   A_T - A_0: unseen -0.55 [-0.89, -0.21]; RTL 8 mean -0.08; better / worse receivers 2 / 12
+   A_F - A_0: unseen +4.18 [+3.36, +4.97]; RTL 8 mean +4.70; better / worse receivers 15 / 0
+   A_Ftau - A_0 (report only): unseen +0.63 [-0.33, +1.63]; RTL 8 mean +1.31; better / worse receivers 9 / 6
+   A_Fsmooth - A_0 (report only): unseen +1.21 [+0.46, +1.91]; RTL 8 mean +2.14; better / worse receivers 13 / 2
+--- report: median per-packet RMS (RTL 9 / other 11 / ratio)
+   lowamp_db  0.0326 / 0.0428 / 0.76
+   lowph_rad  0.0152 / 0.0130 / 1.17
+   resamp_db  0.0739 / 0.0800 / 0.92
+   resph_rad  0.0122 / 0.0091 / 1.33
+--- report: two-way decomposition of the time-trajectory coefficients (sd: receiver / device / interaction / packet)
+   amp_P1_db  0.0043 / 0.0205 / 0.0080 / 0.0296
+   amp_P2_db  0.0012 / 0.0382 / 0.0024 / 0.0204
+   amp_P3_db  0.0009 / 0.0441 / 0.0021 / 0.0186
+   ph_P1_rad  0.0090 / 0.0460 / 0.0144 / 0.0279
+   ph_P2_rad  0.0039 / 0.0060 / 0.0019 / 0.0079
+   ph_P3_rad  0.0017 / 0.0083 / 0.0022 / 0.0041
+--- report: Spearman(low-order time phase, Shen hetero error) over the 15 unseen = +0.38
+=== reading (registered)
+   valid True; G1 False; G2 True
+   entry point found: frequency (G2); go to step 2
