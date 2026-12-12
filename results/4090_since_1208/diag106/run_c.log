@@ -1,0 +1,6 @@
+WiFi_RFFI wired 20240517, 4 training receivers -> 5th {'n_pairs': 50, 'D': 4.15, 'Cw': 1.382, 'Cs': 6.684, 'Cs90': 5.954, 'S': 4.082, 'common': 3.176, 'residual': 2.453, 'q_D_gt_Cs': 0.3, 'q_D_gt_halfS': 0.68, 'sessions_per_device': 4.0}
+WiFi_RFFI corridor 20251109, 4 training receivers -> 5th {'n_pairs': 40, 'D': 4.277, 'Cw': 15.246, 'Cs': 7.737, 'Cs90': 6.809, 'S': 5.586, 'common': 3.295, 'residual': 2.743, 'q_D_gt_Cs': 0.3, 'q_D_gt_halfS': 0.55, 'sessions_per_device': 4.0}
+WiFi_RFFI office 20240609, 4 training receivers -> 5th {'n_pairs': 50, 'D': 4.94, 'Cw': 3.167, 'Cs': 8.131, 'Cs90': 7.083, 'S': 3.481, 'common': 1.819, 'residual': 4.544, 'q_D_gt_Cs': 0.3, 'q_D_gt_halfS': 0.72, 'sessions_per_device': 4.0}
+WiSig ManySig CR, 1 training receiver x days 1-2 {'n_pairs': 1584, 'D': 1.926, 'Cw': 1.601, 'Cs': 0.351, 'Cs90': 0.342, 'S': 1.718, 'common': 1.627, 'residual': 0.935, 'q_D_gt_Cs': 0.885, 'q_D_gt_halfS': 0.68, 'sessions_per_device': 2.0}
+WiSig ManySig CRD, 1 training receiver x days 1-2 {'n_pairs': 1584, 'D': 1.91, 'Cw': 1.601, 'Cs': 0.351, 'Cs90': 0.342, 'S': 1.718, 'common': 1.632, 'residual': 0.908, 'q_D_gt_Cs': 0.877, 'q_D_gt_halfS': 0.667, 'sessions_per_device': 2.0}
+DIAG106C_DONE

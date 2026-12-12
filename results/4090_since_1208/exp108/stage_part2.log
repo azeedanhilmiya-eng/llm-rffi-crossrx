@@ -1,0 +1,716 @@
+nohup: 忽略输入
+== 2026年 12月 09日 星期三 17:00:47 CST exp108 start
+8eea3cf025e2aedb5c7c844148532ffc  pilot/q1209_exp108.sh
+b29125ffc17b05596221b498278a1a86  pilot/wifirffi_run8.py
+6ea57a2eb5b77d8111d8e4da58cd20d2  pilot/wisig_one_run.py
+90f8027460c3a93e23919a63cb40ea76  pilot/small_run25.py
+== 2026年 12月 09日 星期三 17:00:47 CST run x8w_P_trs2345_pk9sr3-20_osup_s0
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_s0     48s] mean over the 1 other receivers: 87.31%
+== 2026年 12月 09日 星期三 17:01:36 CST run x8w_P_trs2345_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_cfr_s0     42s] mean over the 1 other receivers: 69.20%
+== 2026年 12月 09日 星期三 17:02:19 CST run x8w_P_trs2345_pk9sr3-20_osup_s1
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_s1     34s] mean over the 1 other receivers: 85.82%
+== 2026年 12月 09日 星期三 17:02:54 CST run x8w_P_trs2345_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_cfr_s1     29s] mean over the 1 other receivers: 65.53%
+== 2026年 12月 09日 星期三 17:03:24 CST run x8w_P_trs2345_pk9sr3-20_osup_s2
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_s2     41s] mean over the 1 other receivers: 86.20%
+== 2026年 12月 09日 星期三 17:04:05 CST run x8w_P_trs2345_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_cfr_s2     56s] mean over the 1 other receivers: 67.42%
+== 2026年 12月 09日 星期三 17:05:02 CST run x8w_P_trs2345_pk9sr3-20_osup_s3
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_s3     22s] mean over the 1 other receivers: 88.67%
+== 2026年 12月 09日 星期三 17:05:26 CST run x8w_P_trs2345_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_cfr_s3     37s] mean over the 1 other receivers: 66.82%
+== 2026年 12月 09日 星期三 17:06:03 CST run x8w_P_trs2345_pk9sr3-20_osup_s4
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_s4     25s] mean over the 1 other receivers: 89.36%
+== 2026年 12月 09日 星期三 17:06:29 CST run x8w_P_trs2345_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_trs2345_pk9sr3-20_osup_cfr_s4     43s] mean over the 1 other receivers: 72.60%
+== 2026年 12月 09日 星期三 17:07:14 CST run x8w_P_trs1345_pk9sr3-20_osup_s0
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_s0     42s] mean over the 1 other receivers: 99.98%
+== 2026年 12月 09日 星期三 17:07:57 CST run x8w_P_trs1345_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_cfr_s0     29s] mean over the 1 other receivers: 100.00%
+== 2026年 12月 09日 星期三 17:08:26 CST run x8w_P_trs1345_pk9sr3-20_osup_s1
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_s1     50s] mean over the 1 other receivers: 93.02%
+== 2026年 12月 09日 星期三 17:09:18 CST run x8w_P_trs1345_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_cfr_s1     36s] mean over the 1 other receivers: 99.87%
+== 2026年 12月 09日 星期三 17:09:55 CST run x8w_P_trs1345_pk9sr3-20_osup_s2
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_s2     53s] mean over the 1 other receivers: 100.00%
+== 2026年 12月 09日 星期三 17:10:49 CST run x8w_P_trs1345_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_cfr_s2     33s] mean over the 1 other receivers: 99.84%
+== 2026年 12月 09日 星期三 17:11:23 CST run x8w_P_trs1345_pk9sr3-20_osup_s3
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_s3     45s] mean over the 1 other receivers: 97.04%
+== 2026年 12月 09日 星期三 17:12:09 CST run x8w_P_trs1345_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_cfr_s3     38s] mean over the 1 other receivers: 100.00%
+== 2026年 12月 09日 星期三 17:12:48 CST run x8w_P_trs1345_pk9sr3-20_osup_s4
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_s4     43s] mean over the 1 other receivers: 100.00%
+== 2026年 12月 09日 星期三 17:13:32 CST run x8w_P_trs1345_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_trs1345_pk9sr3-20_osup_cfr_s4     31s] mean over the 1 other receivers: 99.64%
+== 2026年 12月 09日 星期三 17:14:04 CST run x8w_P_trs1245_pk9sr3-20_osup_s0
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_s0     52s] mean over the 1 other receivers: 89.49%
+== 2026年 12月 09日 星期三 17:14:57 CST run x8w_P_trs1245_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_cfr_s0     32s] mean over the 1 other receivers: 99.98%
+== 2026年 12月 09日 星期三 17:15:30 CST run x8w_P_trs1245_pk9sr3-20_osup_s1
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_s1     46s] mean over the 1 other receivers: 88.51%
+== 2026年 12月 09日 星期三 17:16:17 CST run x8w_P_trs1245_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_cfr_s1     35s] mean over the 1 other receivers: 99.98%
+== 2026年 12月 09日 星期三 17:16:53 CST run x8w_P_trs1245_pk9sr3-20_osup_s2
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_s2     18s] mean over the 1 other receivers: 83.98%
+== 2026年 12月 09日 星期三 17:17:12 CST run x8w_P_trs1245_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_cfr_s2     36s] mean over the 1 other receivers: 99.96%
+== 2026年 12月 09日 星期三 17:17:49 CST run x8w_P_trs1245_pk9sr3-20_osup_s3
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_s3     54s] mean over the 1 other receivers: 80.09%
+== 2026年 12月 09日 星期三 17:18:44 CST run x8w_P_trs1245_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_cfr_s3     38s] mean over the 1 other receivers: 99.96%
+== 2026年 12月 09日 星期三 17:19:23 CST run x8w_P_trs1245_pk9sr3-20_osup_s4
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_s4     50s] mean over the 1 other receivers: 89.02%
+== 2026年 12月 09日 星期三 17:20:14 CST run x8w_P_trs1245_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_trs1245_pk9sr3-20_osup_cfr_s4     42s] mean over the 1 other receivers: 99.98%
+== 2026年 12月 09日 星期三 17:20:57 CST run x8w_P_trs1235_pk9sr3-20_osup_s0
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_s0     31s] mean over the 1 other receivers: 81.84%
+== 2026年 12月 09日 星期三 17:21:28 CST run x8w_P_trs1235_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_cfr_s0     33s] mean over the 1 other receivers: 99.96%
+== 2026年 12月 09日 星期三 17:22:03 CST run x8w_P_trs1235_pk9sr3-20_osup_s1
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_s1     34s] mean over the 1 other receivers: 89.98%
+== 2026年 12月 09日 星期三 17:22:37 CST run x8w_P_trs1235_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_cfr_s1     39s] mean over the 1 other receivers: 99.98%
+== 2026年 12月 09日 星期三 17:23:17 CST run x8w_P_trs1235_pk9sr3-20_osup_s2
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_s2     36s] mean over the 1 other receivers: 82.98%
+== 2026年 12月 09日 星期三 17:23:54 CST run x8w_P_trs1235_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_cfr_s2     42s] mean over the 1 other receivers: 99.91%
+== 2026年 12月 09日 星期三 17:24:38 CST run x8w_P_trs1235_pk9sr3-20_osup_s3
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_s3     37s] mean over the 1 other receivers: 80.47%
+== 2026年 12月 09日 星期三 17:25:16 CST run x8w_P_trs1235_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_cfr_s3     58s] mean over the 1 other receivers: 99.96%
+== 2026年 12月 09日 星期三 17:26:15 CST run x8w_P_trs1235_pk9sr3-20_osup_s4
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_s4     52s] mean over the 1 other receivers: 89.98%
+== 2026年 12月 09日 星期三 17:27:07 CST run x8w_P_trs1235_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_trs1235_pk9sr3-20_osup_cfr_s4     32s] mean over the 1 other receivers: 99.38%
+== 2026年 12月 09日 星期三 17:27:40 CST run x8w_P_trs1234_pk9sr3-20_osup_s0
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_s0     26s] mean over the 1 other receivers: 80.31%
+== 2026年 12月 09日 星期三 17:28:07 CST run x8w_P_trs1234_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_cfr_s0     32s] mean over the 1 other receivers: 99.96%
+== 2026年 12月 09日 星期三 17:28:39 CST run x8w_P_trs1234_pk9sr3-20_osup_s1
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_s1     26s] mean over the 1 other receivers: 81.42%
+== 2026年 12月 09日 星期三 17:29:06 CST run x8w_P_trs1234_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_cfr_s1     36s] mean over the 1 other receivers: 99.78%
+== 2026年 12月 09日 星期三 17:29:43 CST run x8w_P_trs1234_pk9sr3-20_osup_s2
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_s2     32s] mean over the 1 other receivers: 80.00%
+== 2026年 12月 09日 星期三 17:30:16 CST run x8w_P_trs1234_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_cfr_s2     31s] mean over the 1 other receivers: 99.91%
+== 2026年 12月 09日 星期三 17:30:48 CST run x8w_P_trs1234_pk9sr3-20_osup_s3
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_s3     44s] mean over the 1 other receivers: 80.00%
+== 2026年 12月 09日 星期三 17:31:32 CST run x8w_P_trs1234_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_cfr_s3     35s] mean over the 1 other receivers: 99.93%
+== 2026年 12月 09日 星期三 17:32:08 CST run x8w_P_trs1234_pk9sr3-20_osup_s4
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_s4     40s] mean over the 1 other receivers: 79.98%
+== 2026年 12月 09日 星期三 17:32:50 CST run x8w_P_trs1234_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_trs1234_pk9sr3-20_osup_cfr_s4     30s] mean over the 1 other receivers: 100.00%
+== 2026年 12月 09日 星期三 17:33:21 CST run x8w_P_tr1_pk9sr3-20_osup_s0
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_s0     28s] mean over the 4 other receivers: 55.91%
+== 2026年 12月 09日 星期三 17:33:50 CST run x8w_P_tr1_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_cfr_s0     25s] mean over the 4 other receivers: 84.17%
+== 2026年 12月 09日 星期三 17:34:16 CST run x8w_P_tr1_pk9sr3-20_osup_s1
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_s1     51s] mean over the 4 other receivers: 54.68%
+== 2026年 12月 09日 星期三 17:35:08 CST run x8w_P_tr1_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_cfr_s1     42s] mean over the 4 other receivers: 89.92%
+== 2026年 12月 09日 星期三 17:35:50 CST run x8w_P_tr1_pk9sr3-20_osup_s2
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_s2     24s] mean over the 4 other receivers: 56.68%
+== 2026年 12月 09日 星期三 17:36:15 CST run x8w_P_tr1_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_cfr_s2     27s] mean over the 4 other receivers: 77.66%
+== 2026年 12月 09日 星期三 17:36:43 CST run x8w_P_tr1_pk9sr3-20_osup_s3
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_s3     78s] mean over the 4 other receivers: 55.18%
+== 2026年 12月 09日 星期三 17:38:03 CST run x8w_P_tr1_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_cfr_s3     78s] mean over the 4 other receivers: 80.19%
+== 2026年 12月 09日 星期三 17:39:22 CST run x8w_P_tr1_pk9sr3-20_osup_s4
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_s4     50s] mean over the 4 other receivers: 60.42%
+== 2026年 12月 09日 星期三 17:40:13 CST run x8w_P_tr1_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_tr1_pk9sr3-20_osup_cfr_s4     43s] mean over the 4 other receivers: 82.03%
+== 2026年 12月 09日 星期三 17:40:57 CST run x8w_P_tr2_pk9sr3-20_osup_s0
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_s0     78s] mean over the 4 other receivers: 82.19%
+== 2026年 12月 09日 星期三 17:42:16 CST run x8w_P_tr2_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_cfr_s0     51s] mean over the 4 other receivers: 87.91%
+== 2026年 12月 09日 星期三 17:43:08 CST run x8w_P_tr2_pk9sr3-20_osup_s1
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_s1     37s] mean over the 4 other receivers: 77.28%
+== 2026年 12月 09日 星期三 17:43:46 CST run x8w_P_tr2_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_cfr_s1     78s] mean over the 4 other receivers: 87.94%
+== 2026年 12月 09日 星期三 17:45:05 CST run x8w_P_tr2_pk9sr3-20_osup_s2
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_s2     36s] mean over the 4 other receivers: 76.66%
+== 2026年 12月 09日 星期三 17:45:42 CST run x8w_P_tr2_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_cfr_s2     33s] mean over the 4 other receivers: 83.04%
+== 2026年 12月 09日 星期三 17:46:16 CST run x8w_P_tr2_pk9sr3-20_osup_s3
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_s3     57s] mean over the 4 other receivers: 78.38%
+== 2026年 12月 09日 星期三 17:47:14 CST run x8w_P_tr2_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_cfr_s3     26s] mean over the 4 other receivers: 89.45%
+== 2026年 12月 09日 星期三 17:47:41 CST run x8w_P_tr2_pk9sr3-20_osup_s4
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_s4     16s] mean over the 4 other receivers: 75.82%
+== 2026年 12月 09日 星期三 17:47:58 CST run x8w_P_tr2_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_tr2_pk9sr3-20_osup_cfr_s4     44s] mean over the 4 other receivers: 84.51%
+== 2026年 12月 09日 星期三 17:48:43 CST run x8w_P_tr3_pk9sr3-20_osup_s0
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_s0     22s] mean over the 4 other receivers: 67.77%
+== 2026年 12月 09日 星期三 17:49:06 CST run x8w_P_tr3_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_cfr_s0     31s] mean over the 4 other receivers: 91.63%
+== 2026年 12月 09日 星期三 17:49:38 CST run x8w_P_tr3_pk9sr3-20_osup_s1
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_s1     19s] mean over the 4 other receivers: 67.09%
+== 2026年 12月 09日 星期三 17:49:58 CST run x8w_P_tr3_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_cfr_s1     44s] mean over the 4 other receivers: 91.05%
+== 2026年 12月 09日 星期三 17:50:44 CST run x8w_P_tr3_pk9sr3-20_osup_s2
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_s2     14s] mean over the 4 other receivers: 60.96%
+== 2026年 12月 09日 星期三 17:50:58 CST run x8w_P_tr3_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_cfr_s2     48s] mean over the 4 other receivers: 90.69%
+== 2026年 12月 09日 星期三 17:51:47 CST run x8w_P_tr3_pk9sr3-20_osup_s3
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_s3     16s] mean over the 4 other receivers: 63.86%
+== 2026年 12月 09日 星期三 17:52:04 CST run x8w_P_tr3_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_cfr_s3     53s] mean over the 4 other receivers: 90.63%
+== 2026年 12月 09日 星期三 17:52:58 CST run x8w_P_tr3_pk9sr3-20_osup_s4
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_s4     16s] mean over the 4 other receivers: 63.01%
+== 2026年 12月 09日 星期三 17:53:16 CST run x8w_P_tr3_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_tr3_pk9sr3-20_osup_cfr_s4     44s] mean over the 4 other receivers: 91.95%
+== 2026年 12月 09日 星期三 17:54:00 CST run x8w_P_tr4_pk9sr3-20_osup_s0
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_s0     29s] mean over the 4 other receivers: 64.02%
+== 2026年 12月 09日 星期三 17:54:31 CST run x8w_P_tr4_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_cfr_s0     37s] mean over the 4 other receivers: 92.01%
+== 2026年 12月 09日 星期三 17:55:08 CST run x8w_P_tr4_pk9sr3-20_osup_s1
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_s1     11s] mean over the 4 other receivers: 60.72%
+== 2026年 12月 09日 星期三 17:55:20 CST run x8w_P_tr4_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_cfr_s1     44s] mean over the 4 other receivers: 90.81%
+== 2026年 12月 09日 星期三 17:56:05 CST run x8w_P_tr4_pk9sr3-20_osup_s2
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_s2     16s] mean over the 4 other receivers: 61.58%
+== 2026年 12月 09日 星期三 17:56:22 CST run x8w_P_tr4_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_cfr_s2     35s] mean over the 4 other receivers: 90.06%
+== 2026年 12月 09日 星期三 17:56:58 CST run x8w_P_tr4_pk9sr3-20_osup_s3
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_s3     24s] mean over the 4 other receivers: 62.97%
+== 2026年 12月 09日 星期三 17:57:23 CST run x8w_P_tr4_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_cfr_s3     48s] mean over the 4 other receivers: 91.66%
+== 2026年 12月 09日 星期三 17:58:12 CST run x8w_P_tr4_pk9sr3-20_osup_s4
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_s4     17s] mean over the 4 other receivers: 64.18%
+== 2026年 12月 09日 星期三 17:58:30 CST run x8w_P_tr4_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_tr4_pk9sr3-20_osup_cfr_s4     48s] mean over the 4 other receivers: 90.91%
+== 2026年 12月 09日 星期三 17:59:18 CST run x8w_P_tr5_pk9sr3-20_osup_s0
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_s0     80s] mean over the 4 other receivers: 46.01%
+== 2026年 12月 09日 星期三 18:00:39 CST run x8w_P_tr5_pk9sr3-20_osup_cfr_s0
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_cfr_s0     56s] mean over the 4 other receivers: 91.69%
+== 2026年 12月 09日 星期三 18:01:36 CST run x8w_P_tr5_pk9sr3-20_osup_s1
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_s1     15s] mean over the 4 other receivers: 46.21%
+== 2026年 12月 09日 星期三 18:01:52 CST run x8w_P_tr5_pk9sr3-20_osup_cfr_s1
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_cfr_s1     47s] mean over the 4 other receivers: 90.91%
+== 2026年 12月 09日 星期三 18:02:40 CST run x8w_P_tr5_pk9sr3-20_osup_s2
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_s2     32s] mean over the 4 other receivers: 42.87%
+== 2026年 12月 09日 星期三 18:03:13 CST run x8w_P_tr5_pk9sr3-20_osup_cfr_s2
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_cfr_s2     37s] mean over the 4 other receivers: 90.87%
+== 2026年 12月 09日 星期三 18:03:51 CST run x8w_P_tr5_pk9sr3-20_osup_s3
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_s3     12s] mean over the 4 other receivers: 42.04%
+== 2026年 12月 09日 星期三 18:04:03 CST run x8w_P_tr5_pk9sr3-20_osup_cfr_s3
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_cfr_s3     79s] mean over the 4 other receivers: 90.95%
+== 2026年 12月 09日 星期三 18:05:23 CST run x8w_P_tr5_pk9sr3-20_osup_s4
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_s4     58s] mean over the 4 other receivers: 45.49%
+== 2026年 12月 09日 星期三 18:06:22 CST run x8w_P_tr5_pk9sr3-20_osup_cfr_s4
+[wifirffi x8w_P_tr5_pk9sr3-20_osup_cfr_s4     38s] mean over the 4 other receivers: 93.81%
+== 2026年 12月 09日 星期三 18:07:01 CST W wired done
+== 2026年 12月 09日 星期三 18:07:01 CST run one0_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023     11s] eval seen_same 100.00 seen_d34 58.96 CR 58.64 CRD 59.75
+[wisig_one_run] check: kept 2400 windows of receiver 3 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:07:14 CST run one0_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      7s] eval seen_same 99.72 seen_d34 39.54 CR 30.28 CRD 34.25
+[wisig_one_run] check: kept 2400 windows of receiver 3 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:07:22 CST run one1_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      8s] eval seen_same 98.89 seen_d34 47.30 CR 35.25 CRD 34.75
+[wisig_one_run] check: kept 2400 windows of receiver 4 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:07:32 CST run one1_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      8s] eval seen_same 98.61 seen_d34 39.19 CR 37.86 CRD 34.92
+[wisig_one_run] check: kept 2400 windows of receiver 4 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:07:41 CST run one2_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      7s] eval seen_same 99.72 seen_d34 53.52 CR 52.11 CRD 48.72
+[wisig_one_run] check: kept 2400 windows of receiver 5 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:07:49 CST run one2_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      8s] eval seen_same 99.72 seen_d34 45.68 CR 39.81 CRD 30.72
+[wisig_one_run] check: kept 2400 windows of receiver 5 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:07:59 CST run one3_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      7s] eval seen_same 100.00 seen_d34 65.26 CR 80.89 CRD 74.64
+[wisig_one_run] check: kept 2400 windows of receiver 6 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:08:08 CST run one3_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      8s] eval seen_same 99.72 seen_d34 64.66 CR 70.67 CRD 62.83
+[wisig_one_run] check: kept 2400 windows of receiver 6 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:08:18 CST run one4_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      7s] eval seen_same 99.17 seen_d34 58.25 CR 56.36 CRD 61.25
+[wisig_one_run] check: kept 2400 windows of receiver 7 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:08:26 CST run one4_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      7s] eval seen_same 99.72 seen_d34 53.58 CR 51.33 CRD 47.75
+[wisig_one_run] check: kept 2400 windows of receiver 7 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:08:35 CST run one5_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023     11s] eval seen_same 100.00 seen_d34 58.82 CR 66.53 CRD 68.33
+[wisig_one_run] check: kept 2400 windows of receiver 8 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:08:47 CST run one5_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023     10s] eval seen_same 100.00 seen_d34 39.64 CR 43.00 CRD 43.08
+[wisig_one_run] check: kept 2400 windows of receiver 8 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:08:59 CST run one6_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      8s] eval seen_same 97.78 seen_d34 42.99 CR 26.94 CRD 24.61
+[wisig_one_run] check: kept 2400 windows of receiver 9 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:09:08 CST run one6_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      7s] eval seen_same 96.67 seen_d34 40.04 CR 22.75 CRD 24.22
+[wisig_one_run] check: kept 2400 windows of receiver 9 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:09:17 CST run one7_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      6s] eval seen_same 97.50 seen_d34 55.70 CR 70.53 CRD 70.83
+[wisig_one_run] check: kept 2400 windows of receiver 10 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:09:25 CST run one7_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      7s] eval seen_same 97.50 seen_d34 45.13 CR 44.19 CRD 49.81
+[wisig_one_run] check: kept 2400 windows of receiver 10 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:09:34 CST run one8_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      6s] eval seen_same 96.11 seen_d34 46.82 CR 40.97 CRD 37.42
+[wisig_one_run] check: kept 2400 windows of receiver 11 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:09:41 CST run one8_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023      6s] eval seen_same 96.11 seen_d34 36.51 CR 29.33 CRD 20.64
+[wisig_one_run] check: kept 2400 windows of receiver 11 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:09:49 CST run one0_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023     25s] eval seen_same 100.00 seen_d34 76.51 CR 62.94 CRD 65.17
+[wisig_one_run] check: kept 2400 windows of receiver 0 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:10:15 CST run one0_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      9s] eval seen_same 99.72 seen_d34 60.32 CR 50.78 CRD 49.92
+[wisig_one_run] check: kept 2400 windows of receiver 0 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:10:26 CST run one1_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023     10s] eval seen_same 99.44 seen_d34 70.06 CR 51.47 CRD 52.94
+[wisig_one_run] check: kept 2400 windows of receiver 1 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:10:38 CST run one1_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      8s] eval seen_same 99.44 seen_d34 65.92 CR 40.11 CRD 44.58
+[wisig_one_run] check: kept 2400 windows of receiver 1 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:10:48 CST run one2_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      7s] eval seen_same 99.72 seen_d34 64.63 CR 46.31 CRD 41.61
+[wisig_one_run] check: kept 2400 windows of receiver 2 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:10:57 CST run one2_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023     11s] eval seen_same 99.72 seen_d34 52.65 CR 32.47 CRD 29.92
+[wisig_one_run] check: kept 2400 windows of receiver 2 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:11:09 CST run one3_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023     10s] eval seen_same 99.72 seen_d34 68.33 CR 56.44 CRD 58.75
+[wisig_one_run] check: kept 2400 windows of receiver 6 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:11:21 CST run one3_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023     12s] eval seen_same 100.00 seen_d34 67.94 CR 56.39 CRD 61.78
+[wisig_one_run] check: kept 2400 windows of receiver 6 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:11:34 CST run one4_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      8s] eval seen_same 99.72 seen_d34 54.62 CR 55.03 CRD 44.81
+[wisig_one_run] check: kept 2400 windows of receiver 7 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:11:43 CST run one4_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      8s] eval seen_same 99.17 seen_d34 53.10 CR 53.72 CRD 48.72
+[wisig_one_run] check: kept 2400 windows of receiver 7 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:11:53 CST run one5_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023     10s] eval seen_same 100.00 seen_d34 58.06 CR 43.72 CRD 39.53
+[wisig_one_run] check: kept 2400 windows of receiver 8 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:12:05 CST run one5_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023     25s] eval seen_same 100.00 seen_d34 32.28 CR 14.36 CRD 13.97
+[wisig_one_run] check: kept 2400 windows of receiver 8 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:12:31 CST run one6_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      6s] eval seen_same 98.06 seen_d34 33.34 CR 41.89 CRD 32.11
+[wisig_one_run] check: kept 2400 windows of receiver 9 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:12:39 CST run one6_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      8s] eval seen_same 96.94 seen_d34 30.12 CR 39.64 CRD 32.58
+[wisig_one_run] check: kept 2400 windows of receiver 9 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:12:49 CST run one7_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      9s] eval seen_same 98.06 seen_d34 60.38 CR 52.44 CRD 44.47
+[wisig_one_run] check: kept 2400 windows of receiver 10 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:12:59 CST run one7_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      7s] eval seen_same 97.50 seen_d34 49.69 CR 40.67 CRD 33.14
+[wisig_one_run] check: kept 2400 windows of receiver 10 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:13:08 CST run one8_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      6s] eval seen_same 96.67 seen_d34 48.52 CR 33.78 CRD 28.94
+[wisig_one_run] check: kept 2400 windows of receiver 11 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:13:16 CST run one8_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023      6s] eval seen_same 96.11 seen_d34 25.83 CR 18.33 CRD 15.72
+[wisig_one_run] check: kept 2400 windows of receiver 11 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:13:23 CST run one0_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023     25s] eval seen_same 100.00 seen_d34 75.97 CR 70.92 CRD 66.78
+[wisig_one_run] check: kept 2400 windows of receiver 0 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:13:50 CST run one0_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      9s] eval seen_same 99.72 seen_d34 60.89 CR 46.47 CRD 48.22
+[wisig_one_run] check: kept 2400 windows of receiver 0 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:14:00 CST run one1_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023     10s] eval seen_same 99.44 seen_d34 63.87 CR 74.11 CRD 71.53
+[wisig_one_run] check: kept 2400 windows of receiver 1 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:14:12 CST run one1_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      8s] eval seen_same 99.44 seen_d34 60.12 CR 69.67 CRD 61.97
+[wisig_one_run] check: kept 2400 windows of receiver 1 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:14:22 CST run one2_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      7s] eval seen_same 99.72 seen_d34 55.81 CR 60.75 CRD 68.06
+[wisig_one_run] check: kept 2400 windows of receiver 2 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:14:31 CST run one2_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023     11s] eval seen_same 99.72 seen_d34 46.07 CR 45.78 CRD 49.64
+[wisig_one_run] check: kept 2400 windows of receiver 2 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:14:44 CST run one3_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      7s] eval seen_same 100.00 seen_d34 58.01 CR 46.36 CRD 44.11
+[wisig_one_run] check: kept 2400 windows of receiver 3 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:14:52 CST run one3_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023     25s] eval seen_same 100.00 seen_d34 25.56 CR 23.83 CRD 20.67
+[wisig_one_run] check: kept 2400 windows of receiver 3 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:15:18 CST run one4_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      7s] eval seen_same 98.61 seen_d34 36.90 CR 34.64 CRD 33.06
+[wisig_one_run] check: kept 2400 windows of receiver 4 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:15:27 CST run one4_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      7s] eval seen_same 98.89 seen_d34 34.57 CR 23.78 CRD 27.19
+[wisig_one_run] check: kept 2400 windows of receiver 4 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:15:36 CST run one5_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      8s] eval seen_same 99.72 seen_d34 51.85 CR 53.58 CRD 50.89
+[wisig_one_run] check: kept 2400 windows of receiver 5 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:15:45 CST run one5_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      8s] eval seen_same 99.72 seen_d34 38.54 CR 48.56 CRD 46.33
+[wisig_one_run] check: kept 2400 windows of receiver 5 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:15:55 CST run one6_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      7s] eval seen_same 98.06 seen_d34 36.42 CR 29.39 CRD 22.89
+[wisig_one_run] check: kept 2400 windows of receiver 9 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:16:03 CST run one6_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      7s] eval seen_same 96.94 seen_d34 34.12 CR 27.11 CRD 20.58
+[wisig_one_run] check: kept 2400 windows of receiver 9 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:16:12 CST run one7_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      9s] eval seen_same 98.06 seen_d34 54.26 CR 63.81 CRD 62.83
+[wisig_one_run] check: kept 2400 windows of receiver 10 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:16:23 CST run one7_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      7s] eval seen_same 97.50 seen_d34 44.55 CR 54.97 CRD 48.56
+[wisig_one_run] check: kept 2400 windows of receiver 10 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:16:31 CST run one8_raw smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      6s] eval seen_same 96.67 seen_d34 40.22 CR 55.06 CRD 53.83
+[wisig_one_run] check: kept 2400 windows of receiver 11 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:16:39 CST run one8_cfr smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023      6s] eval seen_same 96.11 seen_d34 23.96 CR 35.50 CRD 21.33
+[wisig_one_run] check: kept 2400 windows of receiver 11 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:16:47 CST run one0_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023     15s] eval seen_same 100.00 seen_d34 69.28 CR 63.78 CRD 66.89
+[wisig_one_run] check: kept 2400 windows of receiver 0 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:17:03 CST run one0_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      9s] eval seen_same 99.72 seen_d34 62.19 CR 58.25 CRD 59.14
+[wisig_one_run] check: kept 2400 windows of receiver 0 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:17:13 CST run one1_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      9s] eval seen_same 99.44 seen_d34 67.61 CR 55.14 CRD 60.03
+[wisig_one_run] check: kept 2400 windows of receiver 1 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:17:23 CST run one1_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023     10s] eval seen_same 99.44 seen_d34 63.11 CR 45.03 CRD 53.22
+[wisig_one_run] check: kept 2400 windows of receiver 1 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:17:35 CST run one2_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023     11s] eval seen_same 99.72 seen_d34 62.99 CR 43.83 CRD 39.33
+[wisig_one_run] check: kept 2400 windows of receiver 2 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:17:48 CST run one2_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      8s] eval seen_same 99.44 seen_d34 54.96 CR 41.39 CRD 34.75
+[wisig_one_run] check: kept 2400 windows of receiver 2 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:17:57 CST run one3_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023     11s] eval seen_same 100.00 seen_d34 61.10 CR 52.11 CRD 53.33
+[wisig_one_run] check: kept 2400 windows of receiver 3 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:18:10 CST run one3_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      7s] eval seen_same 99.72 seen_d34 40.02 CR 39.61 CRD 32.81
+[wisig_one_run] check: kept 2400 windows of receiver 3 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:18:19 CST run one4_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      8s] eval seen_same 98.89 seen_d34 42.61 CR 47.61 CRD 48.81
+[wisig_one_run] check: kept 2400 windows of receiver 4 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:18:28 CST run one4_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      8s] eval seen_same 98.61 seen_d34 39.25 CR 36.92 CRD 34.72
+[wisig_one_run] check: kept 2400 windows of receiver 4 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:18:37 CST run one5_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      7s] eval seen_same 99.72 seen_d34 55.94 CR 42.61 CRD 41.44
+[wisig_one_run] check: kept 2400 windows of receiver 5 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:18:46 CST run one5_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      9s] eval seen_same 99.72 seen_d34 43.03 CR 43.17 CRD 38.67
+[wisig_one_run] check: kept 2400 windows of receiver 5 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:18:56 CST run one6_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      7s] eval seen_same 100.00 seen_d34 66.53 CR 65.56 CRD 70.83
+[wisig_one_run] check: kept 2400 windows of receiver 6 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:19:05 CST run one6_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      8s] eval seen_same 99.72 seen_d34 62.79 CR 65.56 CRD 68.44
+[wisig_one_run] check: kept 2400 windows of receiver 6 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:19:14 CST run one7_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      7s] eval seen_same 99.17 seen_d34 63.15 CR 45.39 CRD 46.56
+[wisig_one_run] check: kept 2400 windows of receiver 7 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:19:22 CST run one7_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023      7s] eval seen_same 99.72 seen_d34 54.43 CR 42.36 CRD 45.22
+[wisig_one_run] check: kept 2400 windows of receiver 7 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:19:31 CST run one8_raw smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023     11s] eval seen_same 100.00 seen_d34 61.86 CR 54.72 CRD 59.22
+[wisig_one_run] check: kept 2400 windows of receiver 8 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:19:44 CST run one8_cfr smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023     10s] eval seen_same 100.00 seen_d34 38.70 CR 37.36 CRD 45.89
+[wisig_one_run] check: kept 2400 windows of receiver 8 (days 1-2, counted per load), dropped 16 units
+== 2026年 12月 09日 星期三 18:19:55 CST S done
+== 2026年 12月 09日 星期三 18:19:55 CST run x8c_P_trs2345_pk9sr3-20_osup_s0
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_s0     47s] mean over the 1 other receivers: 74.69%
+== 2026年 12月 09日 星期三 18:20:43 CST run x8c_P_trs2345_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_cfr_s0     33s] mean over the 1 other receivers: 95.47%
+== 2026年 12月 09日 星期三 18:21:17 CST run x8c_P_trs2345_pk9sr3-20_osup_s1
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_s1     25s] mean over the 1 other receivers: 85.89%
+== 2026年 12月 09日 星期三 18:21:43 CST run x8c_P_trs2345_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_cfr_s1     34s] mean over the 1 other receivers: 93.58%
+== 2026年 12月 09日 星期三 18:22:18 CST run x8c_P_trs2345_pk9sr3-20_osup_s2
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_s2     25s] mean over the 1 other receivers: 85.81%
+== 2026年 12月 09日 星期三 18:22:44 CST run x8c_P_trs2345_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_cfr_s2     33s] mean over the 1 other receivers: 94.03%
+== 2026年 12月 09日 星期三 18:23:18 CST run x8c_P_trs2345_pk9sr3-20_osup_s3
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_s3     20s] mean over the 1 other receivers: 82.33%
+== 2026年 12月 09日 星期三 18:23:40 CST run x8c_P_trs2345_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_cfr_s3     45s] mean over the 1 other receivers: 96.78%
+== 2026年 12月 09日 星期三 18:24:26 CST run x8c_P_trs2345_pk9sr3-20_osup_s4
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_s4     35s] mean over the 1 other receivers: 81.89%
+== 2026年 12月 09日 星期三 18:25:02 CST run x8c_P_trs2345_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_trs2345_pk9sr3-20_osup_cfr_s4     36s] mean over the 1 other receivers: 90.31%
+== 2026年 12月 09日 星期三 18:25:38 CST run x8c_P_trs1345_pk9sr3-20_osup_s0
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_s0     32s] mean over the 1 other receivers: 85.58%
+== 2026年 12月 09日 星期三 18:26:11 CST run x8c_P_trs1345_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_cfr_s0     44s] mean over the 1 other receivers: 94.58%
+== 2026年 12月 09日 星期三 18:26:57 CST run x8c_P_trs1345_pk9sr3-20_osup_s1
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_s1     33s] mean over the 1 other receivers: 84.94%
+== 2026年 12月 09日 星期三 18:27:31 CST run x8c_P_trs1345_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_cfr_s1     23s] mean over the 1 other receivers: 73.14%
+== 2026年 12月 09日 星期三 18:27:55 CST run x8c_P_trs1345_pk9sr3-20_osup_s2
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_s2     29s] mean over the 1 other receivers: 84.44%
+== 2026年 12月 09日 星期三 18:28:25 CST run x8c_P_trs1345_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_cfr_s2     22s] mean over the 1 other receivers: 67.92%
+== 2026年 12月 09日 星期三 18:28:48 CST run x8c_P_trs1345_pk9sr3-20_osup_s3
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_s3     33s] mean over the 1 other receivers: 85.47%
+== 2026年 12月 09日 星期三 18:29:22 CST run x8c_P_trs1345_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_cfr_s3     34s] mean over the 1 other receivers: 87.92%
+== 2026年 12月 09日 星期三 18:29:57 CST run x8c_P_trs1345_pk9sr3-20_osup_s4
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_s4     54s] mean over the 1 other receivers: 85.92%
+== 2026年 12月 09日 星期三 18:30:53 CST run x8c_P_trs1345_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_trs1345_pk9sr3-20_osup_cfr_s4     23s] mean over the 1 other receivers: 68.69%
+== 2026年 12月 09日 星期三 18:31:17 CST run x8c_P_trs1245_pk9sr3-20_osup_s0
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_s0     39s] mean over the 1 other receivers: 98.47%
+== 2026年 12月 09日 星期三 18:31:57 CST run x8c_P_trs1245_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_cfr_s0     23s] mean over the 1 other receivers: 98.06%
+== 2026年 12月 09日 星期三 18:32:21 CST run x8c_P_trs1245_pk9sr3-20_osup_s1
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_s1     25s] mean over the 1 other receivers: 97.39%
+== 2026年 12月 09日 星期三 18:32:48 CST run x8c_P_trs1245_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_cfr_s1     29s] mean over the 1 other receivers: 97.83%
+== 2026年 12月 09日 星期三 18:33:18 CST run x8c_P_trs1245_pk9sr3-20_osup_s2
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_s2     40s] mean over the 1 other receivers: 97.81%
+== 2026年 12月 09日 星期三 18:33:59 CST run x8c_P_trs1245_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_cfr_s2     22s] mean over the 1 other receivers: 94.08%
+== 2026年 12月 09日 星期三 18:34:22 CST run x8c_P_trs1245_pk9sr3-20_osup_s3
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_s3     25s] mean over the 1 other receivers: 97.86%
+== 2026年 12月 09日 星期三 18:34:47 CST run x8c_P_trs1245_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_cfr_s3     39s] mean over the 1 other receivers: 95.17%
+== 2026年 12月 09日 星期三 18:35:27 CST run x8c_P_trs1245_pk9sr3-20_osup_s4
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_s4     38s] mean over the 1 other receivers: 97.39%
+== 2026年 12月 09日 星期三 18:36:06 CST run x8c_P_trs1245_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_trs1245_pk9sr3-20_osup_cfr_s4     36s] mean over the 1 other receivers: 94.00%
+== 2026年 12月 09日 星期三 18:36:43 CST run x8c_P_trs1235_pk9sr3-20_osup_s0
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_s0     32s] mean over the 1 other receivers: 86.72%
+== 2026年 12月 09日 星期三 18:37:16 CST run x8c_P_trs1235_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_cfr_s0     30s] mean over the 1 other receivers: 98.17%
+== 2026年 12月 09日 星期三 18:37:47 CST run x8c_P_trs1235_pk9sr3-20_osup_s1
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_s1     25s] mean over the 1 other receivers: 80.56%
+== 2026年 12月 09日 星期三 18:38:14 CST run x8c_P_trs1235_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_cfr_s1     29s] mean over the 1 other receivers: 98.25%
+== 2026年 12月 09日 星期三 18:38:44 CST run x8c_P_trs1235_pk9sr3-20_osup_s2
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_s2     38s] mean over the 1 other receivers: 80.06%
+== 2026年 12月 09日 星期三 18:39:23 CST run x8c_P_trs1235_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_cfr_s2     32s] mean over the 1 other receivers: 98.39%
+== 2026年 12月 09日 星期三 18:39:56 CST run x8c_P_trs1235_pk9sr3-20_osup_s3
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_s3     26s] mean over the 1 other receivers: 83.67%
+== 2026年 12月 09日 星期三 18:40:23 CST run x8c_P_trs1235_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_cfr_s3     38s] mean over the 1 other receivers: 98.31%
+== 2026年 12月 09日 星期三 18:41:02 CST run x8c_P_trs1235_pk9sr3-20_osup_s4
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_s4     31s] mean over the 1 other receivers: 85.89%
+== 2026年 12月 09日 星期三 18:41:34 CST run x8c_P_trs1235_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_trs1235_pk9sr3-20_osup_cfr_s4     37s] mean over the 1 other receivers: 98.08%
+== 2026年 12月 09日 星期三 18:42:12 CST run x8c_P_trs1234_pk9sr3-20_osup_s0
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_s0     30s] mean over the 1 other receivers: 97.75%
+== 2026年 12月 09日 星期三 18:42:43 CST run x8c_P_trs1234_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_cfr_s0     35s] mean over the 1 other receivers: 98.75%
+== 2026年 12月 09日 星期三 18:43:19 CST run x8c_P_trs1234_pk9sr3-20_osup_s1
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_s1     30s] mean over the 1 other receivers: 97.97%
+== 2026年 12月 09日 星期三 18:43:50 CST run x8c_P_trs1234_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_cfr_s1     35s] mean over the 1 other receivers: 98.28%
+== 2026年 12月 09日 星期三 18:44:25 CST run x8c_P_trs1234_pk9sr3-20_osup_s2
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_s2     52s] mean over the 1 other receivers: 97.41%
+== 2026年 12月 09日 星期三 18:45:18 CST run x8c_P_trs1234_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_cfr_s2     36s] mean over the 1 other receivers: 97.91%
+== 2026年 12月 09日 星期三 18:45:55 CST run x8c_P_trs1234_pk9sr3-20_osup_s3
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_s3     26s] mean over the 1 other receivers: 97.30%
+== 2026年 12月 09日 星期三 18:46:21 CST run x8c_P_trs1234_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_cfr_s3     32s] mean over the 1 other receivers: 98.58%
+== 2026年 12月 09日 星期三 18:46:54 CST run x8c_P_trs1234_pk9sr3-20_osup_s4
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_s4     33s] mean over the 1 other receivers: 97.53%
+== 2026年 12月 09日 星期三 18:47:29 CST run x8c_P_trs1234_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_trs1234_pk9sr3-20_osup_cfr_s4     56s] mean over the 1 other receivers: 97.89%
+== 2026年 12月 09日 星期三 18:48:26 CST run x8c_P_tr1_pk9sr3-20_osup_s0
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_s0     16s] mean over the 4 other receivers: 65.30%
+== 2026年 12月 09日 星期三 18:48:42 CST run x8c_P_tr1_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_cfr_s0     19s] mean over the 4 other receivers: 89.88%
+== 2026年 12月 09日 星期三 18:49:02 CST run x8c_P_tr1_pk9sr3-20_osup_s1
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_s1     14s] mean over the 4 other receivers: 63.77%
+== 2026年 12月 09日 星期三 18:49:17 CST run x8c_P_tr1_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_cfr_s1     23s] mean over the 4 other receivers: 94.01%
+== 2026年 12月 09日 星期三 18:49:40 CST run x8c_P_tr1_pk9sr3-20_osup_s2
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_s2     25s] mean over the 4 other receivers: 67.14%
+== 2026年 12月 09日 星期三 18:50:06 CST run x8c_P_tr1_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_cfr_s2     25s] mean over the 4 other receivers: 85.08%
+== 2026年 12月 09日 星期三 18:50:32 CST run x8c_P_tr1_pk9sr3-20_osup_s3
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_s3     14s] mean over the 4 other receivers: 62.35%
+== 2026年 12月 09日 星期三 18:50:48 CST run x8c_P_tr1_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_cfr_s3     29s] mean over the 4 other receivers: 89.76%
+== 2026年 12月 09日 星期三 18:51:18 CST run x8c_P_tr1_pk9sr3-20_osup_s4
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_s4     14s] mean over the 4 other receivers: 64.30%
+== 2026年 12月 09日 星期三 18:51:32 CST run x8c_P_tr1_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_tr1_pk9sr3-20_osup_cfr_s4     23s] mean over the 4 other receivers: 87.62%
+== 2026年 12月 09日 星期三 18:51:56 CST run x8c_P_tr2_pk9sr3-20_osup_s0
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_s0     10s] mean over the 4 other receivers: 67.13%
+== 2026年 12月 09日 星期三 18:52:08 CST run x8c_P_tr2_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_cfr_s0     25s] mean over the 4 other receivers: 77.74%
+== 2026年 12月 09日 星期三 18:52:34 CST run x8c_P_tr2_pk9sr3-20_osup_s1
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_s1     44s] mean over the 4 other receivers: 79.79%
+== 2026年 12月 09日 星期三 18:53:19 CST run x8c_P_tr2_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_cfr_s1     34s] mean over the 4 other receivers: 71.53%
+== 2026年 12月 09日 星期三 18:53:54 CST run x8c_P_tr2_pk9sr3-20_osup_s2
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_s2     33s] mean over the 4 other receivers: 79.05%
+== 2026年 12月 09日 星期三 18:54:28 CST run x8c_P_tr2_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_cfr_s2     29s] mean over the 4 other receivers: 71.65%
+== 2026年 12月 09日 星期三 18:54:59 CST run x8c_P_tr2_pk9sr3-20_osup_s3
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_s3     42s] mean over the 4 other receivers: 78.94%
+== 2026年 12月 09日 星期三 18:55:42 CST run x8c_P_tr2_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_cfr_s3     41s] mean over the 4 other receivers: 79.68%
+== 2026年 12月 09日 星期三 18:56:23 CST run x8c_P_tr2_pk9sr3-20_osup_s4
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_s4     28s] mean over the 4 other receivers: 76.46%
+== 2026年 12月 09日 星期三 18:56:52 CST run x8c_P_tr2_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_tr2_pk9sr3-20_osup_cfr_s4     22s] mean over the 4 other receivers: 69.56%
+== 2026年 12月 09日 星期三 18:57:15 CST run x8c_P_tr3_pk9sr3-20_osup_s0
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_s0     16s] mean over the 4 other receivers: 75.89%
+== 2026年 12月 09日 星期三 18:57:33 CST run x8c_P_tr3_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_cfr_s0     34s] mean over the 4 other receivers: 96.19%
+== 2026年 12月 09日 星期三 18:58:07 CST run x8c_P_tr3_pk9sr3-20_osup_s1
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_s1     17s] mean over the 4 other receivers: 74.76%
+== 2026年 12月 09日 星期三 18:58:25 CST run x8c_P_tr3_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_cfr_s1     24s] mean over the 4 other receivers: 92.54%
+== 2026年 12月 09日 星期三 18:58:50 CST run x8c_P_tr3_pk9sr3-20_osup_s2
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_s2     17s] mean over the 4 other receivers: 76.07%
+== 2026年 12月 09日 星期三 18:59:09 CST run x8c_P_tr3_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_cfr_s2     30s] mean over the 4 other receivers: 93.55%
+== 2026年 12月 09日 星期三 18:59:40 CST run x8c_P_tr3_pk9sr3-20_osup_s3
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_s3     17s] mean over the 4 other receivers: 76.33%
+== 2026年 12月 09日 星期三 18:59:57 CST run x8c_P_tr3_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_cfr_s3     35s] mean over the 4 other receivers: 95.70%
+== 2026年 12月 09日 星期三 19:00:33 CST run x8c_P_tr3_pk9sr3-20_osup_s4
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_s4     28s] mean over the 4 other receivers: 75.82%
+== 2026年 12月 09日 星期三 19:01:02 CST run x8c_P_tr3_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_tr3_pk9sr3-20_osup_cfr_s4     31s] mean over the 4 other receivers: 92.53%
+== 2026年 12月 09日 星期三 19:01:34 CST run x8c_P_tr4_pk9sr3-20_osup_s0
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_s0     14s] mean over the 4 other receivers: 66.81%
+== 2026年 12月 09日 星期三 19:01:50 CST run x8c_P_tr4_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_cfr_s0     29s] mean over the 4 other receivers: 95.53%
+== 2026年 12月 09日 星期三 19:02:19 CST run x8c_P_tr4_pk9sr3-20_osup_s1
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_s1     17s] mean over the 4 other receivers: 68.47%
+== 2026年 12月 09日 星期三 19:02:37 CST run x8c_P_tr4_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_cfr_s1     36s] mean over the 4 other receivers: 94.85%
+== 2026年 12月 09日 星期三 19:03:14 CST run x8c_P_tr4_pk9sr3-20_osup_s2
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_s2     19s] mean over the 4 other receivers: 68.35%
+== 2026年 12月 09日 星期三 19:03:34 CST run x8c_P_tr4_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_cfr_s2     28s] mean over the 4 other receivers: 91.88%
+== 2026年 12月 09日 星期三 19:04:03 CST run x8c_P_tr4_pk9sr3-20_osup_s3
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_s3     15s] mean over the 4 other receivers: 68.29%
+== 2026年 12月 09日 星期三 19:04:19 CST run x8c_P_tr4_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_cfr_s3     37s] mean over the 4 other receivers: 96.76%
+== 2026年 12月 09日 星期三 19:04:57 CST run x8c_P_tr4_pk9sr3-20_osup_s4
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_s4     20s] mean over the 4 other receivers: 68.31%
+== 2026年 12月 09日 星期三 19:05:18 CST run x8c_P_tr4_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_tr4_pk9sr3-20_osup_cfr_s4     27s] mean over the 4 other receivers: 92.30%
+== 2026年 12月 09日 星期三 19:05:47 CST run x8c_P_tr5_pk9sr3-20_osup_s0
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_s0     22s] mean over the 4 other receivers: 73.65%
+== 2026年 12月 09日 星期三 19:06:10 CST run x8c_P_tr5_pk9sr3-20_osup_cfr_s0
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_cfr_s0     28s] mean over the 4 other receivers: 92.14%
+== 2026年 12月 09日 星期三 19:06:39 CST run x8c_P_tr5_pk9sr3-20_osup_s1
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_s1     15s] mean over the 4 other receivers: 73.58%
+== 2026年 12月 09日 星期三 19:06:55 CST run x8c_P_tr5_pk9sr3-20_osup_cfr_s1
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_cfr_s1     31s] mean over the 4 other receivers: 92.13%
+== 2026年 12月 09日 星期三 19:07:28 CST run x8c_P_tr5_pk9sr3-20_osup_s2
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_s2     23s] mean over the 4 other receivers: 71.27%
+== 2026年 12月 09日 星期三 19:07:52 CST run x8c_P_tr5_pk9sr3-20_osup_cfr_s2
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_cfr_s2     29s] mean over the 4 other receivers: 89.99%
+== 2026年 12月 09日 星期三 19:08:22 CST run x8c_P_tr5_pk9sr3-20_osup_s3
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_s3     17s] mean over the 4 other receivers: 74.84%
+== 2026年 12月 09日 星期三 19:08:39 CST run x8c_P_tr5_pk9sr3-20_osup_cfr_s3
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_cfr_s3     29s] mean over the 4 other receivers: 93.61%
+== 2026年 12月 09日 星期三 19:09:09 CST run x8c_P_tr5_pk9sr3-20_osup_s4
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_s4     27s] mean over the 4 other receivers: 74.45%
+== 2026年 12月 09日 星期三 19:09:38 CST run x8c_P_tr5_pk9sr3-20_osup_cfr_s4
+[wifirffi x8c_P_tr5_pk9sr3-20_osup_cfr_s4     24s] mean over the 4 other receivers: 89.07%
+== 2026年 12月 09日 星期三 19:10:02 CST W corridor done
+== 2026年 12月 09日 星期三 19:10:02 CST run x8o_P_trs2345_pk9sr3-20_osup_s0
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_s0     57s] mean over the 1 other receivers: 93.98%
+== 2026年 12月 09日 星期三 19:11:01 CST run x8o_P_trs2345_pk9sr3-20_osup_cfr_s0
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_cfr_s0     79s] mean over the 1 other receivers: 87.47%
+== 2026年 12月 09日 星期三 19:12:20 CST run x8o_P_trs2345_pk9sr3-20_osup_s1
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_s1     26s] mean over the 1 other receivers: 91.59%
+== 2026年 12月 09日 星期三 19:12:47 CST run x8o_P_trs2345_pk9sr3-20_osup_cfr_s1
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_cfr_s1     53s] mean over the 1 other receivers: 86.74%
+== 2026年 12月 09日 星期三 19:13:42 CST run x8o_P_trs2345_pk9sr3-20_osup_s2
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_s2     33s] mean over the 1 other receivers: 90.83%
+== 2026年 12月 09日 星期三 19:14:15 CST run x8o_P_trs2345_pk9sr3-20_osup_cfr_s2
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_cfr_s2     65s] mean over the 1 other receivers: 88.00%
+== 2026年 12月 09日 星期三 19:15:21 CST run x8o_P_trs2345_pk9sr3-20_osup_s3
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_s3     72s] mean over the 1 other receivers: 90.99%
+== 2026年 12月 09日 星期三 19:16:34 CST run x8o_P_trs2345_pk9sr3-20_osup_cfr_s3
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_cfr_s3     52s] mean over the 1 other receivers: 87.06%
+== 2026年 12月 09日 星期三 19:17:27 CST run x8o_P_trs2345_pk9sr3-20_osup_s4
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_s4     55s] mean over the 1 other receivers: 91.73%
+== 2026年 12月 09日 星期三 19:18:23 CST run x8o_P_trs2345_pk9sr3-20_osup_cfr_s4
+[wifirffi x8o_P_trs2345_pk9sr3-20_osup_cfr_s4     79s] mean over the 1 other receivers: 87.68%
+== 2026年 12月 09日 星期三 19:19:43 CST run x8o_P_trs1345_pk9sr3-20_osup_s0
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_s0     44s] mean over the 1 other receivers: 89.33%
+== 2026年 12月 09日 星期三 19:20:29 CST run x8o_P_trs1345_pk9sr3-20_osup_cfr_s0
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_cfr_s0     79s] mean over the 1 other receivers: 76.38%
+== 2026年 12月 09日 星期三 19:21:49 CST run x8o_P_trs1345_pk9sr3-20_osup_s1
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_s1     24s] mean over the 1 other receivers: 89.72%
+== 2026年 12月 09日 星期三 19:22:13 CST run x8o_P_trs1345_pk9sr3-20_osup_cfr_s1
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_cfr_s1     32s] mean over the 1 other receivers: 76.83%
+== 2026年 12月 09日 星期三 19:22:46 CST run x8o_P_trs1345_pk9sr3-20_osup_s2
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_s2     40s] mean over the 1 other receivers: 89.74%
+== 2026年 12月 09日 星期三 19:23:27 CST run x8o_P_trs1345_pk9sr3-20_osup_cfr_s2
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_cfr_s2     63s] mean over the 1 other receivers: 72.35%
+== 2026年 12月 09日 星期三 19:24:31 CST run x8o_P_trs1345_pk9sr3-20_osup_s3
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_s3     45s] mean over the 1 other receivers: 86.98%
+== 2026年 12月 09日 星期三 19:25:17 CST run x8o_P_trs1345_pk9sr3-20_osup_cfr_s3
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_cfr_s3     74s] mean over the 1 other receivers: 76.61%
+== 2026年 12月 09日 星期三 19:26:32 CST run x8o_P_trs1345_pk9sr3-20_osup_s4
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_s4     52s] mean over the 1 other receivers: 89.76%
+== 2026年 12月 09日 星期三 19:27:25 CST run x8o_P_trs1345_pk9sr3-20_osup_cfr_s4
+[wifirffi x8o_P_trs1345_pk9sr3-20_osup_cfr_s4     53s] mean over the 1 other receivers: 72.08%
+== 2026年 12月 09日 星期三 19:28:19 CST run x8o_P_trs1245_pk9sr3-20_osup_s0
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_s0     28s] mean over the 1 other receivers: 88.27%
+== 2026年 12月 09日 星期三 19:28:48 CST run x8o_P_trs1245_pk9sr3-20_osup_cfr_s0
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_cfr_s0     70s] mean over the 1 other receivers: 90.93%
+== 2026年 12月 09日 星期三 19:29:58 CST run x8o_P_trs1245_pk9sr3-20_osup_s1
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_s1     33s] mean over the 1 other receivers: 88.45%
+== 2026年 12月 09日 星期三 19:30:32 CST run x8o_P_trs1245_pk9sr3-20_osup_cfr_s1
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_cfr_s1     64s] mean over the 1 other receivers: 89.43%
+== 2026年 12月 09日 星期三 19:31:37 CST run x8o_P_trs1245_pk9sr3-20_osup_s2
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_s2     34s] mean over the 1 other receivers: 88.36%
+== 2026年 12月 09日 星期三 19:32:12 CST run x8o_P_trs1245_pk9sr3-20_osup_cfr_s2
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_cfr_s2     79s] mean over the 1 other receivers: 90.19%
+== 2026年 12月 09日 星期三 19:33:32 CST run x8o_P_trs1245_pk9sr3-20_osup_s3
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_s3     46s] mean over the 1 other receivers: 75.25%
+== 2026年 12月 09日 星期三 19:34:19 CST run x8o_P_trs1245_pk9sr3-20_osup_cfr_s3
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_cfr_s3     79s] mean over the 1 other receivers: 88.09%
+== 2026年 12月 09日 星期三 19:35:39 CST run x8o_P_trs1245_pk9sr3-20_osup_s4
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_s4     25s] mean over the 1 other receivers: 88.36%
+== 2026年 12月 09日 星期三 19:36:05 CST run x8o_P_trs1245_pk9sr3-20_osup_cfr_s4
+[wifirffi x8o_P_trs1245_pk9sr3-20_osup_cfr_s4     57s] mean over the 1 other receivers: 87.89%
+== 2026年 12月 09日 星期三 19:37:03 CST run x8o_P_trs1235_pk9sr3-20_osup_s0
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_s0     48s] mean over the 1 other receivers: 99.12%
+== 2026年 12月 09日 星期三 19:37:52 CST run x8o_P_trs1235_pk9sr3-20_osup_cfr_s0
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_cfr_s0     72s] mean over the 1 other receivers: 88.74%
+== 2026年 12月 09日 星期三 19:39:05 CST run x8o_P_trs1235_pk9sr3-20_osup_s1
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_s1     24s] mean over the 1 other receivers: 98.81%
+== 2026年 12月 09日 星期三 19:39:30 CST run x8o_P_trs1235_pk9sr3-20_osup_cfr_s1
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_cfr_s1     34s] mean over the 1 other receivers: 90.11%
+== 2026年 12月 09日 星期三 19:40:05 CST run x8o_P_trs1235_pk9sr3-20_osup_s2
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_s2     79s] mean over the 1 other receivers: 98.88%
+== 2026年 12月 09日 星期三 19:41:24 CST run x8o_P_trs1235_pk9sr3-20_osup_cfr_s2
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_cfr_s2     65s] mean over the 1 other receivers: 93.16%
+== 2026年 12月 09日 星期三 19:42:30 CST run x8o_P_trs1235_pk9sr3-20_osup_s3
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_s3     65s] mean over the 1 other receivers: 99.08%
+== 2026年 12月 09日 星期三 19:43:36 CST run x8o_P_trs1235_pk9sr3-20_osup_cfr_s3
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_cfr_s3     76s] mean over the 1 other receivers: 89.72%
+== 2026年 12月 09日 星期三 19:44:53 CST run x8o_P_trs1235_pk9sr3-20_osup_s4
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_s4     78s] mean over the 1 other receivers: 99.10%
+== 2026年 12月 09日 星期三 19:46:12 CST run x8o_P_trs1235_pk9sr3-20_osup_cfr_s4
+[wifirffi x8o_P_trs1235_pk9sr3-20_osup_cfr_s4     79s] mean over the 1 other receivers: 91.83%
+== 2026年 12月 09日 星期三 19:47:32 CST run x8o_P_trs1234_pk9sr3-20_osup_s0
+[wifirffi x8o_P_trs1234_pk9sr3-20_osup_s0     37s] mean over the 1 other receivers: 80.20%
+== 2026年 12月 09日 星期三 19:48:10 CST run x8o_P_trs1234_pk9sr3-20_osup_cfr_s0
+[wifirffi x8o_P_trs1234_pk9sr3-20_osup_cfr_s0     28s] mean over the 1 other receivers: 81.33%
+== 2026年 12月 09日 星期三 19:48:38 CST run x8o_P_trs1234_pk9sr3-20_osup_s1
+[wifirffi x8o_P_trs1234_pk9sr3-20_osup_s1     46s] mean over the 1 other receivers: 80.38%
+== 2026年 12月 09日 星期三 19:49:25 CST run x8o_P_trs1234_pk9sr3-20_osup_cfr_s1
+[wifirffi x8o_P_trs1234_pk9sr3-20_osup_cfr_s1     30s] mean over the 1 other receivers: 86.56%
+== 2026年 12月 09日 星期三 19:49:57 CST run x8o_P_trs1234_pk9sr3-20_osup_s2
+[wifirffi x8o_P_trs1234_pk9sr3-20_osup_s2     31s] mean over the 1 other receivers: 80.31%
+== 2026年 12月 09日 星期三 19:50:29 CST run x8o_P_trs1234_pk9sr3-20_osup_cfr_s2

@@ -1,0 +1,45 @@
+nohup: 忽略输入
+== 2026年 12月 10日 星期四 17:21:28 CST exp113 start
+92fb528b7159a499f484333997de0faf  pilot/q1210_exp113v2.sh
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+tar: 忽略未知的扩展头关键字‘LIBARCHIVE.xattr.com.apple.provenance’
+== 2026年 12月 10日 星期四 17:21:29 CST unpacked data/lora_ring
+== 2026年 12月 10日 星期四 17:21:29 CST run s0_hetero_s0 (/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/exp113/smoke)
+s0_hetero_s0 self-checks passed: {'rebuild': {'max_rel_err': 5.311269667555044e-16, 'max_rel_outside': 3.31852892846933e-16}, 'cis_shape': [4, 1, 52, 126]} (0.0
+== 2026年 12月 10日 星期四 17:21:34 CST run m2_hetero_s0 (/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/exp113/smoke)
+m2_hetero_s0 self-checks passed: {'rebuild': {'max_rel_err': 5.311269667555044e-16, 'max_rel_outside': 3.31852892846933e-16}, 'cis_shape': [4, 1, 52, 126], 'tph
+== 2026年 12月 10日 星期四 17:21:45 CST smoke passed
+== 2026年 12月 10日 星期四 17:21:45 CST run s0_hetero_s0 (/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/exp113)
+s0_hetero_s0 self-checks passed: {'rebuild': {'max_rel_err': 5.311269667555044e-16, 'max_rel_outside': 3.31852892846933e-16}, 'cis_shape': [4, 1, 52, 126]} (0.0
+== 2026年 12月 10日 星期四 17:31:50 CST run m2_hetero_s0 (/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/exp113)
+m2_hetero_s0 self-checks passed: {'rebuild': {'max_rel_err': 5.311269667555044e-16, 'max_rel_outside': 3.31852892846933e-16}, 'cis_shape': [4, 1, 52, 126], 'tph
+== 2026年 12月 10日 星期四 19:02:56 CST registered rule after seed 0: go
+== 2026年 12月 10日 星期四 19:02:56 CST run s0_hetero_s1 (/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/exp113)
+s0_hetero_s1 self-checks passed: {'rebuild': {'max_rel_err': 5.311269667555044e-16, 'max_rel_outside': 3.31852892846933e-16}, 'cis_shape': [4, 1, 52, 126]} (0.0
+== 2026年 12月 10日 星期四 19:12:56 CST run m2_hetero_s1 (/media/lib613/748f1d0b-13d9-4518-9f0e-6e3fd5b6a9e5/rffi_crossrx/runs/exp113)
+m2_hetero_s1 self-checks passed: {'rebuild': {'max_rel_err': 5.311269667555044e-16, 'max_rel_outside': 3.31852892846933e-16}, 'cis_shape': [4, 1, 52, 126], 'tph

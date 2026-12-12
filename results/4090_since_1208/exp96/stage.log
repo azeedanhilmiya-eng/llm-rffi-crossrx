@@ -1,0 +1,31 @@
+nohup: 忽略输入
+== 2026年 12月 08日 星期二 14:38:14 CST exp96 start
+ab5e27c5fed2e55dc379c936e3a1466a  pilot/q1208_exp96.sh
+2ade8716d9250462603c09a9773aa76b  pilot/cfo_shrink.py
+12f1e0d46a189d14eeb3206d1a63d3e8  pilot/wisig_cfr_run3.py
+d261a0e2c237eb432a912511395969de  pilot/wifirffi_run4.py
+14b8369284d0193f1e93d807f61d0e7d  pilot/exp93_wisig_dmc.py
+eb28fe8f56b762c5a11d37487529593f  pilot/dmc2.py
+90f8027460c3a93e23919a63cb40ea76  pilot/small_run25.py
+== 2026年 12月 08日 星期二 14:38:15 CST train smallT_ManyRx_d64_noaug_r0_s2023
+[wisig_cfr_run3] calibration from 24 training receivers x days 1-2: mu_p -18.82 kHz, sig_p 8.36 kHz, sig(s) [458.74, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68,
+[small_run smallT_ManyRx_d64_noaug_r0_s2023     28s] eval seen_same 92.09 seen_d34 88.98 CR 92.73 CRD 90.07
+== 2026年 12月 08日 星期二 14:38:45 CST dmc smallT_ManyRx_d64_noaug_r0_s2023
+seen_same: backbone 92.09  +DMC 92.53
+seen_d34: backbone 88.98  +DMC 90.56
+CR: backbone 92.73  +DMC 94.02
+CRD: backbone 90.07  +DMC 91.70
+params {'kappa': 0.22, 'D': 4.532, 'D_train': 4.532, 'D_prior': 12.31, 'eps': 0.05, 'W': 625.0}
+EXP93_DMC_DONE
+== 2026年 12月 08日 星期二 14:38:47 CST train smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r0_s2023
+[wisig_cfr_run3] calibration from 24 training receivers x days 1-2: mu_p -18.82 kHz, sig_p 8.36 kHz, sig(s) [458.74, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68, 2.68,
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r0_s2023    175s] eval seen_same 95.34 seen_d34 92.59 CR 95.07 CRD 89.66
+== 2026年 12月 08日 星期二 14:41:45 CST dmc smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r0_s2023
+seen_same: backbone 95.34  +DMC 95.22
+seen_d34: backbone 92.59  +DMC 93.31
+CR: backbone 95.07  +DMC 96.59
+CRD: backbone 89.66  +DMC 91.28
+params {'kappa': 0.22, 'D': 4.532, 'D_train': 4.532, 'D_prior': 12.31, 'eps': 0.05, 'W': 625.0}
+EXP93_DMC_DONE
+fold-0 check B2+DMC vs original B2: {'CR': (95.07, 96.59, 96.1), 'CRD': (89.66, 91.28, 95.03)} fail
+== 2026年 12月 08日 星期二 14:41:48 CST fold-0 stop rule hit: stop

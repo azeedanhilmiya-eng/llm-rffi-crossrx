@@ -1,0 +1,10 @@
+WiSig ManyRx, 24 training receivers {'n_sets': 4, 'sig_p': 8.091, 'sig_med': 1.624, 'tau': 1.866, 'sqrt_G': 10.217, 'gap_med': 0.059, 'identifiable': True, 'lam_m6': [0.907, 0.956, 0.996], 'lam_cov': [0.051, 0.936, 0.997]}
+WiSig ManySig, 9 training receivers {'n_sets': 4, 'sig_p': 4.259, 'sig_med': 0.566, 'tau': 1.905, 'sqrt_G': 0.933, 'gap_med': 0.161, 'identifiable': True, 'lam_m6': [0.97, 0.982, 0.984], 'lam_cov': [0.509, 0.717, 0.77]}
+WiSig ManySig, 1 training receiver (experiment 108) {'n_sets': 12, 'sig_p': 4.032, 'sig_med': 0.78, 'tau': None, 'sqrt_G': 7.107, 'gap_med': None, 'identifiable': False, 'lam_m6': [0.822, 0.949, 0.983], 'lam_cov': [0.973, 0.987, 0.995]}
+WiFi_RFFI wired, 1 training receiver {'n_sets': 5, 'sig_p': 35.239, 'sig_med': 0.527, 'tau': None, 'sqrt_G': 16.584, 'gap_med': None, 'identifiable': False, 'lam_m6': [0.998, 1.0, 1.0], 'lam_cov': [0.989, 0.999, 0.999]}
+WiFi_RFFI wired, 4 training receivers {'n_sets': 5, 'sig_p': 33.466, 'sig_med': 0.79, 'tau': 3.194, 'sqrt_G': 5.811, 'gap_med': 2.587, 'identifiable': True, 'lam_m6': [0.999, 0.999, 1.0], 'lam_cov': [0.978, 0.982, 0.994]}
+WiFi_RFFI corridor, 1 training receiver {'n_sets': 5, 'sig_p': 26.529, 'sig_med': 0.711, 'tau': None, 'sqrt_G': 16.584, 'gap_med': None, 'identifiable': False, 'lam_m6': [0.995, 0.999, 1.0], 'lam_cov': [0.989, 0.998, 0.999]}
+WiFi_RFFI corridor, 4 training receivers {'n_sets': 5, 'sig_p': 25.396, 'sig_med': 0.756, 'tau': 3.545, 'sqrt_G': 4.862, 'gap_med': 2.472, 'identifiable': True, 'lam_m6': [0.997, 0.999, 0.999], 'lam_cov': [0.93, 0.976, 0.986]}
+WiFi_RFFI office, 1 training receiver {'n_sets': 5, 'sig_p': 25.009, 'sig_med': 0.702, 'tau': None, 'sqrt_G': 16.584, 'gap_med': None, 'identifiable': False, 'lam_m6': [0.998, 0.999, 0.999], 'lam_cov': [0.995, 0.998, 0.999]}
+WiFi_RFFI office, 4 training receivers {'n_sets': 5, 'sig_p': 26.444, 'sig_med': 0.647, 'tau': 3.636, 'sqrt_G': 4.158, 'gap_med': 2.948, 'identifiable': True, 'lam_m6': [0.999, 0.999, 0.999], 'lam_cov': [0.95, 0.975, 0.98]}
+DIAG109_DONE

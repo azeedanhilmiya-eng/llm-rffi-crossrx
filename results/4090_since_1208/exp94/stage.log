@@ -1,0 +1,36 @@
+nohup: 忽略输入
+== 2026年 12月 08日 星期二 14:01:51 CST exp94 start
+e1b9f98d45d2853f99ac2f263c35d7d3  pilot/q1208_exp94.sh
+68826ca46343f4de65cf6d9b456b4e8e  pilot/diag94.py
+eb28fe8f56b762c5a11d37487529593f  pilot/dmc2.py
+90f8027460c3a93e23919a63cb40ea76  pilot/small_run25.py
+b81385da84a39f3f2743722de26e6daf  pilot/exp80_modules2.py
+== 2026年 12月 08日 星期二 14:01:51 CST diag94 fold 0
+[diag94 r0      1s] test rx [0, 1, 2, 3, 4, 5, 6, 7]: CR (15800, 2, 256), CRD (15800, 2, 256); class CFO medians (kHz) [-3.7, -27.5, -25.2, -19.4, -22.4, -18.9, -20.0, -4.4, -3.9, -15.5]
+[diag94 r0      2s] B0 CR: clean 93.42 (json 93.42, agree 99.994 %); cfo1 93.34 cfo2 92.71 cfo3 91.39 cfo5 85.69 cfo10 57.40
+[diag94 r0      3s] B0 CRD: clean 91.22 (json 91.22, agree 100.000 %); cfo1 91.15 cfo2 90.17 cfo3 88.26 cfo5 81.47 cfo10 54.54
+[diag94 r0      8s] B2 CR: clean 96.10 (json 96.10, agree 100.000 %); cfo1 96.15 cfo2 95.73 cfo3 94.96 cfo5 90.39 cfo10 61.35
+[diag94 r0     12s] B2 CRD: clean 95.03 (json 95.03, agree 100.000 %); cfo1 94.70 cfo2 94.38 cfo3 93.64 cfo5 88.27 cfo10 60.92
+[diag94 r0     12s] DIAG94_DONE
+== 2026年 12月 08日 星期二 14:02:04 CST diag94 fold 1
+[diag94 r1      1s] test rx [8, 9, 10, 11, 12, 13, 14, 15]: CR (15800, 2, 256), CRD (15800, 2, 256); class CFO medians (kHz) [-4.1, -27.6, -25.7, -20.3, -22.4, -19.4, -21.0, -5.0, -4.4, -16.6]
+[diag94 r1      2s] B0 CR: clean 85.69 (json 85.69, agree 99.987 %); cfo1 85.45 cfo2 84.90 cfo3 83.94 cfo5 79.25 cfo10 52.75
+[diag94 r1      3s] B0 CRD: clean 86.22 (json 86.22, agree 100.000 %); cfo1 85.83 cfo2 84.92 cfo3 83.71 cfo5 78.08 cfo10 51.58
+[diag94 r1      8s] B2 CR: clean 87.30 (json 87.30, agree 100.000 %); cfo1 87.32 cfo2 87.25 cfo3 86.82 cfo5 85.11 cfo10 58.14
+[diag94 r1     12s] B2 CRD: clean 89.94 (json 89.94, agree 100.000 %); cfo1 89.83 cfo2 89.50 cfo3 88.89 cfo5 87.34 cfo10 59.15
+[diag94 r1     12s] DIAG94_DONE
+== 2026年 12月 08日 星期二 14:02:17 CST diag94 fold 2
+[diag94 r2      1s] test rx [16, 17, 18, 19, 20, 21, 22, 23]: CR (15600, 2, 256), CRD (15800, 2, 256); class CFO medians (kHz) [-3.7, -27.5, -25.3, -19.7, -22.0, -19.4, -20.7, -4.7, -3.8, -15.4]
+[diag94 r2      2s] B0 CR: clean 93.71 (json 93.71, agree 100.000 %); cfo1 93.47 cfo2 92.84 cfo3 91.93 cfo5 88.56 cfo10 58.29
+[diag94 r2      3s] B0 CRD: clean 90.84 (json 90.84, agree 99.987 %); cfo1 90.57 cfo2 89.85 cfo3 88.57 cfo5 84.70 cfo10 56.11
+[diag94 r2      8s] B2 CR: clean 97.46 (json 97.46, agree 100.000 %); cfo1 97.17 cfo2 96.96 cfo3 96.61 cfo5 90.70 cfo10 65.29
+[diag94 r2     12s] B2 CRD: clean 97.30 (json 97.30, agree 100.000 %); cfo1 97.25 cfo2 96.92 cfo3 95.90 cfo5 90.96 cfo10 64.29
+[diag94 r2     12s] DIAG94_DONE
+== 2026年 12月 08日 星期二 14:02:30 CST diag94 fold 3
+[diag94 r3      1s] test rx [24, 25, 26, 27, 28, 29, 30, 31]: CR (15068, 2, 256), CRD (15375, 2, 256); class CFO medians (kHz) [-3.9, -27.9, -25.3, -20.0, -22.1, -19.1, -20.5, -4.5, -4.4, -16.1]
+[diag94 r3      2s] B0 CR: clean 89.68 (json 89.68, agree 100.000 %); cfo1 89.52 cfo2 89.14 cfo3 88.27 cfo5 83.73 cfo10 55.48
+[diag94 r3      3s] B0 CRD: clean 84.07 (json 84.07, agree 100.000 %); cfo1 83.86 cfo2 83.32 cfo3 82.10 cfo5 77.31 cfo10 52.92
+[diag94 r3      7s] B2 CR: clean 93.60 (json 93.60, agree 100.000 %); cfo1 93.51 cfo2 93.24 cfo3 92.70 cfo5 90.32 cfo10 64.19
+[diag94 r3     12s] B2 CRD: clean 89.39 (json 89.39, agree 100.000 %); cfo1 89.05 cfo2 88.59 cfo3 87.81 cfo5 85.03 cfo10 64.14
+[diag94 r3     12s] DIAG94_DONE
+== 2026年 12月 08日 星期二 14:02:42 CST EXP94_DONE

@@ -1,0 +1,7 @@
+ManyRx 2023 r0 CR: V1 max|dp| 3.61e-03, agree 99.994 %, acc saved 96.10 / numpy 96.10 -> ok
+ManyRx 2023 r0 CRD: V1 max|dp| 4.10e-03, agree 99.994 %, acc saved 95.03 / numpy 95.03 -> ok
+ManyRx 2023 r1 CR: V1 max|dp| 8.79e-03, agree 99.994 %, acc saved 87.30 / numpy 87.30 -> FAIL
+Traceback (most recent call last):
+  File "/Volumes/Untitled/科研/北航开题/03_experiments/pilot/baselines_run/exp115_k1_numpy.py", line 243, in <module>
+    assert ok, "V1 failed: stop (K = 1 not computed)"
+AssertionError: V1 failed: stop (K = 1 not computed)

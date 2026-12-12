@@ -1,0 +1,112 @@
+nohup: 忽略输入
+== 2026年 12月 09日 星期三 13:43:51 CST exp107 queued; waiting for experiment 106's stage script to end
+== 2026年 12月 09日 星期三 15:00:52 CST exp107 start
+4d4da6003b4f0b8135f4e1ec516ae031  pilot/q1209_exp107.sh
+90f8027460c3a93e23919a63cb40ea76  pilot/small_run25.py
+ebe46e89ef0a149727eb0d4f68e486a6  pilot/small_run26.py
+a03edbec48d1b25b9f4975f4a5a7160f  pilot/cfob.py
+2ade8716d9250462603c09a9773aa76b  pilot/cfo_shrink.py
+e2035d8f7c281dd0be536f2250a6a96e  pilot/dmc_h.py
+dc425ffb698531192b36125b2dba77ae  pilot/wisig_cfr_run2.py
+== 2026年 12月 09日 星期三 15:00:52 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023 (cfr)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r0_s2023     37s] eval seen_same 98.43 seen_d34 97.69 CR 91.92 CRD 89.08
+== 2026年 12月 09日 星期三 15:01:31 CST run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023 (cfr)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r1_s2023     31s] eval seen_same 98.55 seen_d34 98.74 CR 97.19 CRD 95.56
+== 2026年 12月 09日 星期三 15:02:04 CST run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023 (cfr)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr3-20_r2_s2023     45s] eval seen_same 98.46 seen_d34 97.72 CR 96.25 CRD 98.81
+== 2026年 12月 09日 星期三 15:02:50 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023 (cfr)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2023     28s] eval seen_same 98.58 seen_d34 98.23 CR 95.69 CRD 96.17
+== 2026年 12月 09日 星期三 15:03:20 CST run smallP_ManyRx_d64_noaug_osup_pk9sr12-80_r0_s2024 (cfr)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr12-80_r0_s2024    274s] eval seen_same 95.96 seen_d34 91.92 CR 91.44 CRD 86.20
+== 2026年 12月 09日 星期三 15:07:56 CST run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r1_s2024 (cfr)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r1_s2024    229s] eval seen_same 97.94 seen_d34 93.25 CR 86.60 CRD 88.65
+== 2026年 12月 09日 星期三 15:11:48 CST run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r2_s2024 (cfr)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r2_s2024    181s] eval seen_same 95.24 seen_d34 91.61 CR 94.97 CRD 92.70
+== 2026年 12月 09日 星期三 15:14:52 CST run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_r3_s2024 (cfr)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_r3_s2024    242s] eval seen_same 95.90 seen_d34 92.41 CR 89.93 CRD 85.76
+== 2026年 12月 09日 星期三 15:18:56 CST A done
+== 2026年 12月 09日 星期三 15:18:56 CST run smallT_ManySig_d64_noaug_r0_s2024 (plain)
+[small_run smallT_ManySig_d64_noaug_r0_s2024      6s] eval seen_same 96.23 seen_d34 96.03 CR 92.56 CRD 91.19
+== 2026年 12月 09日 星期三 15:19:04 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-10_r0_s2024 (plain)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_r0_s2024     36s] eval seen_same 97.99 seen_d34 98.21 CR 96.33 CRD 93.69
+== 2026年 12月 09日 星期三 15:19:41 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r0_s2024 (m6)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r0_s2024      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r0_s2024     45s] eval seen_same 97.96 seen_d34 98.42 CR 92.56 CRD 92.92
+== 2026年 12月 09日 星期三 15:20:28 CST run smallT_ManySig_d64_noaug_r1_s2024 (plain)
+[small_run smallT_ManySig_d64_noaug_r1_s2024      7s] eval seen_same 96.73 seen_d34 97.21 CR 91.78 CRD 91.06
+== 2026年 12月 09日 星期三 15:20:36 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r1_s2024 (plain)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r1_s2024     37s] eval seen_same 98.06 seen_d34 98.70 CR 96.61 CRD 96.42
+== 2026年 12月 09日 星期三 15:21:15 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-5_cfob_r1_s2024 (m6)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_cfob_r1_s2024      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within 
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_cfob_r1_s2024     37s] eval seen_same 97.87 seen_d34 98.58 CR 96.97 CRD 93.44
+== 2026年 12月 09日 星期三 15:21:54 CST run smallT_ManySig_d64_noaug_r2_s2024 (plain)
+[small_run smallT_ManySig_d64_noaug_r2_s2024      7s] eval seen_same 96.54 seen_d34 95.87 CR 97.83 CRD 97.47
+== 2026年 12月 09日 星期三 15:22:02 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-10_r2_s2024 (plain)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_r2_s2024     60s] eval seen_same 98.58 seen_d34 98.20 CR 98.97 CRD 99.56
+== 2026年 12月 09日 星期三 15:23:04 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r2_s2024 (m6)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r2_s2024      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r2_s2024     46s] eval seen_same 98.33 seen_d34 98.43 CR 98.19 CRD 99.00
+== 2026年 12月 09日 星期三 15:23:51 CST run smallT_ManySig_d64_noaug_r3_s2024 (plain)
+[small_run smallT_ManySig_d64_noaug_r3_s2024      7s] eval seen_same 98.15 seen_d34 96.38 CR 91.50 CRD 91.64
+== 2026年 12月 09日 星期三 15:23:59 CST run smallP_ManySig_d64_noaug_osup_pk9sr12-80_r3_s2024 (plain)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr12-80_r3_s2024     58s] eval seen_same 99.57 seen_d34 97.81 CR 96.53 CRD 95.92
+== 2026年 12月 09日 星期三 15:24:59 CST run smallP_ManySig_d64_noaug_osup_pk9sr12-80_cfob_r3_s2024 (m6)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr12-80_cfob_r3_s2024      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used withi
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr12-80_cfob_r3_s2024     43s] eval seen_same 99.54 seen_d34 94.21 CR 90.83 CRD 91.44
+== 2026年 12月 09日 星期三 15:25:43 CST run smallT_ManySig_d64_noaug_r0_s2025 (plain)
+[small_run smallT_ManySig_d64_noaug_r0_s2025      9s] eval seen_same 97.75 seen_d34 96.31 CR 93.94 CRD 93.06
+== 2026年 12月 09日 星期三 15:25:53 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-10_r0_s2025 (plain)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_r0_s2025     48s] eval seen_same 98.89 seen_d34 98.25 CR 95.17 CRD 91.19
+== 2026年 12月 09日 星期三 15:26:42 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r0_s2025 (m6)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r0_s2025      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-10_cfob_r0_s2025     53s] eval seen_same 98.64 seen_d34 96.97 CR 94.72 CRD 91.75
+== 2026年 12月 09日 星期三 15:27:37 CST run smallT_ManySig_d64_noaug_r1_s2025 (plain)
+[small_run smallT_ManySig_d64_noaug_r1_s2025      9s] eval seen_same 97.19 seen_d34 97.18 CR 92.42 CRD 91.31
+== 2026年 12月 09日 星期三 15:27:47 CST run smallP_ManySig_d64_noaug_osup_pk9sr6-40_r1_s2025 (plain)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr6-40_r1_s2025     61s] eval seen_same 99.14 seen_d34 98.97 CR 97.25 CRD 96.47
+== 2026年 12月 09日 星期三 15:28:49 CST run smallP_ManySig_d64_noaug_osup_pk9sr6-40_cfob_r1_s2025 (m6)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr6-40_cfob_r1_s2025      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr6-40_cfob_r1_s2025     50s] eval seen_same 98.95 seen_d34 98.87 CR 93.56 CRD 92.31
+== 2026年 12月 09日 星期三 15:29:41 CST run smallT_ManySig_d64_noaug_r2_s2025 (plain)
+[small_run smallT_ManySig_d64_noaug_r2_s2025      9s] eval seen_same 96.67 seen_d34 95.72 CR 97.28 CRD 97.00
+== 2026年 12月 09日 星期三 15:29:51 CST run smallP_ManySig_d64_noaug_osup_pk9sr12-80_r2_s2025 (plain)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr12-80_r2_s2025     65s] eval seen_same 99.23 seen_d34 98.76 CR 98.86 CRD 93.47
+== 2026年 12月 09日 星期三 15:30:58 CST run smallP_ManySig_d64_noaug_osup_pk9sr12-80_cfob_r2_s2025 (m6)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr12-80_cfob_r2_s2025      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used withi
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr12-80_cfob_r2_s2025     61s] eval seen_same 99.23 seen_d34 96.46 CR 96.50 CRD 91.44
+== 2026年 12月 09日 星期三 15:32:01 CST run smallT_ManySig_d64_noaug_r3_s2025 (plain)
+[small_run smallT_ManySig_d64_noaug_r3_s2025     10s] eval seen_same 98.12 seen_d34 96.77 CR 92.58 CRD 93.08
+== 2026年 12月 09日 星期三 15:32:12 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2025 (plain)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_r3_s2025     34s] eval seen_same 98.80 seen_d34 98.50 CR 95.22 CRD 95.53
+== 2026年 12月 09日 星期三 15:32:48 CST run smallP_ManySig_d64_noaug_osup_pk9sr1-5_cfob_r3_s2025 (m6)
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_cfob_r3_s2025      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within 
+[small_run smallP_ManySig_d64_noaug_osup_pk9sr1-5_cfob_r3_s2025     49s] eval seen_same 99.01 seen_d34 97.50 CR 94.89 CRD 96.08
+== 2026年 12月 09日 星期三 15:33:39 CST run smallT_ManyRx_d64_noaug_r0_s2025 (plain)
+[small_run smallT_ManyRx_d64_noaug_r0_s2025     26s] eval seen_same 92.97 seen_d34 89.36 CR 94.04 CRD 90.99
+== 2026年 12月 09日 星期三 15:34:07 CST run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r0_s2025 (plain)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r0_s2025    175s] eval seen_same 95.94 seen_d34 93.87 CR 95.44 CRD 94.01
+== 2026年 12月 09日 星期三 15:37:04 CST run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_cfob_r0_s2025 (m6)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_cfob_r0_s2025      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within 
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_cfob_r0_s2025    181s] eval seen_same 95.66 seen_d34 93.76 CR 96.66 CRD 94.44
+== 2026年 12月 09日 星期三 15:40:07 CST run smallT_ManyRx_d64_noaug_r1_s2025 (plain)
+[small_run smallT_ManyRx_d64_noaug_r1_s2025     26s] eval seen_same 95.94 seen_d34 90.44 CR 85.53 CRD 85.30
+== 2026年 12月 09日 星期三 15:40:34 CST run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r1_s2025 (plain)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r1_s2025    175s] eval seen_same 98.62 seen_d34 96.18 CR 88.38 CRD 90.59
+== 2026年 12月 09日 星期三 15:43:32 CST run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_cfob_r1_s2025 (m6)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_cfob_r1_s2025      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within 
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr1-10_cfob_r1_s2025    218s] eval seen_same 98.72 seen_d34 96.04 CR 87.73 CRD 89.86
+== 2026年 12月 09日 星期三 15:47:12 CST run smallT_ManyRx_d64_noaug_r2_s2025 (plain)
+[small_run smallT_ManyRx_d64_noaug_r2_s2025     29s] eval seen_same 92.89 seen_d34 91.23 CR 94.67 CRD 93.96
+== 2026年 12月 09日 星期三 15:47:43 CST run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_r2_s2025 (plain)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_r2_s2025    220s] eval seen_same 96.24 seen_d34 93.40 CR 97.12 CRD 97.06
+== 2026年 12月 09日 星期三 15:51:25 CST run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_cfob_r2_s2025 (m6)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_cfob_r2_s2025      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within 
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_cfob_r2_s2025    233s] eval seen_same 96.27 seen_d34 94.00 CR 97.08 CRD 97.06
+== 2026年 12月 09日 星期三 15:55:21 CST run smallT_ManyRx_d64_noaug_r3_s2025 (plain)
+[small_run smallT_ManyRx_d64_noaug_r3_s2025     29s] eval seen_same 94.06 seen_d34 90.15 CR 90.05 CRD 83.64
+== 2026年 12月 09日 星期三 15:55:51 CST run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_r3_s2025 (plain)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_r3_s2025    168s] eval seen_same 96.36 seen_d34 95.12 CR 93.32 CRD 89.59
+== 2026年 12月 09日 星期三 15:58:42 CST run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_cfob_r3_s2025 (m6)
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_cfob_r3_s2025      1s] exp102 M6 self-check (w, s vs numpy <= 1e-6; lam, u <= 1e-9; derotation vs numpy <= 1e-6; re-estimated CFO = w - w_used within 
+[small_run smallP_ManyRx_d64_noaug_osup_pk9sr3-20_cfob_r3_s2025    188s] eval seen_same 96.29 seen_d34 94.19 CR 93.29 CRD 89.37
+== 2026年 12月 09日 星期三 16:01:53 CST EXP107_DONE

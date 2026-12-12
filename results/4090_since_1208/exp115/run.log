@@ -1,0 +1,13 @@
+ManyRx 2023 r0 CR: V1 p99.9|dp| 2.49e-03 max|dp| 3.61e-03, agree 99.994 %, acc saved 96.10 / numpy 96.10 -> ok
+ManyRx 2023 r0 CRD: V1 p99.9|dp| 2.79e-03 max|dp| 4.10e-03, agree 99.994 %, acc saved 95.03 / numpy 95.03 -> ok
+ManyRx 2023 r1 CR: V1 p99.9|dp| 3.15e-03 max|dp| 8.79e-03, agree 99.994 %, acc saved 87.30 / numpy 87.30 -> ok
+ManyRx 2023 r1 CRD: V1 p99.9|dp| 3.03e-03 max|dp| 6.12e-03, agree 99.994 %, acc saved 89.94 / numpy 89.94 -> ok
+ManyRx 2023 r2 CR: V1 p99.9|dp| 3.17e-03 max|dp| 5.23e-03, agree 99.994 %, acc saved 97.46 / numpy 97.46 -> ok
+ManyRx 2023 r2 CRD: V1 p99.9|dp| 3.18e-03 max|dp| 4.91e-03, agree 100.000 %, acc saved 97.30 / numpy 97.30 -> ok
+ManyRx 2023 r3 CR: V1 p99.9|dp| 2.80e-03 max|dp| 3.71e-03, agree 100.000 %, acc saved 93.60 / numpy 93.60 -> ok
+ManyRx 2023 r3 CRD: V1 p99.9|dp| 3.00e-03 max|dp| 4.83e-03, agree 99.993 %, acc saved 89.39 / numpy 89.40 -> ok
+ManyRx 2024 r0 CR: V1 p99.9|dp| 6.18e-03 max|dp| 7.86e-03, agree 99.975 %, acc saved 96.08 / numpy 96.06 -> FAIL
+Traceback (most recent call last):
+  File "/Volumes/Untitled/科研/北航开题/03_experiments/pilot/baselines_run/exp115_k1_numpy.py", line 245, in <module>
+    assert ok, "V1 failed: stop (K = 1 not computed)"
+AssertionError: V1 failed: stop (K = 1 not computed)

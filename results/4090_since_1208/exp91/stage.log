@@ -1,0 +1,23 @@
+nohup: 忽略输入
+== 2026年 12月 08日 星期二 12:34:13 CST exp91 start
+9161013a9efcf6710e851ea217c7094b  pilot/q1208_exp91.sh
+77b8c478a4cffa3c53e922d38e8668ee  pilot/dmc.py
+69f6920b092e1a45221fa1b2923bbe6d  pilot/exp91_wisig_dmc.py
+dc425ffb698531192b36125b2dba77ae  pilot/wisig_cfr_run2.py
+90f8027460c3a93e23919a63cb40ea76  pilot/small_run25.py
+== 2026年 12月 08日 星期二 12:34:13 CST dmc smallT_ManyRx_d64_noaug_r0_s2023
+seen_same: backbone 91.03  +DMC 91.11
+seen_d34: backbone 87.50  +DMC 87.56
+CR: backbone 91.31  +DMC 91.39
+CRD: backbone 89.27  +DMC 89.34
+params {'s': 57.698, 'D': 12.31, 'D_train': 4.532, 'D_prior': 12.31, 'eps': 0.05, 'W': 625.0}
+EXP91_DMC_DONE
+== 2026年 12月 08日 星期二 12:34:15 CST dmc smallP_ManyRx_d64_noaug_osup_pk9sr1-10_r0_s2023
+seen_same: backbone 94.28  +DMC 94.28
+seen_d34: backbone 91.01  +DMC 91.03
+CR: backbone 95.27  +DMC 95.28
+CRD: backbone 88.37  +DMC 88.37
+params {'s': 57.698, 'D': 12.31, 'D_train': 4.532, 'D_prior': 12.31, 'eps': 0.05, 'W': 625.0}
+EXP91_DMC_DONE
+fold-0 check B2+DMC vs original B2: {'CR': (95.28, 96.1), 'CRD': (88.37, 95.03)} fail
+== 2026年 12月 08日 星期二 12:34:18 CST fold-0 stop rule hit: stop

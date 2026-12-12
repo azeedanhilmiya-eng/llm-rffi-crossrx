@@ -1,0 +1,206 @@
+{
+ "dataset": "ManySig",
+ "round": 3,
+ "one_rx": 4,
+ "keep_rx": 4,
+ "dropped_rx": [
+  0,
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  8
+ ],
+ "test_rx": [
+  9,
+  10,
+  11
+ ],
+ "cfo_remove": false,
+ "units": [
+  {
+   "rx": 0,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 0,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 1,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 1,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 2,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 2,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 3,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 3,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 4,
+   "day": 1,
+   "kept": 600
+  },
+  {
+   "rx": 4,
+   "day": 2,
+   "kept": 600
+  },
+  {
+   "rx": 5,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 5,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 6,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 6,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 7,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 7,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 8,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 8,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 0,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 0,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 1,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 1,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 2,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 2,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 3,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 3,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 4,
+   "day": 1,
+   "kept": 600
+  },
+  {
+   "rx": 4,
+   "day": 2,
+   "kept": 600
+  },
+  {
+   "rx": 5,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 5,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 6,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 6,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 7,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 7,
+   "day": 2,
+   "dropped": 600
+  },
+  {
+   "rx": 8,
+   "day": 1,
+   "dropped": 600
+  },
+  {
+   "rx": 8,
+   "day": 2,
+   "dropped": 600
+  }
+ ],
+ "cfr_units": 0,
+ "cfr_stats": []
+}

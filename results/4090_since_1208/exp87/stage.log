@@ -1,0 +1,334 @@
+nohup: 忽略输入
+== 2026年 12月 08日 星期二 10:36:50 CST exp87 start
+3058465b3e6263567606e2b009af1166  pilot/q1208_exp87.sh
+df89d3633cbb0a3149fc4c8a604b859a  pilot/wifirffi_run.py
+90f8027460c3a93e23919a63cb40ea76  pilot/small_run25.py
+b81385da84a39f3f2743722de26e6daf  pilot/exp80_modules2.py
+129ec7edd54ad38bd1dd64ad39a749bb  data/wifi_rffi/wifirffi_20240517_w256_first500.npz
+1923 MiB, 24564 MiB
+[wifirffi wr_T_tr3_ms30_s0      0s] split: {'data_md5': '129ec7edd54ad38bd1dd64ad39a749bb', 'n_train': 3000, 'n_val': 1000, 'n_test': {'1': 4500, '2': 4500, '3': 1000, '4': 4500, '5': 4500}, 'per_class_train': [300, 300, 300, 300, 300, 300, 300, 300, 300, 300], 'perm_head': [419, 459, 130, 431, 370], 'python': '3.10.22'}
+[wifirffi wr_T_tr3_ms30_s0      1s] device cuda; parameters 204811
+[wifirffi wr_T_tr3_ms30_s0      2s] ep 1 train 2.3246 / 12.20%  val 2.1681 / 27.40%  lr 1.20e-04  * best
+[wifirffi wr_T_tr3_ms30_s0      2s] ep 2 train 2.1318 / 27.47%  val 2.0453 / 41.10%  lr 1.50e-04  * best
+[wifirffi wr_T_tr3_ms30_s0      2s] stop at epoch 2 (max_steps), best val loss 2.0453 (epoch 2)
+[wifirffi wr_T_tr3_ms30_s0      2s] test rx1 (cross_rx): 32.36%
+[wifirffi wr_T_tr3_ms30_s0      2s] test rx2 (cross_rx): 35.67%
+[wifirffi wr_T_tr3_ms30_s0      2s] test rx3 (same_rx): 42.40%
+[wifirffi wr_T_tr3_ms30_s0      2s] test rx4 (cross_rx): 33.93%
+[wifirffi wr_T_tr3_ms30_s0      2s] test rx5 (cross_rx): 36.07%
+[wifirffi wr_T_tr3_ms30_s0      2s] mean over the 4 other receivers: 34.51%
+WIFIRFFI_DONE
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      0s] split: {'data_md5': '129ec7edd54ad38bd1dd64ad39a749bb', 'n_train': 3000, 'n_val': 1000, 'n_test': {'1': 4500, '2': 4500, '3': 1000, '4': 4500, '5': 4500}, 'per_class_train': [300, 300, 300, 300, 300, 300, 300, 300, 300, 300], 'perm_head': [419, 459, 130, 431, 370], 'python': '3.10.22'}
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      1s] device cuda; parameters 204811
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      2s] ep 1 train 4.6869 / 10.33%  val 2.2940 / 10.00%  lr 1.20e-04  * best
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      2s] ep 2 train 4.5886 / 11.85%  val 2.2785 / 10.00%  lr 1.50e-04  * best
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      2s] stop at epoch 2 (max_steps), best val loss 2.2785 (epoch 2)
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      2s] test rx1 (cross_rx): 10.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      3s] test rx2 (cross_rx): 10.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      3s] test rx3 (same_rx): 10.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      3s] test rx4 (cross_rx): 10.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      3s] test rx5 (cross_rx): 10.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_ms30_s0      3s] mean over the 4 other receivers: 10.00%
+WIFIRFFI_DONE
+== 2026年 12月 08日 星期二 10:36:56 CST smoke tests passed
+== 2026年 12月 08日 星期二 10:36:56 CST run wr_T_tr1_s0
+[wifirffi wr_T_tr1_s0     24s] test rx2 (cross_rx): 67.91%
+[wifirffi wr_T_tr1_s0     24s] test rx3 (cross_rx): 59.91%
+[wifirffi wr_T_tr1_s0     24s] test rx4 (cross_rx): 74.84%
+[wifirffi wr_T_tr1_s0     24s] test rx5 (cross_rx): 29.64%
+[wifirffi wr_T_tr1_s0     24s] mean over the 4 other receivers: 58.08%
+== 2026年 12月 08日 星期二 10:37:20 CST run wr_P_tr1_pk9sr3-20_osup_s0
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s0     29s] test rx2 (cross_rx): 76.29%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s0     29s] test rx3 (cross_rx): 50.02%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s0     29s] test rx4 (cross_rx): 79.67%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s0     29s] test rx5 (cross_rx): 17.64%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s0     29s] mean over the 4 other receivers: 55.91%
+== 2026年 12月 08日 星期二 10:37:50 CST run wr_T_tr2_s0
+[wifirffi wr_T_tr2_s0     24s] test rx2 (same_rx): 100.00%
+[wifirffi wr_T_tr2_s0     24s] test rx3 (cross_rx): 70.20%
+[wifirffi wr_T_tr2_s0     24s] test rx4 (cross_rx): 67.13%
+[wifirffi wr_T_tr2_s0     24s] test rx5 (cross_rx): 79.64%
+[wifirffi wr_T_tr2_s0     24s] mean over the 4 other receivers: 74.25%
+== 2026年 12月 08日 星期二 10:38:14 CST run wr_P_tr2_pk9sr3-20_osup_s0
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s0     81s] test rx2 (same_rx): 100.00%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s0     81s] test rx3 (cross_rx): 79.98%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s0     81s] test rx4 (cross_rx): 79.67%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s0     81s] test rx5 (cross_rx): 88.20%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s0     81s] mean over the 4 other receivers: 82.19%
+== 2026年 12月 08日 星期二 10:39:36 CST run wr_T_tr3_s0
+[wifirffi wr_T_tr3_s0     24s] test rx2 (cross_rx): 70.20%
+[wifirffi wr_T_tr3_s0     24s] test rx3 (same_rx): 100.00%
+[wifirffi wr_T_tr3_s0     24s] test rx4 (cross_rx): 60.67%
+[wifirffi wr_T_tr3_s0     24s] test rx5 (cross_rx): 69.02%
+[wifirffi wr_T_tr3_s0     24s] mean over the 4 other receivers: 63.72%
+== 2026年 12月 08日 星期二 10:40:00 CST run wr_P_tr3_pk9sr3-20_osup_s0
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s0     23s] test rx2 (cross_rx): 74.76%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s0     23s] test rx3 (same_rx): 100.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s0     23s] test rx4 (cross_rx): 63.96%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s0     23s] test rx5 (cross_rx): 69.98%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s0     23s] mean over the 4 other receivers: 67.77%
+== 2026年 12月 08日 星期二 10:40:24 CST run wr_T_tr4_s0
+[wifirffi wr_T_tr4_s0     23s] test rx2 (cross_rx): 60.73%
+[wifirffi wr_T_tr4_s0     23s] test rx3 (cross_rx): 59.98%
+[wifirffi wr_T_tr4_s0     23s] test rx4 (same_rx): 100.00%
+[wifirffi wr_T_tr4_s0     23s] test rx5 (cross_rx): 48.56%
+[wifirffi wr_T_tr4_s0     23s] mean over the 4 other receivers: 61.69%
+== 2026年 12月 08日 星期二 10:40:47 CST run wr_P_tr4_pk9sr3-20_osup_s0
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s0     30s] test rx2 (cross_rx): 70.00%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s0     31s] test rx3 (cross_rx): 59.98%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s0     31s] test rx4 (same_rx): 100.00%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s0     31s] test rx5 (cross_rx): 46.29%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s0     31s] mean over the 4 other receivers: 64.02%
+== 2026年 12月 08日 星期二 10:41:19 CST run wr_T_tr5_s0
+[wifirffi wr_T_tr5_s0     24s] test rx2 (cross_rx): 65.47%
+[wifirffi wr_T_tr5_s0     24s] test rx3 (cross_rx): 58.51%
+[wifirffi wr_T_tr5_s0     24s] test rx4 (cross_rx): 39.53%
+[wifirffi wr_T_tr5_s0     24s] test rx5 (same_rx): 100.00%
+[wifirffi wr_T_tr5_s0     24s] mean over the 4 other receivers: 48.38%
+== 2026年 12月 08日 星期二 10:41:43 CST run wr_P_tr5_pk9sr3-20_osup_s0
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s0     75s] test rx2 (cross_rx): 60.76%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s0     75s] test rx3 (cross_rx): 55.98%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s0     75s] test rx4 (cross_rx): 37.27%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s0     75s] test rx5 (same_rx): 100.00%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s0     75s] mean over the 4 other receivers: 46.01%
+== 2026年 12月 08日 星期二 10:42:59 CST run wr_T_tr1_s1
+[wifirffi wr_T_tr1_s1     20s] test rx2 (cross_rx): 55.29%
+[wifirffi wr_T_tr1_s1     20s] test rx3 (cross_rx): 59.89%
+[wifirffi wr_T_tr1_s1     20s] test rx4 (cross_rx): 79.31%
+[wifirffi wr_T_tr1_s1     20s] test rx5 (cross_rx): 30.22%
+[wifirffi wr_T_tr1_s1     20s] mean over the 4 other receivers: 56.18%
+== 2026年 12月 08日 星期二 10:43:19 CST run wr_P_tr1_pk9sr3-20_osup_s1
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s1     42s] test rx2 (cross_rx): 74.56%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s1     42s] test rx3 (cross_rx): 51.96%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s1     42s] test rx4 (cross_rx): 71.73%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s1     43s] test rx5 (cross_rx): 20.47%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s1     43s] mean over the 4 other receivers: 54.68%
+== 2026年 12月 08日 星期二 10:44:02 CST run wr_T_tr2_s1
+[wifirffi wr_T_tr2_s1     11s] test rx2 (same_rx): 100.00%
+[wifirffi wr_T_tr2_s1     11s] test rx3 (cross_rx): 81.71%
+[wifirffi wr_T_tr2_s1     11s] test rx4 (cross_rx): 70.56%
+[wifirffi wr_T_tr2_s1     11s] test rx5 (cross_rx): 76.29%
+[wifirffi wr_T_tr2_s1     11s] mean over the 4 other receivers: 76.90%
+== 2026年 12月 08日 星期二 10:44:13 CST run wr_P_tr2_pk9sr3-20_osup_s1
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s1     31s] test rx2 (same_rx): 100.00%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s1     31s] test rx3 (cross_rx): 79.98%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s1     31s] test rx4 (cross_rx): 79.62%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s1     31s] test rx5 (cross_rx): 77.29%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s1     31s] mean over the 4 other receivers: 77.28%
+== 2026年 12月 08日 星期二 10:44:45 CST run wr_T_tr3_s1
+[wifirffi wr_T_tr3_s1     21s] test rx2 (cross_rx): 79.22%
+[wifirffi wr_T_tr3_s1     21s] test rx3 (same_rx): 100.00%
+[wifirffi wr_T_tr3_s1     21s] test rx4 (cross_rx): 78.31%
+[wifirffi wr_T_tr3_s1     21s] test rx5 (cross_rx): 69.42%
+[wifirffi wr_T_tr3_s1     21s] mean over the 4 other receivers: 71.80%
+== 2026年 12月 08日 星期二 10:45:06 CST run wr_P_tr3_pk9sr3-20_osup_s1
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s1     16s] test rx2 (cross_rx): 75.20%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s1     16s] test rx3 (same_rx): 100.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s1     16s] test rx4 (cross_rx): 63.13%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s1     17s] test rx5 (cross_rx): 68.53%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s1     17s] mean over the 4 other receivers: 67.09%
+== 2026年 12月 08日 星期二 10:45:23 CST run wr_T_tr4_s1
+[wifirffi wr_T_tr4_s1     21s] test rx2 (cross_rx): 70.00%
+[wifirffi wr_T_tr4_s1     21s] test rx3 (cross_rx): 69.04%
+[wifirffi wr_T_tr4_s1     21s] test rx4 (same_rx): 100.00%
+[wifirffi wr_T_tr4_s1     21s] test rx5 (cross_rx): 49.02%
+[wifirffi wr_T_tr4_s1     21s] mean over the 4 other receivers: 66.83%
+== 2026年 12月 08日 星期二 10:45:45 CST run wr_P_tr4_pk9sr3-20_osup_s1
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s1     10s] test rx2 (cross_rx): 69.40%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s1     10s] test rx3 (cross_rx): 50.53%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s1     10s] test rx4 (same_rx): 100.00%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s1     10s] test rx5 (cross_rx): 43.09%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s1     10s] mean over the 4 other receivers: 60.72%
+== 2026年 12月 08日 星期二 10:45:55 CST run wr_T_tr5_s1
+[wifirffi wr_T_tr5_s1     15s] test rx2 (cross_rx): 60.22%
+[wifirffi wr_T_tr5_s1     15s] test rx3 (cross_rx): 57.24%
+[wifirffi wr_T_tr5_s1     15s] test rx4 (cross_rx): 35.82%
+[wifirffi wr_T_tr5_s1     15s] test rx5 (same_rx): 100.00%
+[wifirffi wr_T_tr5_s1     15s] mean over the 4 other receivers: 45.84%
+== 2026年 12月 08日 星期二 10:46:10 CST run wr_P_tr5_pk9sr3-20_osup_s1
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s1     12s] test rx2 (cross_rx): 54.71%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s1     13s] test rx3 (cross_rx): 59.91%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s1     13s] test rx4 (cross_rx): 40.18%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s1     13s] test rx5 (same_rx): 100.00%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s1     13s] mean over the 4 other receivers: 46.21%
+== 2026年 12月 08日 星期二 10:46:23 CST run wr_T_tr1_s2
+[wifirffi wr_T_tr1_s2      6s] test rx2 (cross_rx): 59.18%
+[wifirffi wr_T_tr1_s2      7s] test rx3 (cross_rx): 57.76%
+[wifirffi wr_T_tr1_s2      7s] test rx4 (cross_rx): 71.67%
+[wifirffi wr_T_tr1_s2      7s] test rx5 (cross_rx): 21.20%
+[wifirffi wr_T_tr1_s2      7s] mean over the 4 other receivers: 52.45%
+== 2026年 12月 08日 星期二 10:46:30 CST run wr_P_tr1_pk9sr3-20_osup_s2
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s2     20s] test rx2 (cross_rx): 69.60%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s2     20s] test rx3 (cross_rx): 53.31%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s2     20s] test rx4 (cross_rx): 79.69%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s2     20s] test rx5 (cross_rx): 24.13%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s2     20s] mean over the 4 other receivers: 56.68%
+== 2026年 12月 08日 星期二 10:46:51 CST run wr_T_tr2_s2
+[wifirffi wr_T_tr2_s2     21s] test rx2 (same_rx): 100.00%
+[wifirffi wr_T_tr2_s2     21s] test rx3 (cross_rx): 84.33%
+[wifirffi wr_T_tr2_s2     21s] test rx4 (cross_rx): 74.44%
+[wifirffi wr_T_tr2_s2     21s] test rx5 (cross_rx): 78.78%
+[wifirffi wr_T_tr2_s2     21s] mean over the 4 other receivers: 79.08%
+== 2026年 12月 08日 星期二 10:47:13 CST run wr_P_tr2_pk9sr3-20_osup_s2
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s2     30s] test rx2 (same_rx): 100.00%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s2     30s] test rx3 (cross_rx): 80.00%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s2     31s] test rx4 (cross_rx): 77.18%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s2     31s] test rx5 (cross_rx): 85.04%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s2     31s] mean over the 4 other receivers: 76.66%
+== 2026年 12月 08日 星期二 10:47:44 CST run wr_T_tr3_s2
+[wifirffi wr_T_tr3_s2     14s] test rx2 (cross_rx): 71.73%
+[wifirffi wr_T_tr3_s2     14s] test rx3 (same_rx): 100.00%
+[wifirffi wr_T_tr3_s2     14s] test rx4 (cross_rx): 60.69%
+[wifirffi wr_T_tr3_s2     14s] test rx5 (cross_rx): 70.04%
+[wifirffi wr_T_tr3_s2     14s] mean over the 4 other receivers: 66.11%
+== 2026年 12月 08日 星期二 10:47:58 CST run wr_P_tr3_pk9sr3-20_osup_s2
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s2     12s] test rx2 (cross_rx): 70.13%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s2     12s] test rx3 (same_rx): 100.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s2     12s] test rx4 (cross_rx): 55.89%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s2     12s] test rx5 (cross_rx): 63.13%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s2     12s] mean over the 4 other receivers: 60.96%
+== 2026年 12月 08日 星期二 10:48:11 CST run wr_T_tr4_s2
+[wifirffi wr_T_tr4_s2     21s] test rx2 (cross_rx): 65.84%
+[wifirffi wr_T_tr4_s2     21s] test rx3 (cross_rx): 56.40%
+[wifirffi wr_T_tr4_s2     21s] test rx4 (same_rx): 100.00%
+[wifirffi wr_T_tr4_s2     21s] test rx5 (cross_rx): 48.31%
+[wifirffi wr_T_tr4_s2     21s] mean over the 4 other receivers: 62.29%
+== 2026年 12月 08日 星期二 10:48:33 CST run wr_P_tr4_pk9sr3-20_osup_s2
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s2     14s] test rx2 (cross_rx): 70.00%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s2     14s] test rx3 (cross_rx): 53.07%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s2     14s] test rx4 (same_rx): 100.00%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s2     14s] test rx5 (cross_rx): 45.29%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s2     14s] mean over the 4 other receivers: 61.58%
+== 2026年 12月 08日 星期二 10:48:47 CST run wr_T_tr5_s2
+[wifirffi wr_T_tr5_s2     13s] test rx2 (cross_rx): 53.09%
+[wifirffi wr_T_tr5_s2     13s] test rx3 (cross_rx): 58.71%
+[wifirffi wr_T_tr5_s2     13s] test rx4 (cross_rx): 34.33%
+[wifirffi wr_T_tr5_s2     13s] test rx5 (same_rx): 100.00%
+[wifirffi wr_T_tr5_s2     13s] mean over the 4 other receivers: 44.04%
+== 2026年 12月 08日 星期二 10:49:01 CST run wr_P_tr5_pk9sr3-20_osup_s2
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s2     27s] test rx2 (cross_rx): 59.24%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s2     27s] test rx3 (cross_rx): 50.02%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s2     27s] test rx4 (cross_rx): 32.22%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s2     27s] test rx5 (same_rx): 100.00%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s2     27s] mean over the 4 other receivers: 42.87%
+== 2026年 12月 08日 星期二 10:49:29 CST run wr_T_tr1_s3
+[wifirffi wr_T_tr1_s3      6s] test rx2 (cross_rx): 54.71%
+[wifirffi wr_T_tr1_s3      6s] test rx3 (cross_rx): 54.20%
+[wifirffi wr_T_tr1_s3      6s] test rx4 (cross_rx): 74.09%
+[wifirffi wr_T_tr1_s3      6s] test rx5 (cross_rx): 22.07%
+[wifirffi wr_T_tr1_s3      6s] mean over the 4 other receivers: 51.27%
+== 2026年 12月 08日 星期二 10:49:35 CST run wr_P_tr1_pk9sr3-20_osup_s3
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s3     65s] test rx2 (cross_rx): 73.31%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s3     66s] test rx3 (cross_rx): 50.00%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s3     66s] test rx4 (cross_rx): 77.82%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s3     66s] test rx5 (cross_rx): 19.58%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s3     66s] mean over the 4 other receivers: 55.18%
+== 2026年 12月 08日 星期二 10:50:41 CST run wr_T_tr2_s3
+[wifirffi wr_T_tr2_s3     15s] test rx2 (same_rx): 100.00%
+[wifirffi wr_T_tr2_s3     15s] test rx3 (cross_rx): 74.56%
+[wifirffi wr_T_tr2_s3     15s] test rx4 (cross_rx): 62.82%
+[wifirffi wr_T_tr2_s3     15s] test rx5 (cross_rx): 60.67%
+[wifirffi wr_T_tr2_s3     15s] mean over the 4 other receivers: 69.96%
+== 2026年 12月 08日 星期二 10:50:56 CST run wr_P_tr2_pk9sr3-20_osup_s3
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s3     48s] test rx2 (same_rx): 100.00%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s3     48s] test rx3 (cross_rx): 80.00%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s3     48s] test rx4 (cross_rx): 70.47%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s3     48s] test rx5 (cross_rx): 88.18%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s3     48s] mean over the 4 other receivers: 78.38%
+== 2026年 12月 08日 星期二 10:51:45 CST run wr_T_tr3_s3
+[wifirffi wr_T_tr3_s3     21s] test rx2 (cross_rx): 68.42%
+[wifirffi wr_T_tr3_s3     21s] test rx3 (same_rx): 100.00%
+[wifirffi wr_T_tr3_s3     21s] test rx4 (cross_rx): 60.02%
+[wifirffi wr_T_tr3_s3     21s] test rx5 (cross_rx): 68.93%
+[wifirffi wr_T_tr3_s3     21s] mean over the 4 other receivers: 64.41%
+== 2026年 12月 08日 星期二 10:52:06 CST run wr_P_tr3_pk9sr3-20_osup_s3
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s3     14s] test rx2 (cross_rx): 70.40%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s3     14s] test rx3 (same_rx): 100.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s3     14s] test rx4 (cross_rx): 58.16%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s3     14s] test rx5 (cross_rx): 70.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s3     14s] mean over the 4 other receivers: 63.86%
+== 2026年 12月 08日 星期二 10:52:20 CST run wr_T_tr4_s3
+[wifirffi wr_T_tr4_s3     21s] test rx2 (cross_rx): 70.00%
+[wifirffi wr_T_tr4_s3     21s] test rx3 (cross_rx): 60.49%
+[wifirffi wr_T_tr4_s3     21s] test rx4 (same_rx): 99.90%
+[wifirffi wr_T_tr4_s3     21s] test rx5 (cross_rx): 48.67%
+[wifirffi wr_T_tr4_s3     21s] mean over the 4 other receivers: 64.33%
+== 2026年 12月 08日 星期二 10:52:41 CST run wr_P_tr4_pk9sr3-20_osup_s3
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s3     20s] test rx2 (cross_rx): 70.00%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s3     20s] test rx3 (cross_rx): 60.09%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s3     20s] test rx4 (same_rx): 99.90%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s3     20s] test rx5 (cross_rx): 42.82%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s3     20s] mean over the 4 other receivers: 62.97%
+== 2026年 12月 08日 星期二 10:53:02 CST run wr_T_tr5_s3
+[wifirffi wr_T_tr5_s3     21s] test rx2 (cross_rx): 57.71%
+[wifirffi wr_T_tr5_s3     21s] test rx3 (cross_rx): 59.67%
+[wifirffi wr_T_tr5_s3     21s] test rx4 (cross_rx): 35.36%
+[wifirffi wr_T_tr5_s3     21s] test rx5 (same_rx): 100.00%
+[wifirffi wr_T_tr5_s3     21s] mean over the 4 other receivers: 45.69%
+== 2026年 12月 08日 星期二 10:53:23 CST run wr_P_tr5_pk9sr3-20_osup_s3
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s3     10s] test rx2 (cross_rx): 58.40%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s3     10s] test rx3 (cross_rx): 50.58%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s3     10s] test rx4 (cross_rx): 30.31%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s3     10s] test rx5 (same_rx): 100.00%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s3     10s] mean over the 4 other receivers: 42.04%
+== 2026年 12月 08日 星期二 10:53:34 CST run wr_T_tr1_s4
+[wifirffi wr_T_tr1_s4     12s] test rx2 (cross_rx): 64.56%
+[wifirffi wr_T_tr1_s4     12s] test rx3 (cross_rx): 59.82%
+[wifirffi wr_T_tr1_s4     12s] test rx4 (cross_rx): 72.07%
+[wifirffi wr_T_tr1_s4     12s] test rx5 (cross_rx): 29.60%
+[wifirffi wr_T_tr1_s4     12s] mean over the 4 other receivers: 56.51%
+== 2026年 12月 08日 星期二 10:53:46 CST run wr_P_tr1_pk9sr3-20_osup_s4
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s4     42s] test rx2 (cross_rx): 76.18%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s4     43s] test rx3 (cross_rx): 59.96%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s4     43s] test rx4 (cross_rx): 78.27%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s4     43s] test rx5 (cross_rx): 27.27%
+[wifirffi wr_P_tr1_pk9sr3-20_osup_s4     43s] mean over the 4 other receivers: 60.42%
+== 2026年 12月 08日 星期二 10:54:29 CST run wr_T_tr2_s4
+[wifirffi wr_T_tr2_s4     16s] test rx2 (same_rx): 100.00%
+[wifirffi wr_T_tr2_s4     16s] test rx3 (cross_rx): 75.00%
+[wifirffi wr_T_tr2_s4     16s] test rx4 (cross_rx): 56.82%
+[wifirffi wr_T_tr2_s4     16s] test rx5 (cross_rx): 71.44%
+[wifirffi wr_T_tr2_s4     16s] mean over the 4 other receivers: 70.10%
+== 2026年 12月 08日 星期二 10:54:46 CST run wr_P_tr2_pk9sr3-20_osup_s4
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s4     14s] test rx2 (same_rx): 100.00%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s4     14s] test rx3 (cross_rx): 75.82%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s4     14s] test rx4 (cross_rx): 68.58%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s4     14s] test rx5 (cross_rx): 84.58%
+[wifirffi wr_P_tr2_pk9sr3-20_osup_s4     14s] mean over the 4 other receivers: 75.82%
+== 2026年 12月 08日 星期二 10:55:01 CST run wr_T_tr3_s4
+[wifirffi wr_T_tr3_s4      6s] test rx2 (cross_rx): 73.91%
+[wifirffi wr_T_tr3_s4      6s] test rx3 (same_rx): 100.00%
+[wifirffi wr_T_tr3_s4      6s] test rx4 (cross_rx): 61.24%
+[wifirffi wr_T_tr3_s4      6s] test rx5 (cross_rx): 69.96%
+[wifirffi wr_T_tr3_s4      6s] mean over the 4 other receivers: 65.56%
+== 2026年 12月 08日 星期二 10:55:07 CST run wr_P_tr3_pk9sr3-20_osup_s4
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s4     14s] test rx2 (cross_rx): 70.56%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s4     14s] test rx3 (same_rx): 100.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s4     14s] test rx4 (cross_rx): 50.16%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s4     14s] test rx5 (cross_rx): 70.00%
+[wifirffi wr_P_tr3_pk9sr3-20_osup_s4     14s] mean over the 4 other receivers: 63.01%
+== 2026年 12月 08日 星期二 10:55:22 CST run wr_T_tr4_s4
+[wifirffi wr_T_tr4_s4      6s] test rx2 (cross_rx): 64.98%
+[wifirffi wr_T_tr4_s4      6s] test rx3 (cross_rx): 63.53%
+[wifirffi wr_T_tr4_s4      6s] test rx4 (same_rx): 100.00%
+[wifirffi wr_T_tr4_s4      6s] test rx5 (cross_rx): 52.84%
+[wifirffi wr_T_tr4_s4      6s] mean over the 4 other receivers: 62.82%
+== 2026年 12月 08日 星期二 10:55:28 CST run wr_P_tr4_pk9sr3-20_osup_s4
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s4     14s] test rx2 (cross_rx): 70.00%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s4     14s] test rx3 (cross_rx): 60.16%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s4     14s] test rx4 (same_rx): 100.00%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s4     15s] test rx5 (cross_rx): 48.44%
+[wifirffi wr_P_tr4_pk9sr3-20_osup_s4     15s] mean over the 4 other receivers: 64.18%
+== 2026年 12月 08日 星期二 10:55:44 CST run wr_T_tr5_s4
+[wifirffi wr_T_tr5_s4      9s] test rx2 (cross_rx): 60.09%
+[wifirffi wr_T_tr5_s4      9s] test rx3 (cross_rx): 59.67%
+[wifirffi wr_T_tr5_s4      9s] test rx4 (cross_rx): 39.33%
+[wifirffi wr_T_tr5_s4      9s] test rx5 (same_rx): 100.00%
+[wifirffi wr_T_tr5_s4      9s] mean over the 4 other receivers: 47.27%
+== 2026年 12月 08日 星期二 10:55:53 CST run wr_P_tr5_pk9sr3-20_osup_s4
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s4     48s] test rx2 (cross_rx): 59.78%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s4     48s] test rx3 (cross_rx): 55.76%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s4     48s] test rx4 (cross_rx): 36.27%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s4     48s] test rx5 (same_rx): 100.00%
+[wifirffi wr_P_tr5_pk9sr3-20_osup_s4     48s] mean over the 4 other receivers: 45.49%
+== 2026年 12月 08日 星期二 10:56:42 CST EXP87_DONE

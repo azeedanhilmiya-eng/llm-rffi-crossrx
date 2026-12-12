@@ -1,0 +1,82 @@
+nohup: 忽略输入
+== 2026年 12月 10日 星期四 14:45:41 CST exp112 fill: waiting for pilot/q1210_exp112.sh to finish
+== 2026年 12月 10日 星期四 15:43:42 CST exp112 fill start
+df424ef56fca236d0c83400957757e39  pilot/q1210_exp112b.sh
+== 2026年 12月 10日 星期四 15:43:42 CST run wn_P_tr1_pk9sr3-20_osup_s0
+== 2026年 12月 10日 星期四 15:43:57 CST run wn_T_tr1_s0
+== 2026年 12月 10日 星期四 15:44:06 CST run wn_P_tr1_pk9sr3-20_osup_cfr_s0
+== 2026年 12月 10日 星期四 15:44:51 CST run wn_P_tr1_pk9sr3-20_osup_s1
+== 2026年 12月 10日 星期四 15:45:09 CST run wn_T_tr1_s1
+== 2026年 12月 10日 星期四 15:45:15 CST run wn_P_tr1_pk9sr3-20_osup_cfr_s1
+== 2026年 12月 10日 星期四 15:46:07 CST run wn_P_tr1_pk9sr3-20_osup_s2
+== 2026年 12月 10日 星期四 15:46:28 CST run wn_T_tr1_s2
+== 2026年 12月 10日 星期四 15:46:40 CST run wn_P_tr1_pk9sr3-20_osup_cfr_s2
+== 2026年 12月 10日 星期四 15:47:28 CST run wn_P_tr1_pk9sr3-20_osup_s3
+== 2026年 12月 10日 星期四 15:47:47 CST run wn_T_tr1_s3
+== 2026年 12月 10日 星期四 15:47:53 CST run wn_P_tr1_pk9sr3-20_osup_cfr_s3
+== 2026年 12月 10日 星期四 15:48:39 CST run wn_P_tr1_pk9sr3-20_osup_s4
+== 2026年 12月 10日 星期四 15:49:12 CST run wn_T_tr1_s4
+== 2026年 12月 10日 星期四 15:49:21 CST run wn_P_tr1_pk9sr3-20_osup_cfr_s4
+== 2026年 12月 10日 星期四 15:50:14 CST run wm_P_tr4_pk9sr3-20_osup_s0
+== 2026年 12月 10日 星期四 15:50:35 CST run wm_T_tr4_s0
+== 2026年 12月 10日 星期四 15:50:43 CST run wm_P_tr4_pk9sr3-20_osup_cfr_s0
+== 2026年 12月 10日 星期四 15:51:37 CST run wm_P_tr4_pk9sr3-20_osup_s1
+== 2026年 12月 10日 星期四 15:51:57 CST run wm_T_tr4_s1
+== 2026年 12月 10日 星期四 15:52:03 CST run wm_P_tr4_pk9sr3-20_osup_cfr_s1
+== 2026年 12月 10日 星期四 15:52:47 CST run wm_P_tr4_pk9sr3-20_osup_s2
+== 2026年 12月 10日 星期四 15:53:10 CST run wm_T_tr4_s2
+== 2026年 12月 10日 星期四 15:53:33 CST run wm_P_tr4_pk9sr3-20_osup_cfr_s2
+== 2026年 12月 10日 星期四 15:54:23 CST run wm_P_tr4_pk9sr3-20_osup_s3
+== 2026年 12月 10日 星期四 15:54:56 CST run wm_T_tr4_s3
+== 2026年 12月 10日 星期四 15:55:09 CST run wm_P_tr4_pk9sr3-20_osup_cfr_s3
+== 2026年 12月 10日 星期四 15:56:03 CST run wm_P_tr4_pk9sr3-20_osup_s4
+== 2026年 12月 10日 星期四 15:56:40 CST run wm_T_tr4_s4
+== 2026年 12月 10日 星期四 15:56:47 CST run wm_P_tr4_pk9sr3-20_osup_cfr_s4
+== 2026年 12月 10日 星期四 15:57:39 CST fill: our models done
+== 2026年 12月 10日 星期四 15:57:39 CST run wnbl_fan_tr1_s0
+== 2026年 12月 10日 星期四 15:57:51 CST run wnbl_wavemlp_tr1_s0
+== 2026年 12月 10日 星期四 15:58:00 CST run wnbl_asknet_tr1_s0
+== 2026年 12月 10日 星期四 15:58:05 CST run wnbl_ibrff_tr1_a0.01_s0
+== 2026年 12月 10日 星期四 15:58:10 CST run wnbl_fan_tr1_s1
+== 2026年 12月 10日 星期四 15:58:19 CST run wnbl_wavemlp_tr1_s1
+== 2026年 12月 10日 星期四 15:58:31 CST run wnbl_asknet_tr1_s1
+== 2026年 12月 10日 星期四 15:58:36 CST run wnbl_ibrff_tr1_a0.01_s1
+== 2026年 12月 10日 星期四 15:58:41 CST run wnbl_fan_tr1_s2
+== 2026年 12月 10日 星期四 15:58:50 CST run wnbl_wavemlp_tr1_s2
+== 2026年 12月 10日 星期四 15:59:10 CST run wnbl_asknet_tr1_s2
+== 2026年 12月 10日 星期四 15:59:19 CST run wnbl_ibrff_tr1_a0.01_s2
+== 2026年 12月 10日 星期四 15:59:25 CST run wnbl_fan_tr1_s3
+== 2026年 12月 10日 星期四 15:59:31 CST run wnbl_wavemlp_tr1_s3
+== 2026年 12月 10日 星期四 15:59:49 CST run wnbl_asknet_tr1_s3
+== 2026年 12月 10日 星期四 15:59:58 CST run wnbl_ibrff_tr1_a0.01_s3
+== 2026年 12月 10日 星期四 16:00:02 CST run wnbl_fan_tr1_s4
+== 2026年 12月 10日 星期四 16:00:09 CST run wnbl_wavemlp_tr1_s4
+== 2026年 12月 10日 星期四 16:00:19 CST run wnbl_asknet_tr1_s4
+== 2026年 12月 10日 星期四 16:00:31 CST run wnbl_ibrff_tr1_a0.01_s4
+== 2026年 12月 10日 星期四 16:00:36 CST run wmbl_fan_tr4_s0
+== 2026年 12月 10日 星期四 16:00:41 CST run wmbl_wavemlp_tr4_s0
+== 2026年 12月 10日 星期四 16:00:54 CST run wmbl_asknet_tr4_s0
+== 2026年 12月 10日 星期四 16:01:07 CST run wmbl_ibrff_tr4_a0.01_s0
+== 2026年 12月 10日 星期四 16:01:10 CST run wmbl_fan_tr4_s1
+== 2026年 12月 10日 星期四 16:01:17 CST run wmbl_wavemlp_tr4_s1
+== 2026年 12月 10日 星期四 16:01:29 CST run wmbl_asknet_tr4_s1
+== 2026年 12月 10日 星期四 16:01:37 CST run wmbl_ibrff_tr4_a0.01_s1
+== 2026年 12月 10日 星期四 16:01:43 CST run wmbl_fan_tr4_s2
+== 2026年 12月 10日 星期四 16:01:50 CST run wmbl_wavemlp_tr4_s2
+== 2026年 12月 10日 星期四 16:02:04 CST run wmbl_asknet_tr4_s2
+== 2026年 12月 10日 星期四 16:02:09 CST run wmbl_ibrff_tr4_a0.01_s2
+== 2026年 12月 10日 星期四 16:02:13 CST run wmbl_fan_tr4_s3
+== 2026年 12月 10日 星期四 16:02:19 CST run wmbl_wavemlp_tr4_s3
+== 2026年 12月 10日 星期四 16:02:28 CST run wmbl_asknet_tr4_s3
+== 2026年 12月 10日 星期四 16:02:36 CST run wmbl_ibrff_tr4_a0.01_s3
+== 2026年 12月 10日 星期四 16:02:40 CST run wmbl_fan_tr4_s4
+== 2026年 12月 10日 星期四 16:02:46 CST run wmbl_wavemlp_tr4_s4
+== 2026年 12月 10日 星期四 16:03:00 CST run wmbl_asknet_tr4_s4
+== 2026年 12月 10日 星期四 16:03:11 CST run wmbl_ibrff_tr4_a0.01_s4
+== block cn: ours 75 of 75, baselines 100 of 100
+== block cm: ours 75 of 75, baselines 100 of 100
+== block wn: ours 75 of 75, baselines 100 of 100
+== block wm: ours 75 of 75, baselines 100 of 100
+-rw-rw-r-- 1 lib613 lib613 15462474 12月 10 16:03 exp112_fill.tar.gz
+3565ed4a0c44a311d637dd9d0cd51060  exp112_fill.tar.gz
+== 2026年 12月 10日 星期四 16:03:14 CST EXP112_FILL_DONE

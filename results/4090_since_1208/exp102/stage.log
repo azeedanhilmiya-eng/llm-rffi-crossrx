@@ -1,0 +1,158 @@
+nohup: 忽略输入
+== 2026年 12月 08日 星期二 17:03:10 CST exp102w start
+1f9ee882b6bd5b8d8a6c9c3c85a6952c  pilot/q1208_exp102w.sh
+3d9d0f1d08a85685a19f69a1049d4c5f  pilot/wifirffi_run5.py
+ebe46e89ef0a149727eb0d4f68e486a6  pilot/small_run26.py
+a03edbec48d1b25b9f4975f4a5a7160f  pilot/cfob.py
+2ade8716d9250462603c09a9773aa76b  pilot/cfo_shrink.py
+== 2026年 12月 08日 星期二 17:25:10 CST run wifi wr_T_tr1_cfob_s0
+[wifirffi wr_T_tr1_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.577236595834194, 'sig_p': 35.23929657089224, 's_b': [5.1274133300628275, 
+[wifirffi wr_T_tr1_cfob_s0     26s] mean over the 4 other receivers: 81.51%
+== 2026年 12月 08日 星期二 17:25:38 CST run wifi wr_P_tr1_pk9sr3-20_osup_cfob_s0
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.577236595834194, 'sig_p': 35.23929657089224, 's_b': [5.127
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s0     61s] mean over the 4 other receivers: 92.26%
+== 2026年 12月 08日 星期二 17:26:40 CST run wifi wr_T_tr2_cfob_s0
+[wifirffi wr_T_tr2_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.43492729591991, 'sig_p': 29.985868802874066, 's_b': [5.1476401472226785, 
+[wifirffi wr_T_tr2_cfob_s0      8s] mean over the 4 other receivers: 89.74%
+== 2026年 12月 08日 星期二 17:26:49 CST run wifi wr_P_tr2_pk9sr3-20_osup_cfob_s0
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.43492729591991, 'sig_p': 29.985868802874066, 's_b': [5.147
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s0     45s] mean over the 4 other receivers: 92.63%
+== 2026年 12月 08日 星期二 17:27:35 CST run wifi wr_T_tr3_cfob_s0
+[wifirffi wr_T_tr3_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.26245358989508, 'sig_p': 39.18868840943819, 's_b': [5.152620293613717, 5.
+[wifirffi wr_T_tr3_cfob_s0     11s] mean over the 4 other receivers: 96.99%
+== 2026年 12月 08日 星期二 17:27:47 CST run wifi wr_P_tr3_pk9sr3-20_osup_cfob_s0
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.26245358989508, 'sig_p': 39.18868840943819, 's_b': [5.1526
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s0     41s] mean over the 4 other receivers: 89.46%
+== 2026年 12月 08日 星期二 17:28:29 CST run wifi wr_T_tr4_cfob_s0
+[wifirffi wr_T_tr4_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.635299932558226, 'sig_p': 44.23446048973397, 's_b': [5.1544950330966435, 
+[wifirffi wr_T_tr4_cfob_s0     26s] mean over the 4 other receivers: 92.14%
+== 2026年 12月 08日 星期二 17:28:57 CST run wifi wr_P_tr4_pk9sr3-20_osup_cfob_s0
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.635299932558226, 'sig_p': 44.23446048973397, 's_b': [5.154
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s0     24s] mean over the 4 other receivers: 86.09%
+== 2026年 12月 08日 星期二 17:29:22 CST run wifi wr_T_tr5_cfob_s0
+[wifirffi wr_T_tr5_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.16479877233019, 'sig_p': 27.68452275682796, 's_b': [5.155153108736188, 5.
+[wifirffi wr_T_tr5_cfob_s0     27s] mean over the 4 other receivers: 95.61%
+== 2026年 12月 08日 星期二 17:29:49 CST run wifi wr_P_tr5_pk9sr3-20_osup_cfob_s0
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s0      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.16479877233019, 'sig_p': 27.68452275682796, 's_b': [5.1551
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s0     40s] mean over the 4 other receivers: 90.61%
+== 2026年 12月 08日 星期二 17:30:31 CST run wifi wr_T_tr1_cfob_s1
+[wifirffi wr_T_tr1_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.56249142586819, 'sig_p': 35.17006421706851, 's_b': [5.140537006144969, 5.
+[wifirffi wr_T_tr1_cfob_s1      8s] mean over the 4 other receivers: 83.83%
+== 2026年 12月 08日 星期二 17:30:39 CST run wifi wr_P_tr1_pk9sr3-20_osup_cfob_s1
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.56249142586819, 'sig_p': 35.17006421706851, 's_b': [5.1405
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s1     78s] mean over the 4 other receivers: 92.94%
+== 2026年 12月 08日 星期二 17:31:58 CST run wifi wr_T_tr2_cfob_s1
+[wifirffi wr_T_tr2_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.43500157351046, 'sig_p': 30.026798069273156, 's_b': [5.149671316435703, 5
+[wifirffi wr_T_tr2_cfob_s1     26s] mean over the 4 other receivers: 90.37%
+== 2026年 12月 08日 星期二 17:32:25 CST run wifi wr_P_tr2_pk9sr3-20_osup_cfob_s1
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.43500157351046, 'sig_p': 30.026798069273156, 's_b': [5.149
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s1     26s] mean over the 4 other receivers: 95.36%
+== 2026年 12月 08日 星期二 17:32:52 CST run wifi wr_T_tr3_cfob_s1
+[wifirffi wr_T_tr3_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.25361169257084, 'sig_p': 39.15485300809317, 's_b': [5.146489223664285, 5.
+[wifirffi wr_T_tr3_cfob_s1      8s] mean over the 4 other receivers: 95.61%
+== 2026年 12月 08日 星期二 17:33:01 CST run wifi wr_P_tr3_pk9sr3-20_osup_cfob_s1
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.25361169257084, 'sig_p': 39.15485300809317, 's_b': [5.1464
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s1     42s] mean over the 4 other receivers: 88.77%
+== 2026年 12月 08日 星期二 17:33:44 CST run wifi wr_T_tr4_cfob_s1
+[wifirffi wr_T_tr4_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.66449716917268, 'sig_p': 44.24144751532659, 's_b': [5.1565126510117, 5.24
+[wifirffi wr_T_tr4_cfob_s1      7s] mean over the 4 other receivers: 92.53%
+== 2026年 12月 08日 星期二 17:33:52 CST run wifi wr_P_tr4_pk9sr3-20_osup_cfob_s1
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.66449716917268, 'sig_p': 44.24144751532659, 's_b': [5.1565
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s1     42s] mean over the 4 other receivers: 88.36%
+== 2026年 12月 08日 星期二 17:34:35 CST run wifi wr_T_tr5_cfob_s1
+[wifirffi wr_T_tr5_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.195999449149326, 'sig_p': 27.63917716995418, 's_b': [5.150651910173397, 5
+[wifirffi wr_T_tr5_cfob_s1      6s] mean over the 4 other receivers: 94.23%
+== 2026年 12月 08日 星期二 17:34:42 CST run wifi wr_P_tr5_pk9sr3-20_osup_cfob_s1
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s1      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.195999449149326, 'sig_p': 27.63917716995418, 's_b': [5.150
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s1     27s] mean over the 4 other receivers: 78.98%
+== 2026年 12月 08日 星期二 17:35:10 CST run wifi wr_T_tr1_cfob_s2
+[wifirffi wr_T_tr1_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.56769857383185, 'sig_p': 35.30524199158785, 's_b': [5.121005224556821, 5.
+[wifirffi wr_T_tr1_cfob_s2      5s] mean over the 4 other receivers: 92.04%
+== 2026年 12月 08日 星期二 17:35:17 CST run wifi wr_P_tr1_pk9sr3-20_osup_cfob_s2
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.56769857383185, 'sig_p': 35.30524199158785, 's_b': [5.1210
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s2     29s] mean over the 4 other receivers: 87.44%
+== 2026年 12月 08日 星期二 17:35:47 CST run wifi wr_T_tr2_cfob_s2
+[wifirffi wr_T_tr2_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.41252524631494, 'sig_p': 29.95910652087298, 's_b': [5.153477157389545, 5.
+[wifirffi wr_T_tr2_cfob_s2      6s] mean over the 4 other receivers: 91.93%
+== 2026年 12月 08日 星期二 17:35:54 CST run wifi wr_P_tr2_pk9sr3-20_osup_cfob_s2
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.41252524631494, 'sig_p': 29.95910652087298, 's_b': [5.1534
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s2     46s] mean over the 4 other receivers: 95.02%
+== 2026年 12月 08日 星期二 17:36:41 CST run wifi wr_T_tr3_cfob_s2
+[wifirffi wr_T_tr3_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.240904733373473, 'sig_p': 39.1454368083431, 's_b': [5.144451323777363, 5.
+[wifirffi wr_T_tr3_cfob_s2      8s] mean over the 4 other receivers: 94.62%
+== 2026年 12月 08日 星期二 17:36:51 CST run wifi wr_P_tr3_pk9sr3-20_osup_cfob_s2
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.240904733373473, 'sig_p': 39.1454368083431, 's_b': [5.1444
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s2     37s] mean over the 4 other receivers: 92.49%
+== 2026年 12月 08日 星期二 17:37:29 CST run wifi wr_T_tr4_cfob_s2
+[wifirffi wr_T_tr4_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.663186796899495, 'sig_p': 44.22754485287411, 's_b': [5.1570224738791985, 
+[wifirffi wr_T_tr4_cfob_s2      6s] mean over the 4 other receivers: 92.00%
+== 2026年 12月 08日 星期二 17:37:36 CST run wifi wr_P_tr4_pk9sr3-20_osup_cfob_s2
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.663186796899495, 'sig_p': 44.22754485287411, 's_b': [5.157
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s2     81s] mean over the 4 other receivers: 88.29%
+== 2026年 12月 08日 星期二 17:38:58 CST run wifi wr_T_tr5_cfob_s2
+[wifirffi wr_T_tr5_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.159234464140702, 'sig_p': 27.703263334196258, 's_b': [5.152989427861078, 
+[wifirffi wr_T_tr5_cfob_s2      7s] mean over the 4 other receivers: 94.43%
+== 2026年 12月 08日 星期二 17:39:06 CST run wifi wr_P_tr5_pk9sr3-20_osup_cfob_s2
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s2      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.159234464140702, 'sig_p': 27.703263334196258, 's_b': [5.15
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s2     36s] mean over the 4 other receivers: 88.51%
+== 2026年 12月 08日 星期二 17:39:42 CST run wifi wr_T_tr1_cfob_s3
+[wifirffi wr_T_tr1_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.603401221529474, 'sig_p': 35.353008005669935, 's_b': [5.135020130708224, 
+[wifirffi wr_T_tr1_cfob_s3      6s] mean over the 4 other receivers: 87.21%
+== 2026年 12月 08日 星期二 17:39:50 CST run wifi wr_P_tr1_pk9sr3-20_osup_cfob_s3
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.603401221529474, 'sig_p': 35.353008005669935, 's_b': [5.13
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s3     52s] mean over the 4 other receivers: 93.26%
+== 2026年 12月 08日 星期二 17:40:43 CST run wifi wr_T_tr2_cfob_s3
+[wifirffi wr_T_tr2_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.40610230112414, 'sig_p': 29.94714900941807, 's_b': [5.1538990136639535, 5
+[wifirffi wr_T_tr2_cfob_s3     11s] mean over the 4 other receivers: 91.61%
+== 2026年 12月 08日 星期二 17:40:54 CST run wifi wr_P_tr2_pk9sr3-20_osup_cfob_s3
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.40610230112414, 'sig_p': 29.94714900941807, 's_b': [5.1538
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s3     28s] mean over the 4 other receivers: 94.46%
+== 2026年 12月 08日 星期二 17:41:23 CST run wifi wr_T_tr3_cfob_s3
+[wifirffi wr_T_tr3_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.25400157145715, 'sig_p': 39.14913368563054, 's_b': [5.148036158452027, 5.
+[wifirffi wr_T_tr3_cfob_s3     10s] mean over the 4 other receivers: 93.63%
+== 2026年 12月 08日 星期二 17:41:34 CST run wifi wr_P_tr3_pk9sr3-20_osup_cfob_s3
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.25400157145715, 'sig_p': 39.14913368563054, 's_b': [5.1480
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s3     28s] mean over the 4 other receivers: 90.12%
+== 2026年 12月 08日 星期二 17:42:03 CST run wifi wr_T_tr4_cfob_s3
+[wifirffi wr_T_tr4_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.6517222160234, 'sig_p': 44.258593004617644, 's_b': [5.151512521366689, 5.
+[wifirffi wr_T_tr4_cfob_s3      6s] mean over the 4 other receivers: 93.61%
+== 2026年 12月 08日 星期二 17:42:10 CST run wifi wr_P_tr4_pk9sr3-20_osup_cfob_s3
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.6517222160234, 'sig_p': 44.258593004617644, 's_b': [5.1515
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s3     53s] mean over the 4 other receivers: 85.26%
+== 2026年 12月 08日 星期二 17:43:04 CST run wifi wr_T_tr5_cfob_s3
+[wifirffi wr_T_tr5_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.160264158193055, 'sig_p': 27.663586438984083, 's_b': [5.15983294209194, 5
+[wifirffi wr_T_tr5_cfob_s3      8s] mean over the 4 other receivers: 95.28%
+== 2026年 12月 08日 星期二 17:43:13 CST run wifi wr_P_tr5_pk9sr3-20_osup_cfob_s3
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s3      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.160264158193055, 'sig_p': 27.663586438984083, 's_b': [5.15
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s3     40s] mean over the 4 other receivers: 91.43%
+== 2026年 12月 08日 星期二 17:43:54 CST run wifi wr_T_tr1_cfob_s4
+[wifirffi wr_T_tr1_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.5893166018853, 'sig_p': 35.42186534255936, 's_b': [5.12802983002493, 5.27
+[wifirffi wr_T_tr1_cfob_s4     10s] mean over the 4 other receivers: 92.04%
+== 2026年 12月 08日 星期二 17:44:05 CST run wifi wr_P_tr1_pk9sr3-20_osup_cfob_s4
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -37.5893166018853, 'sig_p': 35.42186534255936, 's_b': [5.12802
+[wifirffi wr_P_tr1_pk9sr3-20_osup_cfob_s4     31s] mean over the 4 other receivers: 83.34%
+== 2026年 12月 08日 星期二 17:44:36 CST run wifi wr_T_tr2_cfob_s4
+[wifirffi wr_T_tr2_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.42021198799523, 'sig_p': 30.01231730425083, 's_b': [5.155342070305139, 5.
+[wifirffi wr_T_tr2_cfob_s4      6s] mean over the 4 other receivers: 93.51%
+== 2026年 12月 08日 星期二 17:44:43 CST run wifi wr_P_tr2_pk9sr3-20_osup_cfob_s4
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -35.42021198799523, 'sig_p': 30.01231730425083, 's_b': [5.1553
+[wifirffi wr_P_tr2_pk9sr3-20_osup_cfob_s4     65s] mean over the 4 other receivers: 95.39%
+== 2026年 12月 08日 星期二 17:45:49 CST run wifi wr_T_tr3_cfob_s4
+[wifirffi wr_T_tr3_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.24698664391658, 'sig_p': 39.16526249214435, 's_b': [5.153671405066366, 5.
+[wifirffi wr_T_tr3_cfob_s4      7s] mean over the 4 other receivers: 97.72%
+== 2026年 12月 08日 星期二 17:45:56 CST run wifi wr_P_tr3_pk9sr3-20_osup_cfob_s4
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -29.24698664391658, 'sig_p': 39.16526249214435, 's_b': [5.1536
+[wifirffi wr_P_tr3_pk9sr3-20_osup_cfob_s4     32s] mean over the 4 other receivers: 92.13%
+== 2026年 12月 08日 星期二 17:46:30 CST run wifi wr_T_tr4_cfob_s4
+[wifirffi wr_T_tr4_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.66539687716793, 'sig_p': 44.20945798931467, 's_b': [5.1565126510117, 5.23
+[wifirffi wr_T_tr4_cfob_s4      5s] mean over the 4 other receivers: 92.37%
+== 2026年 12月 08日 星期二 17:46:36 CST run wifi wr_P_tr4_pk9sr3-20_osup_cfob_s4
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -40.66539687716793, 'sig_p': 44.20945798931467, 's_b': [5.1565
+[wifirffi wr_P_tr4_pk9sr3-20_osup_cfob_s4     34s] mean over the 4 other receivers: 84.91%
+== 2026年 12月 08日 星期二 17:47:11 CST run wifi wr_T_tr5_cfob_s4
+[wifirffi wr_T_tr5_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.20757980225696, 'sig_p': 27.66139017762644, 's_b': [5.150115201418999, 5.
+[wifirffi wr_T_tr5_cfob_s4      8s] mean over the 4 other receivers: 94.77%
+== 2026年 12月 08日 星期二 17:47:20 CST run wifi wr_P_tr5_pk9sr3-20_osup_cfob_s4
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s4      1s] exp102 M6 self-check: {'calibration': {'mu_p': -28.20757980225696, 'sig_p': 27.66139017762644, 's_b': [5.1501
+[wifirffi wr_P_tr5_pk9sr3-20_osup_cfob_s4     23s] mean over the 4 other receivers: 89.67%
+== 2026年 12月 08日 星期二 17:47:45 CST EXP102W_DONE

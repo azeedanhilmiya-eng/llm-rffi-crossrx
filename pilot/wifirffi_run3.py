@@ -1,0 +1,345 @@
+"""wifirffi_run.py (2026-12-08; user "写脚本并上传", protocol: "为了方便比较，我们和他们用一样的协议").
+Trains and evaluates our small models on WiFi_RFFI (Yang et al., IEEE TVT 2026) under the authors' flat-fading protocol,
+read from their public code (Experiments/*/main_flat_fading_channel_*.py, github.com/eexuanyang/WiFi_RFFI):
+  - scenario 20240517 (wired, flat fading); classes dev4, 5, 6, 7, 8, 10, 11, 12, 13, 14 (10); Dev2 (their reference
+    device) is not used by our models;
+  - ONE training receiver (--train_rx 1..5); per (receiver, device) cell 500 packets (the authors' feature files hold
+    500 per cell; we take the first 500 of the raw file: wifirffi_20240517_w256_first500.npz);
+  - every cell is shuffled with Python's random.seed(seed); random.shuffle(list(range(n))), exactly as the authors do;
+    on the training receiver: [0, 60 %) train, [60 %, 80 %) validation, [80 %, 100 %) same-receiver test;
+    on any other receiver: [0, 10 %) unused, [10 %, 100 %) cross-receiver test (the authors' "Diff Rx" set);
+  - seeds 0..4 (the authors' exp_seed), reported as the mean over the 5 seeds; the authors' figures test Rx1 and Rx3,
+    we evaluate every receiver (the json keeps all five).
+Our models and training rule are those of small_run25.py (md5 90f80274), whose definitions of rawspec, TinyB, spec80,
+TinyP, K80 and CAND80 are taken from that file's source (ast) and executed unchanged, so the architecture is identical:
+  --arm T: B0 = TinyB (204,811 parameters with 10 classes; asserted);
+  --arm P: B2 = TinyB + M2 (TPh all-pass phase orbit, 9 copies, per-copy cross-entropy "sup", lambda 1), |s| range
+           --phs_min..--phs_max (default 3..20, fixed in advance: no inner selection is possible with one receiver).
+  Adam lr 1e-3, linear warm-up 200 steps, ReduceLROnPlateau(0.1, patience 5, min 1e-6) on validation loss, batch 128,
+  at most 200 epochs, early stop after 10 epochs without a better validation loss, best-validation-loss weights.
+  Input: the first 256 samples (25 Msps), each window scaled to unit mean power, (B, 2, 256).
+Writes <workdir>/<tag>.json (accuracies per receiver, per class, confusion matrices, history, checks) and
+<workdir>/probs_<tag>.npz (float16 softmax per test window); nothing is overwritten (asserted).
+usage: python wifirffi_run.py --data <npz> --workdir <dir> --arm T|P --train_rx 1..5 --seed 0..4 [--cfo_remove] [--split_only]
+(wifirffi_run3.py = wifirffi_run2.py fa7fb0e4 with the v2 CFO estimator, experiment 89 amendment; wifirffi_run2.py, 2026-12-08, experiment 88: wifirffi_run.py df89d363 plus --cfo_remove; without the flag it behaves exactly as df89d363.)
+"""
+import argparse
+import ast
+import hashlib
+import json
+import math
+import os
+import random
+import sys
+import time
+
+import numpy as np
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--data", required=True)
+ap.add_argument("--data_md5", default="129ec7edd54ad38bd1dd64ad39a749bb")
+ap.add_argument("--workdir", default="")
+ap.add_argument("--arm", default="T", choices=["T", "P"])
+ap.add_argument("--train_rx", type=int, default=1, choices=[1, 2, 3, 4, 5])
+ap.add_argument("--seed", type=int, default=0)
+ap.add_argument("--phs_min", type=int, default=3)
+ap.add_argument("--phs_max", type=int, default=20)
+ap.add_argument("--phs_k", type=int, default=9)
+ap.add_argument("--orbit_loss", default="sup", choices=["none", "sup"])
+ap.add_argument("--orbit_lambda", type=float, default=1.0)
+ap.add_argument("--d_model", type=int, default=64)
+ap.add_argument("--layers", type=int, default=4)
+ap.add_argument("--heads", type=int, default=4)
+ap.add_argument("--ff", type=int, default=256)
+ap.add_argument("--dropout", type=float, default=0.1)
+ap.add_argument("--lr", type=float, default=1e-3)
+ap.add_argument("--bs", type=int, default=128)
+ap.add_argument("--epochs", type=int, default=200)
+ap.add_argument("--warmup", type=int, default=200)
+ap.add_argument("--patience", type=int, default=10)
+ap.add_argument("--eval_bs", type=int, default=1024)
+ap.add_argument("--max_steps", type=int, default=0, help="smoke test: stop after this many steps")
+ap.add_argument("--split_only", action="store_true", help="check the split and exit (no torch needed)")
+ap.add_argument("--cfo_remove", action="store_true", help="experiment 88: derotate every window by its own CFO estimate "
+                "(small_run25 frontend's lag-20 / lag-80 weighted phase), before the unit-power scaling; uses only that window")
+ap.add_argument("--sr25", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "small_run25.py"))
+a = ap.parse_args()
+
+DEVS = [4, 5, 6, 7, 8, 10, 11, 12, 13, 14]
+RXS = [1, 2, 3, 4, 5]
+PER = 500
+TAG = (f"wr_{a.arm}_tr{a.train_rx}" + (f"_pk{a.phs_k}sr{a.phs_min}-{a.phs_max}_o{a.orbit_loss}" if a.arm == "P" else "")
+       + ("_cfr" if a.cfo_remove else "") + (f"_ms{a.max_steps}" if a.max_steps else "") + f"_s{a.seed}")
+t0 = time.time()
+
+
+def log(msg):
+    print(f"[wifirffi {TAG} {time.time() - t0:6.0f}s] {msg}", flush=True)
+
+
+# ---------------------------------------------------------------- data and the authors' split
+def md5(path):
+    h = hashlib.md5()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 22), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+dmd5 = md5(a.data)
+assert dmd5 == a.data_md5, f"data md5 {dmd5} != {a.data_md5}: stop"
+D = np.load(a.data, allow_pickle=False)
+X_all, RX_all, DEV_all, IDX_all = D["x"], D["rx"].astype(int), D["dev"].astype(int), D["idx"].astype(int)
+
+
+def cfo_om(x):
+    """v2 (wifirffi_run3.py, experiment 89 amendment): coarse CFO from the lag-20 L-STF correlation (+-625 kHz), fine
+    from the lag-80 correlation unwrapped by the coarse value; rad / sample of windows x (n, 2, 256)"""
+    z = x[:, 0] + 1j * x[:, 1]
+    c20 = (z[:, 20:] * np.conj(z[:, :-20])).sum(1)
+    c80 = (z[:, 80:] * np.conj(z[:, :-80])).sum(1)
+    k = np.round((80 * np.angle(c20) / 20 - np.angle(c80)) / (2 * np.pi))
+    return (np.angle(c80) + 2 * np.pi * k) / 80
+
+
+CFR = {"before_khz": [], "after_khz": []}
+
+
+def derotate(x):
+    """experiment 88: z * exp(-j om n) with om estimated from the same window"""
+    om = cfo_om(x)
+    z = (x[:, 0] + 1j * x[:, 1]) * np.exp(-1j * om[:, None] * np.arange(x.shape[2])[None])
+    y = np.stack([z.real, z.imag], 1)
+    CFR["before_khz"].append(np.abs(om) * 25e6 / (2 * np.pi) / 1e3)
+    CFR["after_khz"].append(np.abs(cfo_om(y)) * 25e6 / (2 * np.pi) / 1e3)
+    return y
+
+
+def cell(r, d):
+    """the PER windows of (receiver r, device d) in file order (idx 0..PER-1), as (n, 2, 256) float32, unit power"""
+    sel = np.nonzero((RX_all == r) & (DEV_all == d))[0]
+    sel = sel[np.argsort(IDX_all[sel], kind="stable")]
+    assert len(sel) == PER and np.array_equal(IDX_all[sel], np.arange(PER)), (r, d, len(sel))
+    x = np.transpose(X_all[sel], (0, 2, 1)).astype(np.float64)
+    if a.cfo_remove:
+        x = derotate(x)
+    x = x / np.sqrt((x ** 2).sum(1, keepdims=True).mean(2, keepdims=True))
+    return x.astype(np.float32)
+
+
+def authors_perm(n, seed):
+    """the authors' per-cell shuffle: random.seed(exp_seed); random.shuffle(index)"""
+    index = [i for i in range(n)]
+    random.seed(seed)
+    random.shuffle(index)
+    return np.array(index)
+
+
+def split_train_rx(n, seed):
+    """the authors' expressions (train_ratio 0.6, vld_ratio 0.2, test_ratio 0.2)"""
+    p = authors_perm(n, seed)
+    tr = p[0:round(n * 0.6)]
+    va = p[round(n * 0.6):round(n * 0.6) + round(n * 0.2)]
+    te = p[round(n * 0.6 + n * 0.2):round(n * 0.6 + n * 0.2 + n * 0.2)]
+    return tr, va, te
+
+
+def split_test_rx(n, seed):
+    """the authors' expressions (train_ratio_vld 0.1 unused, test_ratio_vld 0.9)"""
+    p = authors_perm(n, seed)
+    return p[round(n * 0.1):round(n * 0.1) + round(n * 0.9)]
+
+
+SETS = {"train": [], "val": [], "test": {r: [] for r in RXS}}
+for ci, d in enumerate(DEVS):
+    for r in RXS:
+        x = cell(r, d)
+        if r == a.train_rx:
+            tr, va, te = split_train_rx(len(x), a.seed)
+            assert not (set(tr) & set(va) or set(tr) & set(te) or set(va) & set(te)), "split overlap: stop"
+            SETS["train"].append((x[tr], np.full(len(tr), ci)))
+            SETS["val"].append((x[va], np.full(len(va), ci)))
+            SETS["test"][r].append((x[te], np.full(len(te), ci)))
+        else:
+            te = split_test_rx(len(x), a.seed)
+            SETS["test"][r].append((x[te], np.full(len(te), ci)))
+
+
+def cat(lst):
+    return np.concatenate([u for u, _ in lst]), np.concatenate([v for _, v in lst]).astype(np.int64)
+
+
+x_tr, y_tr = cat(SETS["train"])
+x_va, y_va = cat(SETS["val"])
+TEST = {r: cat(SETS["test"][r]) for r in RXS}
+chk = dict(data_md5=dmd5, n_train=len(y_tr), n_val=len(y_va), n_test={str(r): len(TEST[r][1]) for r in RXS},
+           per_class_train=np.bincount(y_tr, minlength=10).tolist(),
+           perm_head=authors_perm(PER, a.seed)[:5].tolist(), python=sys.version.split()[0])
+if a.cfo_remove:   # experiment 88 self-check: the residual CFO after derotation is ~0
+    _b, _f = np.concatenate(CFR["before_khz"]), np.concatenate(CFR["after_khz"])
+    chk["cfo_remove"] = dict(before_median_khz=float(np.median(_b)), after_median_khz=float(np.median(_f)),
+                             after_p99_khz=float(np.percentile(_f, 99)))
+    assert chk["cfo_remove"]["after_p99_khz"] <= 0.5, "CFO removal left a residual CFO: stop"
+log(f"split: {chk}")
+assert chk["per_class_train"] == [300] * 10 and len(y_va) == 1000, "split sizes differ from the protocol: stop"
+assert all(len(TEST[r][1]) == (1000 if r == a.train_rx else 4500) for r in RXS), "test sizes differ: stop"
+if a.split_only:
+    log("split only: done")
+    sys.exit(0)
+
+# ---------------------------------------------------------------- model definitions from small_run25.py (unchanged)
+import torch  # noqa: E402
+import torch.nn as nn  # noqa: E402
+import torch.nn.functional as F  # noqa: E402
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(a.sr25)))
+import exp80_modules2 as E80  # noqa: E402
+
+assert md5(a.sr25)[:8] == "90f80274", "small_run25.py is not 90f80274: stop"
+WANT = {"rawspec", "TinyB", "spec80", "TinyP", "K80", "CAND80"}
+NS = dict(torch=torch, nn=nn, F=F, np=np, math=math, E80=E80, __name__="sr25_defs")
+_src = open(a.sr25).read()
+_got = []
+for node in ast.parse(_src).body:
+    name = node.name if isinstance(node, (ast.FunctionDef, ast.ClassDef)) else (
+        node.targets[0].id if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name) else None)
+    if name in WANT:
+        exec(compile(ast.Module(body=[node], type_ignores=[]), a.sr25, "exec"), NS)
+        _got.append(name)
+assert sorted(_got) == sorted(WANT), f"definitions found: {_got}: stop"
+TinyB, TinyP = NS["TinyB"], NS["TinyP"]
+
+DEV = "cuda" if torch.cuda.is_available() else "cpu"
+random.seed(a.seed)
+np.random.seed(a.seed)
+torch.manual_seed(a.seed)
+torch.cuda.manual_seed_all(a.seed)
+torch.backends.cudnn.deterministic = True
+torch.backends.cudnn.benchmark = False
+if a.workdir:
+    os.makedirs(a.workdir, exist_ok=True)
+    jpath = os.path.join(a.workdir, f"{TAG}.json")
+    assert not os.path.exists(jpath), f"{jpath} exists: not overwritten"
+
+NC = len(DEVS)
+chk["params_T"] = sum(q.numel() for q in TinyB(a.d_model, a.layers, a.heads, a.ff, a.dropout, NC).parameters())
+assert chk["params_T"] == 204811, f"TinyB has {chk['params_T']} parameters, expected 204,811: stop"
+torch.manual_seed(a.seed)   # the count above drew random numbers; restart the stream
+model = (TinyB(a.d_model, a.layers, a.heads, a.ff, a.dropout, NC) if a.arm == "T" else
+         TinyP(a.d_model, a.layers, a.heads, a.ff, a.dropout, NC, None, a.phs_min, a.phs_max, a.phs_k, a.seed)).to(DEV)
+chk["params"] = sum(q.numel() for q in model.parameters())
+assert chk["params"] == chk["params_T"], "parameter count differs from arm T: stop"
+if a.arm == "P":
+    model.keep_branches = a.orbit_loss != "none"
+    model.eval()
+    with torch.no_grad():   # the fixed evaluation copies give the same output twice
+        _xb = torch.from_numpy(x_va[:64]).to(DEV)
+        chk["p_eval_repeat_maxdiff"] = float((model(_xb)[1] - model(_xb)[1]).abs().max())
+    assert chk["p_eval_repeat_maxdiff"] <= 1e-5, "arm P evaluation is not deterministic: stop"
+log(f"device {DEV}; parameters {chk['params']}")
+
+DL, TD = torch.utils.data.DataLoader, torch.utils.data.TensorDataset
+train_loader = DL(TD(torch.from_numpy(x_tr), torch.from_numpy(y_tr)), batch_size=a.bs, shuffle=True)
+val_loader = DL(TD(torch.from_numpy(x_va), torch.from_numpy(y_va)), batch_size=a.eval_bs, shuffle=False)
+opt = torch.optim.Adam(model.parameters(), lr=a.lr)
+sched = torch.optim.lr_scheduler.ReduceLROnPlateau(opt, mode="min", factor=0.1, patience=5, min_lr=1e-6)
+
+
+def run_eval(loader):
+    model.eval()
+    tot, cor, n = 0.0, 0, 0
+    with torch.no_grad():
+        for xb, yb in loader:
+            xb, yb = xb.to(DEV), yb.to(DEV)
+            out = F.log_softmax(model(xb)[1], 1)
+            tot += F.nll_loss(out, yb, reduction="sum").item()
+            cor += (out.argmax(1) == yb).sum().item()
+            n += len(yb)
+    return tot / n, 100.0 * cor / n
+
+
+hist, best, bad, step, stop = [], float("inf"), 0, 0, False
+best_state, best_ep = None, 0
+for ep in range(1, a.epochs + 1):
+    model.train()
+    te_ = time.time()
+    tl, tc, tn, ol = 0.0, 0, 0, []
+    for xb, yb in train_loader:
+        xb, yb = xb.to(DEV), yb.to(DEV)
+        if a.warmup and step < a.warmup:
+            for g in opt.param_groups:
+                g["lr"] = a.lr * (step + 1) / a.warmup
+        opt.zero_grad(set_to_none=True)
+        out = F.log_softmax(model(xb)[1], 1)
+        loss = F.nll_loss(out, yb)
+        if a.arm == "P" and a.orbit_loss == "sup":   # small_run25's orbit_extra, "sup"
+            lb = F.log_softmax(model.branch_logits, -1)
+            reg = -lb.gather(2, yb[:, None, None].expand(-1, lb.shape[1], 1)).mean()
+            ol.append(float(reg))
+            loss = loss + a.orbit_lambda * reg
+        loss.backward()
+        opt.step()
+        step += 1
+        if not math.isfinite(loss.item()):
+            raise RuntimeError(f"non-finite loss at step {step}")
+        tl += loss.item() * len(yb)
+        tc += (out.argmax(1) == yb).sum().item()
+        tn += len(yb)
+        if a.max_steps and step >= a.max_steps:
+            stop = True
+            break
+    vl, va = run_eval(val_loader)
+    lr_now = opt.param_groups[0]["lr"]
+    if step >= a.warmup:
+        sched.step(vl)
+    hist.append(dict(epoch=ep, train_loss=tl / tn, train_acc=100 * tc / tn, val_loss=vl, val_acc=va, lr=lr_now,
+                     orbit=float(np.mean(ol)) if ol else None, sec=time.time() - te_))
+    msg = f"ep {ep} train {tl / tn:.4f} / {100 * tc / tn:.2f}%  val {vl:.4f} / {va:.2f}%  lr {lr_now:.2e}"
+    if vl < best:
+        best, bad, best_ep = vl, 0, ep
+        best_state = {k: v.detach().to("cpu", copy=True) for k, v in model.state_dict().items()}
+        msg += "  * best"
+    else:
+        bad += 1
+    log(msg)
+    if stop or bad >= a.patience:
+        log(f"stop at epoch {ep} ({'max_steps' if stop else 'early stopping'}), best val loss {best:.4f} (epoch {best_ep})")
+        break
+
+assert best_state is not None, "validation loss never finite"
+model.load_state_dict(best_state)
+model.eval()
+
+
+def predict(x):
+    out = []
+    with torch.no_grad():
+        for i in range(0, len(x), a.eval_bs):
+            out.append(torch.softmax(model(torch.from_numpy(x[i:i + a.eval_bs]).to(DEV))[1], 1).cpu().numpy())
+    return np.concatenate(out)
+
+
+res, probs = {}, {}
+for r in RXS:
+    xt, yt = TEST[r]
+    pr = predict(xt)
+    pred = pr.argmax(1)
+    cm = np.zeros((NC, NC), int)
+    np.add.at(cm, (yt, pred), 1)
+    res[str(r)] = dict(kind="same_rx" if r == a.train_rx else "cross_rx", n=int(len(yt)),
+                       acc=float(100 * (pred == yt).mean()),
+                       per_class={f"dev{DEVS[c]}": float(100 * cm[c, c] / cm[c].sum()) for c in range(NC)},
+                       confusion=cm.tolist())
+    probs[f"rx{r}"] = pr.astype(np.float16)
+    probs[f"y_rx{r}"] = yt.astype(np.int8)
+    log(f"test rx{r} ({res[str(r)]['kind']}): {res[str(r)]['acc']:.2f}%")
+cross = [res[str(r)]["acc"] for r in RXS if r != a.train_rx]
+log(f"mean over the 4 other receivers: {np.mean(cross):.2f}%")
+out = dict(tag=TAG, args=vars(a), protocol="WiFi_RFFI 20240517, authors' flat-fading split (wifirffi_run.py header)",
+           devices=DEVS, best_epoch=best_ep, steps=step, results=res, mean_cross_rx=float(np.mean(cross)),
+           checks=chk, hist=hist, seconds=time.time() - t0, sr25_md5=md5(a.sr25), script_md5=md5(os.path.abspath(__file__)))
+if a.workdir:
+    np.savez_compressed(os.path.join(a.workdir, f"probs_{TAG}.npz"), **probs)
+    json.dump(out, open(jpath, "w"), indent=1)
+    log(f"wrote {jpath}")
+print("WIFIRFFI_DONE", flush=True)

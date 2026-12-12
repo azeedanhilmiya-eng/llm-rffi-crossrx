@@ -1,0 +1,173 @@
+{
+ "WiSig ManyRx, 24 training receivers": {
+  "n_sets": 4,
+  "sig_p": 8.09148671321869,
+  "sig_med": 1.6241655776381492,
+  "tau": 1.866065839534078,
+  "sqrt_G": 10.216869034817197,
+  "gap_med": 0.05908060073852539,
+  "identifiable": true,
+  "lam_m6": [
+   0.907,
+   0.956,
+   0.996
+  ],
+  "lam_cov": [
+   0.051,
+   0.936,
+   0.997
+  ]
+ },
+ "WiSig ManySig, 9 training receivers": {
+  "n_sets": 4,
+  "sig_p": 4.258849002244297,
+  "sig_med": 0.5660505143209766,
+  "tau": 1.9051186090360874,
+  "sqrt_G": 0.9325393382839605,
+  "gap_med": 0.1609333806802251,
+  "identifiable": true,
+  "lam_m6": [
+   0.97,
+   0.982,
+   0.984
+  ],
+  "lam_cov": [
+   0.509,
+   0.717,
+   0.77
+  ]
+ },
+ "WiSig ManySig, 1 training receiver (experiment 108)": {
+  "n_sets": 12,
+  "sig_p": 4.03207806310035,
+  "sig_med": 0.7804087275007364,
+  "tau": null,
+  "sqrt_G": 7.107181813724295,
+  "gap_med": null,
+  "identifiable": false,
+  "lam_m6": [
+   0.822,
+   0.949,
+   0.983
+  ],
+  "lam_cov": [
+   0.973,
+   0.987,
+   0.995
+  ]
+ },
+ "WiFi_RFFI wired, 1 training receiver": {
+  "n_sets": 5,
+  "sig_p": 35.23929657089224,
+  "sig_med": 0.527200054908924,
+  "tau": null,
+  "sqrt_G": 16.584386482472002,
+  "gap_med": null,
+  "identifiable": false,
+  "lam_m6": [
+   0.998,
+   1.0,
+   1.0
+  ],
+  "lam_cov": [
+   0.989,
+   0.999,
+   0.999
+  ]
+ },
+ "WiFi_RFFI wired, 4 training receivers": {
+  "n_sets": 5,
+  "sig_p": 33.466231526009146,
+  "sig_med": 0.7901172402049622,
+  "tau": 3.1939354007964864,
+  "sqrt_G": 5.8105136052099775,
+  "gap_med": 2.5865877247924516,
+  "identifiable": true,
+  "lam_m6": [
+   0.999,
+   0.999,
+   1.0
+  ],
+  "lam_cov": [
+   0.978,
+   0.982,
+   0.994
+  ]
+ },
+ "WiFi_RFFI corridor, 1 training receiver": {
+  "n_sets": 5,
+  "sig_p": 26.52902454875703,
+  "sig_med": 0.7112191053676271,
+  "tau": null,
+  "sqrt_G": 16.584386482472002,
+  "gap_med": null,
+  "identifiable": false,
+  "lam_m6": [
+   0.995,
+   0.999,
+   1.0
+  ],
+  "lam_cov": [
+   0.989,
+   0.998,
+   0.999
+  ]
+ },
+ "WiFi_RFFI corridor, 4 training receivers": {
+  "n_sets": 5,
+  "sig_p": 25.396222520104374,
+  "sig_med": 0.7564712793515339,
+  "tau": 3.5451816932507176,
+  "sqrt_G": 4.862220733178324,
+  "gap_med": 2.472178991690072,
+  "identifiable": true,
+  "lam_m6": [
+   0.997,
+   0.999,
+   0.999
+  ],
+  "lam_cov": [
+   0.93,
+   0.976,
+   0.986
+  ]
+ },
+ "WiFi_RFFI office, 1 training receiver": {
+  "n_sets": 5,
+  "sig_p": 25.008846145309708,
+  "sig_med": 0.7018029979275835,
+  "tau": null,
+  "sqrt_G": 16.584386482472002,
+  "gap_med": null,
+  "identifiable": false,
+  "lam_m6": [
+   0.998,
+   0.999,
+   0.999
+  ],
+  "lam_cov": [
+   0.995,
+   0.998,
+   0.999
+  ]
+ },
+ "WiFi_RFFI office, 4 training receivers": {
+  "n_sets": 5,
+  "sig_p": 26.443721202994308,
+  "sig_med": 0.6465284270264904,
+  "tau": 3.635594791334971,
+  "sqrt_G": 4.158165937945488,
+  "gap_med": 2.948170662097364,
+  "identifiable": true,
+  "lam_m6": [
+   0.999,
+   0.999,
+   0.999
+  ],
+  "lam_cov": [
+   0.95,
+   0.975,
+   0.98
+  ]
+ }
+}

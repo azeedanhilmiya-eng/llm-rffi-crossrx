@@ -1,0 +1,1014 @@
+nohup: 忽略输入
+== 2026年 12月 09日 星期三 12:56:53 CST exp106 start
+e5c87d535bff2c10068e854c8ed53306  pilot/q1209_exp106.sh
+937f310804ec1150d93a4a3717dae6c9  pilot/wifirffi_run7.py
+3dfc650d8c19e658a8c1e23616da1552  pilot/wifirffi_bl2.py
+d080f67c8a799c050373b3d5d8a2caaa  pilot/small_run27.py
+8ee83c76ac4fcb42101d59dd87d4903c  pilot/cfob2.py
+90f8027460c3a93e23919a63cb40ea76  pilot/small_run25.py
+2ade8716d9250462603c09a9773aa76b  pilot/cfo_shrink.py
+== 2026年 12月 09日 星期三 12:56:53 CST run wc_P_tr1_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfobt5_s0     23s] mean over the 4 other receivers: 88.61%
+== 2026年 12月 09日 星期三 12:57:17 CST run wc_P_tr1_pk9sr3-20_osup_cfob_s0
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfob_s0     23s] mean over the 4 other receivers: 85.33%
+== 2026年 12月 09日 星期三 12:57:40 CST run wc_T_tr1_cfob_s0
+[wifirffi wc_T_tr1_cfob_s0      5s] mean over the 4 other receivers: 93.80%
+== 2026年 12月 09日 星期三 12:57:46 CST run wc_T_tr1_cfobt5_s0
+[wifirffi wc_T_tr1_cfobt5_s0      6s] mean over the 4 other receivers: 96.11%
+== 2026年 12月 09日 星期三 12:57:53 CST run wc_P_tr1_pk9sr3-20_osup_s0
+[wifirffi wc_P_tr1_pk9sr3-20_osup_s0     17s] mean over the 4 other receivers: 65.30%
+== 2026年 12月 09日 星期三 12:58:10 CST run wc_T_tr1_s0
+[wifirffi wc_T_tr1_s0      5s] mean over the 4 other receivers: 60.00%
+== 2026年 12月 09日 星期三 12:58:16 CST run wc_P_tr2_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfobt5_s0     22s] mean over the 4 other receivers: 89.26%
+== 2026年 12月 09日 星期三 12:58:39 CST run wc_P_tr2_pk9sr3-20_osup_cfob_s0
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfob_s0     27s] mean over the 4 other receivers: 90.87%
+== 2026年 12月 09日 星期三 12:59:07 CST run wc_T_tr2_cfob_s0
+[wifirffi wc_T_tr2_cfob_s0      6s] mean over the 4 other receivers: 89.16%
+== 2026年 12月 09日 星期三 12:59:14 CST run wc_T_tr2_cfobt5_s0
+[wifirffi wc_T_tr2_cfobt5_s0      7s] mean over the 4 other receivers: 87.89%
+== 2026年 12月 09日 星期三 12:59:23 CST run wc_P_tr2_pk9sr3-20_osup_s0
+[wifirffi wc_P_tr2_pk9sr3-20_osup_s0     11s] mean over the 4 other receivers: 67.13%
+== 2026年 12月 09日 星期三 12:59:35 CST run wc_T_tr2_s0
+[wifirffi wc_T_tr2_s0      7s] mean over the 4 other receivers: 67.82%
+== 2026年 12月 09日 星期三 12:59:43 CST run wc_P_tr3_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfobt5_s0     28s] mean over the 4 other receivers: 94.54%
+== 2026年 12月 09日 星期三 13:00:12 CST run wc_P_tr3_pk9sr3-20_osup_cfob_s0
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfob_s0     37s] mean over the 4 other receivers: 93.72%
+== 2026年 12月 09日 星期三 13:00:50 CST run wc_T_tr3_cfob_s0
+[wifirffi wc_T_tr3_cfob_s0     17s] mean over the 4 other receivers: 94.00%
+== 2026年 12月 09日 星期三 13:01:08 CST run wc_T_tr3_cfobt5_s0
+[wifirffi wc_T_tr3_cfobt5_s0      5s] mean over the 4 other receivers: 93.46%
+== 2026年 12月 09日 星期三 13:01:14 CST run wc_P_tr3_pk9sr3-20_osup_s0
+[wifirffi wc_P_tr3_pk9sr3-20_osup_s0     18s] mean over the 4 other receivers: 75.89%
+== 2026年 12月 09日 星期三 13:01:32 CST run wc_T_tr3_s0
+[wifirffi wc_T_tr3_s0      5s] mean over the 4 other receivers: 71.75%
+== 2026年 12月 09日 星期三 13:01:38 CST run wc_P_tr4_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfobt5_s0     26s] mean over the 4 other receivers: 96.10%
+== 2026年 12月 09日 星期三 13:02:05 CST run wc_P_tr4_pk9sr3-20_osup_cfob_s0
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfob_s0     25s] mean over the 4 other receivers: 95.48%
+== 2026年 12月 09日 星期三 13:02:31 CST run wc_T_tr4_cfob_s0
+[wifirffi wc_T_tr4_cfob_s0      4s] mean over the 4 other receivers: 95.37%
+== 2026年 12月 09日 星期三 13:02:37 CST run wc_T_tr4_cfobt5_s0
+[wifirffi wc_T_tr4_cfobt5_s0      6s] mean over the 4 other receivers: 93.96%
+== 2026年 12月 09日 星期三 13:02:44 CST run wc_P_tr4_pk9sr3-20_osup_s0
+[wifirffi wc_P_tr4_pk9sr3-20_osup_s0     15s] mean over the 4 other receivers: 66.81%
+== 2026年 12月 09日 星期三 13:03:00 CST run wc_T_tr4_s0
+[wifirffi wc_T_tr4_s0      5s] mean over the 4 other receivers: 57.16%
+== 2026年 12月 09日 星期三 13:03:06 CST run wc_P_tr5_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfobt5_s0     16s] mean over the 4 other receivers: 87.88%
+== 2026年 12月 09日 星期三 13:03:22 CST run wc_P_tr5_pk9sr3-20_osup_cfob_s0
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfob_s0     34s] mean over the 4 other receivers: 92.40%
+== 2026年 12月 09日 星期三 13:03:57 CST run wc_T_tr5_cfob_s0
+[wifirffi wc_T_tr5_cfob_s0      7s] mean over the 4 other receivers: 93.93%
+== 2026年 12月 09日 星期三 13:04:04 CST run wc_T_tr5_cfobt5_s0
+[wifirffi wc_T_tr5_cfobt5_s0      7s] mean over the 4 other receivers: 93.63%
+== 2026年 12月 09日 星期三 13:04:12 CST run wc_P_tr5_pk9sr3-20_osup_s0
+[wifirffi wc_P_tr5_pk9sr3-20_osup_s0     23s] mean over the 4 other receivers: 73.65%
+== 2026年 12月 09日 星期三 13:04:36 CST run wc_T_tr5_s0
+[wifirffi wc_T_tr5_s0      5s] mean over the 4 other receivers: 68.05%
+== 2026年 12月 09日 星期三 13:04:42 CST run wc_P_tr1_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfobt5_s1     20s] mean over the 4 other receivers: 86.85%
+== 2026年 12月 09日 星期三 13:05:04 CST run wc_P_tr1_pk9sr3-20_osup_cfob_s1
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfob_s1     21s] mean over the 4 other receivers: 85.52%
+== 2026年 12月 09日 星期三 13:05:26 CST run wc_T_tr1_cfob_s1
+[wifirffi wc_T_tr1_cfob_s1      7s] mean over the 4 other receivers: 87.25%
+== 2026年 12月 09日 星期三 13:05:34 CST run wc_T_tr1_cfobt5_s1
+[wifirffi wc_T_tr1_cfobt5_s1      7s] mean over the 4 other receivers: 92.62%
+== 2026年 12月 09日 星期三 13:05:42 CST run wc_P_tr1_pk9sr3-20_osup_s1
+[wifirffi wc_P_tr1_pk9sr3-20_osup_s1     15s] mean over the 4 other receivers: 63.77%
+== 2026年 12月 09日 星期三 13:05:57 CST run wc_T_tr1_s1
+[wifirffi wc_T_tr1_s1      5s] mean over the 4 other receivers: 58.10%
+== 2026年 12月 09日 星期三 13:06:04 CST run wc_P_tr2_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfobt5_s1     38s] mean over the 4 other receivers: 76.32%
+== 2026年 12月 09日 星期三 13:06:42 CST run wc_P_tr2_pk9sr3-20_osup_cfob_s1
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfob_s1     34s] mean over the 4 other receivers: 85.34%
+== 2026年 12月 09日 星期三 13:07:17 CST run wc_T_tr2_cfob_s1
+[wifirffi wc_T_tr2_cfob_s1      6s] mean over the 4 other receivers: 86.48%
+== 2026年 12月 09日 星期三 13:07:24 CST run wc_T_tr2_cfobt5_s1
+[wifirffi wc_T_tr2_cfobt5_s1      8s] mean over the 4 other receivers: 81.39%
+== 2026年 12月 09日 星期三 13:07:33 CST run wc_P_tr2_pk9sr3-20_osup_s1
+[wifirffi wc_P_tr2_pk9sr3-20_osup_s1     45s] mean over the 4 other receivers: 79.79%
+== 2026年 12月 09日 星期三 13:08:19 CST run wc_T_tr2_s1
+[wifirffi wc_T_tr2_s1      5s] mean over the 4 other receivers: 71.91%
+== 2026年 12月 09日 星期三 13:08:25 CST run wc_P_tr3_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfobt5_s1     23s] mean over the 4 other receivers: 94.67%
+== 2026年 12月 09日 星期三 13:08:49 CST run wc_P_tr3_pk9sr3-20_osup_cfob_s1
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfob_s1     29s] mean over the 4 other receivers: 94.55%
+== 2026年 12月 09日 星期三 13:09:19 CST run wc_T_tr3_cfob_s1
+[wifirffi wc_T_tr3_cfob_s1      6s] mean over the 4 other receivers: 94.17%
+== 2026年 12月 09日 星期三 13:09:26 CST run wc_T_tr3_cfobt5_s1
+[wifirffi wc_T_tr3_cfobt5_s1      8s] mean over the 4 other receivers: 92.83%
+== 2026年 12月 09日 星期三 13:09:35 CST run wc_P_tr3_pk9sr3-20_osup_s1
+[wifirffi wc_P_tr3_pk9sr3-20_osup_s1     18s] mean over the 4 other receivers: 74.76%
+== 2026年 12月 09日 星期三 13:09:53 CST run wc_T_tr3_s1
+[wifirffi wc_T_tr3_s1      8s] mean over the 4 other receivers: 77.62%
+== 2026年 12月 09日 星期三 13:10:03 CST run wc_P_tr4_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfobt5_s1     26s] mean over the 4 other receivers: 96.81%
+== 2026年 12月 09日 星期三 13:10:29 CST run wc_P_tr4_pk9sr3-20_osup_cfob_s1
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfob_s1     26s] mean over the 4 other receivers: 95.98%
+== 2026年 12月 09日 星期三 13:10:56 CST run wc_T_tr4_cfob_s1
+[wifirffi wc_T_tr4_cfob_s1     10s] mean over the 4 other receivers: 95.42%
+== 2026年 12月 09日 星期三 13:11:07 CST run wc_T_tr4_cfobt5_s1
+[wifirffi wc_T_tr4_cfobt5_s1      8s] mean over the 4 other receivers: 92.27%
+== 2026年 12月 09日 星期三 13:11:16 CST run wc_P_tr4_pk9sr3-20_osup_s1
+[wifirffi wc_P_tr4_pk9sr3-20_osup_s1     17s] mean over the 4 other receivers: 68.47%
+== 2026年 12月 09日 星期三 13:11:34 CST run wc_T_tr4_s1
+[wifirffi wc_T_tr4_s1      6s] mean over the 4 other receivers: 59.66%
+== 2026年 12月 09日 星期三 13:11:41 CST run wc_P_tr5_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfobt5_s1     21s] mean over the 4 other receivers: 90.32%
+== 2026年 12月 09日 星期三 13:12:03 CST run wc_P_tr5_pk9sr3-20_osup_cfob_s1
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfob_s1     24s] mean over the 4 other receivers: 86.74%
+== 2026年 12月 09日 星期三 13:12:27 CST run wc_T_tr5_cfob_s1
+[wifirffi wc_T_tr5_cfob_s1      6s] mean over the 4 other receivers: 94.03%
+== 2026年 12月 09日 星期三 13:12:35 CST run wc_T_tr5_cfobt5_s1
+[wifirffi wc_T_tr5_cfobt5_s1      9s] mean over the 4 other receivers: 93.72%
+== 2026年 12月 09日 星期三 13:12:45 CST run wc_P_tr5_pk9sr3-20_osup_s1
+[wifirffi wc_P_tr5_pk9sr3-20_osup_s1     16s] mean over the 4 other receivers: 73.58%
+== 2026年 12月 09日 星期三 13:13:02 CST run wc_T_tr5_s1
+[wifirffi wc_T_tr5_s1      4s] mean over the 4 other receivers: 70.76%
+== 2026年 12月 09日 星期三 13:13:06 CST run wc_P_tr1_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfobt5_s2     19s] mean over the 4 other receivers: 88.41%
+== 2026年 12月 09日 星期三 13:13:26 CST run wc_P_tr1_pk9sr3-20_osup_cfob_s2
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfob_s2     16s] mean over the 4 other receivers: 83.58%
+== 2026年 12月 09日 星期三 13:13:43 CST run wc_T_tr1_cfob_s2
+[wifirffi wc_T_tr1_cfob_s2      8s] mean over the 4 other receivers: 88.53%
+== 2026年 12月 09日 星期三 13:13:52 CST run wc_T_tr1_cfobt5_s2
+[wifirffi wc_T_tr1_cfobt5_s2      6s] mean over the 4 other receivers: 95.17%
+== 2026年 12月 09日 星期三 13:13:59 CST run wc_P_tr1_pk9sr3-20_osup_s2
+[wifirffi wc_P_tr1_pk9sr3-20_osup_s2     26s] mean over the 4 other receivers: 67.14%
+== 2026年 12月 09日 星期三 13:14:26 CST run wc_T_tr1_s2
+[wifirffi wc_T_tr1_s2      5s] mean over the 4 other receivers: 60.12%
+== 2026年 12月 09日 星期三 13:14:32 CST run wc_P_tr2_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfobt5_s2     26s] mean over the 4 other receivers: 88.48%
+== 2026年 12月 09日 星期三 13:14:59 CST run wc_P_tr2_pk9sr3-20_osup_cfob_s2
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfob_s2     20s] mean over the 4 other receivers: 91.17%
+== 2026年 12月 09日 星期三 13:15:20 CST run wc_T_tr2_cfob_s2
+[wifirffi wc_T_tr2_cfob_s2      6s] mean over the 4 other receivers: 87.69%
+== 2026年 12月 09日 星期三 13:15:27 CST run wc_T_tr2_cfobt5_s2
+[wifirffi wc_T_tr2_cfobt5_s2      6s] mean over the 4 other receivers: 81.03%
+== 2026年 12月 09日 星期三 13:15:34 CST run wc_P_tr2_pk9sr3-20_osup_s2
+[wifirffi wc_P_tr2_pk9sr3-20_osup_s2     34s] mean over the 4 other receivers: 79.05%
+== 2026年 12月 09日 星期三 13:16:09 CST run wc_T_tr2_s2
+[wifirffi wc_T_tr2_s2      5s] mean over the 4 other receivers: 71.00%
+== 2026年 12月 09日 星期三 13:16:15 CST run wc_P_tr3_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfobt5_s2     29s] mean over the 4 other receivers: 94.23%
+== 2026年 12月 09日 星期三 13:16:46 CST run wc_P_tr3_pk9sr3-20_osup_cfob_s2
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfob_s2     24s] mean over the 4 other receivers: 94.49%
+== 2026年 12月 09日 星期三 13:17:11 CST run wc_T_tr3_cfob_s2
+[wifirffi wc_T_tr3_cfob_s2      6s] mean over the 4 other receivers: 93.36%
+== 2026年 12月 09日 星期三 13:17:18 CST run wc_T_tr3_cfobt5_s2
+[wifirffi wc_T_tr3_cfobt5_s2      6s] mean over the 4 other receivers: 92.45%
+== 2026年 12月 09日 星期三 13:17:24 CST run wc_P_tr3_pk9sr3-20_osup_s2
+[wifirffi wc_P_tr3_pk9sr3-20_osup_s2     19s] mean over the 4 other receivers: 76.07%
+== 2026年 12月 09日 星期三 13:17:44 CST run wc_T_tr3_s2
+[wifirffi wc_T_tr3_s2      8s] mean over the 4 other receivers: 74.68%
+== 2026年 12月 09日 星期三 13:17:52 CST run wc_P_tr4_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfobt5_s2     35s] mean over the 4 other receivers: 95.82%
+== 2026年 12月 09日 星期三 13:18:28 CST run wc_P_tr4_pk9sr3-20_osup_cfob_s2
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfob_s2     47s] mean over the 4 other receivers: 95.95%
+== 2026年 12月 09日 星期三 13:19:16 CST run wc_T_tr4_cfob_s2
+[wifirffi wc_T_tr4_cfob_s2      6s] mean over the 4 other receivers: 95.90%
+== 2026年 12月 09日 星期三 13:19:23 CST run wc_T_tr4_cfobt5_s2
+[wifirffi wc_T_tr4_cfobt5_s2      9s] mean over the 4 other receivers: 95.54%
+== 2026年 12月 09日 星期三 13:19:33 CST run wc_P_tr4_pk9sr3-20_osup_s2
+[wifirffi wc_P_tr4_pk9sr3-20_osup_s2     19s] mean over the 4 other receivers: 68.35%
+== 2026年 12月 09日 星期三 13:19:54 CST run wc_T_tr4_s2
+[wifirffi wc_T_tr4_s2      4s] mean over the 4 other receivers: 60.18%
+== 2026年 12月 09日 星期三 13:19:59 CST run wc_P_tr5_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfobt5_s2     23s] mean over the 4 other receivers: 90.59%
+== 2026年 12月 09日 星期三 13:20:23 CST run wc_P_tr5_pk9sr3-20_osup_cfob_s2
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfob_s2     22s] mean over the 4 other receivers: 89.24%
+== 2026年 12月 09日 星期三 13:20:46 CST run wc_T_tr5_cfob_s2
+[wifirffi wc_T_tr5_cfob_s2      5s] mean over the 4 other receivers: 91.80%
+== 2026年 12月 09日 星期三 13:20:53 CST run wc_T_tr5_cfobt5_s2
+[wifirffi wc_T_tr5_cfobt5_s2      5s] mean over the 4 other receivers: 94.58%
+== 2026年 12月 09日 星期三 13:20:58 CST run wc_P_tr5_pk9sr3-20_osup_s2
+[wifirffi wc_P_tr5_pk9sr3-20_osup_s2     24s] mean over the 4 other receivers: 71.27%
+== 2026年 12月 09日 星期三 13:21:24 CST run wc_T_tr5_s2
+[wifirffi wc_T_tr5_s2      5s] mean over the 4 other receivers: 67.07%
+== 2026年 12月 09日 星期三 13:21:29 CST run wc_P_tr1_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfobt5_s3     21s] mean over the 4 other receivers: 89.06%
+== 2026年 12月 09日 星期三 13:21:51 CST run wc_P_tr1_pk9sr3-20_osup_cfob_s3
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfob_s3     19s] mean over the 4 other receivers: 85.32%
+== 2026年 12月 09日 星期三 13:22:11 CST run wc_T_tr1_cfob_s3
+[wifirffi wc_T_tr1_cfob_s3      7s] mean over the 4 other receivers: 87.39%
+== 2026年 12月 09日 星期三 13:22:18 CST run wc_T_tr1_cfobt5_s3
+[wifirffi wc_T_tr1_cfobt5_s3      7s] mean over the 4 other receivers: 92.62%
+== 2026年 12月 09日 星期三 13:22:27 CST run wc_P_tr1_pk9sr3-20_osup_s3
+[wifirffi wc_P_tr1_pk9sr3-20_osup_s3     16s] mean over the 4 other receivers: 62.35%
+== 2026年 12月 09日 星期三 13:22:43 CST run wc_T_tr1_s3
+[wifirffi wc_T_tr1_s3      4s] mean over the 4 other receivers: 61.60%
+== 2026年 12月 09日 星期三 13:22:48 CST run wc_P_tr2_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfobt5_s3     34s] mean over the 4 other receivers: 93.79%
+== 2026年 12月 09日 星期三 13:23:24 CST run wc_P_tr2_pk9sr3-20_osup_cfob_s3
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfob_s3     25s] mean over the 4 other receivers: 95.44%
+== 2026年 12月 09日 星期三 13:23:49 CST run wc_T_tr2_cfob_s3
+[wifirffi wc_T_tr2_cfob_s3      7s] mean over the 4 other receivers: 85.07%
+== 2026年 12月 09日 星期三 13:23:57 CST run wc_T_tr2_cfobt5_s3
+[wifirffi wc_T_tr2_cfobt5_s3     10s] mean over the 4 other receivers: 75.18%
+== 2026年 12月 09日 星期三 13:24:08 CST run wc_P_tr2_pk9sr3-20_osup_s3
+[wifirffi wc_P_tr2_pk9sr3-20_osup_s3     44s] mean over the 4 other receivers: 78.94%
+== 2026年 12月 09日 星期三 13:24:53 CST run wc_T_tr2_s3
+[wifirffi wc_T_tr2_s3      5s] mean over the 4 other receivers: 68.60%
+== 2026年 12月 09日 星期三 13:24:59 CST run wc_P_tr3_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfobt5_s3     18s] mean over the 4 other receivers: 93.95%
+== 2026年 12月 09日 星期三 13:25:18 CST run wc_P_tr3_pk9sr3-20_osup_cfob_s3
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfob_s3     38s] mean over the 4 other receivers: 94.50%
+== 2026年 12月 09日 星期三 13:25:56 CST run wc_T_tr3_cfob_s3
+[wifirffi wc_T_tr3_cfob_s3     11s] mean over the 4 other receivers: 94.71%
+== 2026年 12月 09日 星期三 13:26:08 CST run wc_T_tr3_cfobt5_s3
+[wifirffi wc_T_tr3_cfobt5_s3      7s] mean over the 4 other receivers: 94.78%
+== 2026年 12月 09日 星期三 13:26:16 CST run wc_P_tr3_pk9sr3-20_osup_s3
+[wifirffi wc_P_tr3_pk9sr3-20_osup_s3     21s] mean over the 4 other receivers: 76.33%
+== 2026年 12月 09日 星期三 13:26:38 CST run wc_T_tr3_s3
+[wifirffi wc_T_tr3_s3      6s] mean over the 4 other receivers: 75.14%
+== 2026年 12月 09日 星期三 13:26:45 CST run wc_P_tr4_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfobt5_s3     27s] mean over the 4 other receivers: 96.25%
+== 2026年 12月 09日 星期三 13:27:13 CST run wc_P_tr4_pk9sr3-20_osup_cfob_s3
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfob_s3     26s] mean over the 4 other receivers: 95.94%
+== 2026年 12月 09日 星期三 13:27:39 CST run wc_T_tr4_cfob_s3
+[wifirffi wc_T_tr4_cfob_s3      9s] mean over the 4 other receivers: 95.42%
+== 2026年 12月 09日 星期三 13:27:49 CST run wc_T_tr4_cfobt5_s3
+[wifirffi wc_T_tr4_cfobt5_s3      7s] mean over the 4 other receivers: 95.42%
+== 2026年 12月 09日 星期三 13:27:57 CST run wc_P_tr4_pk9sr3-20_osup_s3
+[wifirffi wc_P_tr4_pk9sr3-20_osup_s3     20s] mean over the 4 other receivers: 68.29%
+== 2026年 12月 09日 星期三 13:28:18 CST run wc_T_tr4_s3
+[wifirffi wc_T_tr4_s3      6s] mean over the 4 other receivers: 61.77%
+== 2026年 12月 09日 星期三 13:28:25 CST run wc_P_tr5_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfobt5_s3     23s] mean over the 4 other receivers: 91.19%
+== 2026年 12月 09日 星期三 13:28:49 CST run wc_P_tr5_pk9sr3-20_osup_cfob_s3
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfob_s3     18s] mean over the 4 other receivers: 87.06%
+== 2026年 12月 09日 星期三 13:29:09 CST run wc_T_tr5_cfob_s3
+[wifirffi wc_T_tr5_cfob_s3      4s] mean over the 4 other receivers: 91.91%
+== 2026年 12月 09日 星期三 13:29:14 CST run wc_T_tr5_cfobt5_s3
+[wifirffi wc_T_tr5_cfobt5_s3      6s] mean over the 4 other receivers: 93.12%
+== 2026年 12月 09日 星期三 13:29:21 CST run wc_P_tr5_pk9sr3-20_osup_s3
+[wifirffi wc_P_tr5_pk9sr3-20_osup_s3     18s] mean over the 4 other receivers: 74.84%
+== 2026年 12月 09日 星期三 13:29:39 CST run wc_T_tr5_s3
+[wifirffi wc_T_tr5_s3      5s] mean over the 4 other receivers: 71.17%
+== 2026年 12月 09日 星期三 13:29:45 CST run wc_P_tr1_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfobt5_s4     26s] mean over the 4 other receivers: 86.82%
+== 2026年 12月 09日 星期三 13:30:12 CST run wc_P_tr1_pk9sr3-20_osup_cfob_s4
+[wifirffi wc_P_tr1_pk9sr3-20_osup_cfob_s4     18s] mean over the 4 other receivers: 85.43%
+== 2026年 12月 09日 星期三 13:30:31 CST run wc_T_tr1_cfob_s4
+[wifirffi wc_T_tr1_cfob_s4      4s] mean over the 4 other receivers: 91.98%
+== 2026年 12月 09日 星期三 13:30:37 CST run wc_T_tr1_cfobt5_s4
+[wifirffi wc_T_tr1_cfobt5_s4      6s] mean over the 4 other receivers: 89.67%
+== 2026年 12月 09日 星期三 13:30:43 CST run wc_P_tr1_pk9sr3-20_osup_s4
+[wifirffi wc_P_tr1_pk9sr3-20_osup_s4     15s] mean over the 4 other receivers: 64.30%
+== 2026年 12月 09日 星期三 13:30:59 CST run wc_T_tr1_s4
+[wifirffi wc_T_tr1_s4      5s] mean over the 4 other receivers: 61.60%
+== 2026年 12月 09日 星期三 13:31:05 CST run wc_P_tr2_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfobt5_s4     31s] mean over the 4 other receivers: 86.91%
+== 2026年 12月 09日 星期三 13:31:37 CST run wc_P_tr2_pk9sr3-20_osup_cfob_s4
+[wifirffi wc_P_tr2_pk9sr3-20_osup_cfob_s4     24s] mean over the 4 other receivers: 90.24%
+== 2026年 12月 09日 星期三 13:32:03 CST run wc_T_tr2_cfob_s4
+[wifirffi wc_T_tr2_cfob_s4      5s] mean over the 4 other receivers: 87.25%
+== 2026年 12月 09日 星期三 13:32:09 CST run wc_T_tr2_cfobt5_s4
+[wifirffi wc_T_tr2_cfobt5_s4      7s] mean over the 4 other receivers: 84.28%
+== 2026年 12月 09日 星期三 13:32:17 CST run wc_P_tr2_pk9sr3-20_osup_s4
+[wifirffi wc_P_tr2_pk9sr3-20_osup_s4     29s] mean over the 4 other receivers: 76.46%
+== 2026年 12月 09日 星期三 13:32:47 CST run wc_T_tr2_s4
+[wifirffi wc_T_tr2_s4      5s] mean over the 4 other receivers: 70.55%
+== 2026年 12月 09日 星期三 13:32:53 CST run wc_P_tr3_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfobt5_s4     29s] mean over the 4 other receivers: 92.90%
+== 2026年 12月 09日 星期三 13:33:23 CST run wc_P_tr3_pk9sr3-20_osup_cfob_s4
+[wifirffi wc_P_tr3_pk9sr3-20_osup_cfob_s4     27s] mean over the 4 other receivers: 92.21%
+== 2026年 12月 09日 星期三 13:33:51 CST run wc_T_tr3_cfob_s4
+[wifirffi wc_T_tr3_cfob_s4      5s] mean over the 4 other receivers: 91.45%
+== 2026年 12月 09日 星期三 13:33:57 CST run wc_T_tr3_cfobt5_s4
+[wifirffi wc_T_tr3_cfobt5_s4      7s] mean over the 4 other receivers: 89.76%
+== 2026年 12月 09日 星期三 13:34:06 CST run wc_P_tr3_pk9sr3-20_osup_s4
+[wifirffi wc_P_tr3_pk9sr3-20_osup_s4     29s] mean over the 4 other receivers: 75.82%
+== 2026年 12月 09日 星期三 13:34:36 CST run wc_T_tr3_s4
+[wifirffi wc_T_tr3_s4      6s] mean over the 4 other receivers: 76.23%
+== 2026年 12月 09日 星期三 13:34:43 CST run wc_P_tr4_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfobt5_s4     27s] mean over the 4 other receivers: 95.92%
+== 2026年 12月 09日 星期三 13:35:11 CST run wc_P_tr4_pk9sr3-20_osup_cfob_s4
+[wifirffi wc_P_tr4_pk9sr3-20_osup_cfob_s4     25s] mean over the 4 other receivers: 95.49%
+== 2026年 12月 09日 星期三 13:35:37 CST run wc_T_tr4_cfob_s4
+[wifirffi wc_T_tr4_cfob_s4      7s] mean over the 4 other receivers: 96.13%
+== 2026年 12月 09日 星期三 13:35:45 CST run wc_T_tr4_cfobt5_s4
+[wifirffi wc_T_tr4_cfobt5_s4      7s] mean over the 4 other receivers: 95.80%
+== 2026年 12月 09日 星期三 13:35:52 CST run wc_P_tr4_pk9sr3-20_osup_s4
+[wifirffi wc_P_tr4_pk9sr3-20_osup_s4     22s] mean over the 4 other receivers: 68.31%
+== 2026年 12月 09日 星期三 13:36:15 CST run wc_T_tr4_s4
+[wifirffi wc_T_tr4_s4      5s] mean over the 4 other receivers: 69.55%
+== 2026年 12月 09日 星期三 13:36:21 CST run wc_P_tr5_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfobt5_s4     25s] mean over the 4 other receivers: 88.88%
+== 2026年 12月 09日 星期三 13:36:47 CST run wc_P_tr5_pk9sr3-20_osup_cfob_s4
+[wifirffi wc_P_tr5_pk9sr3-20_osup_cfob_s4     24s] mean over the 4 other receivers: 87.99%
+== 2026年 12月 09日 星期三 13:37:12 CST run wc_T_tr5_cfob_s4
+[wifirffi wc_T_tr5_cfob_s4      8s] mean over the 4 other receivers: 94.81%
+== 2026年 12月 09日 星期三 13:37:22 CST run wc_T_tr5_cfobt5_s4
+[wifirffi wc_T_tr5_cfobt5_s4      5s] mean over the 4 other receivers: 94.16%
+== 2026年 12月 09日 星期三 13:37:28 CST run wc_P_tr5_pk9sr3-20_osup_s4
+[wifirffi wc_P_tr5_pk9sr3-20_osup_s4     29s] mean over the 4 other receivers: 74.45%
+== 2026年 12月 09日 星期三 13:37:57 CST run wc_T_tr5_s4
+[wifirffi wc_T_tr5_s4      5s] mean over the 4 other receivers: 68.40%
+== 2026年 12月 09日 星期三 13:38:03 CST block C: our models done
+== 2026年 12月 09日 星期三 13:38:03 CST run wcbl_fan_tr1_s0
+[wifirffi_bl wcbl_fan_tr1_s0      6s] mean over the 4 other receivers: 61.80%; validation NLL 0.0205
+== 2026年 12月 09日 星期三 13:38:10 CST run wcbl_wavemlp_tr1_s0
+[wifirffi_bl wcbl_wavemlp_tr1_s0     10s] mean over the 4 other receivers: 53.55%; validation NLL 0.0189
+== 2026年 12月 09日 星期三 13:38:21 CST run wcbl_asknet_tr1_s0
+[wifirffi_bl wcbl_asknet_tr1_s0      8s] mean over the 4 other receivers: 57.38%; validation NLL 0.0349
+== 2026年 12月 09日 星期三 13:38:30 CST run wcbl_ibrff_tr1_a0.01_s0
+[wifirffi_bl wcbl_ibrff_tr1_a0.01_s0      4s] mean over the 4 other receivers: 63.96%; validation NLL 0.0189
+== 2026年 12月 09日 星期三 13:38:35 CST run wcbl_fan_tr2_s0
+[wifirffi_bl wcbl_fan_tr2_s0      5s] mean over the 4 other receivers: 77.11%; validation NLL 0.0155
+== 2026年 12月 09日 星期三 13:38:41 CST run wcbl_wavemlp_tr2_s0
+[wifirffi_bl wcbl_wavemlp_tr2_s0      9s] mean over the 4 other receivers: 61.93%; validation NLL 0.0297
+== 2026年 12月 09日 星期三 13:38:51 CST run wcbl_asknet_tr2_s0
+[wifirffi_bl wcbl_asknet_tr2_s0      4s] mean over the 4 other receivers: 68.72%; validation NLL 0.1601
+== 2026年 12月 09日 星期三 13:38:56 CST run wcbl_ibrff_tr2_a0.01_s0
+[wifirffi_bl wcbl_ibrff_tr2_a0.01_s0      4s] mean over the 4 other receivers: 75.71%; validation NLL 0.0154
+== 2026年 12月 09日 星期三 13:39:01 CST run wcbl_fan_tr3_s0
+[wifirffi_bl wcbl_fan_tr3_s0      6s] mean over the 4 other receivers: 82.29%; validation NLL 0.0165
+== 2026年 12月 09日 星期三 13:39:08 CST run wcbl_wavemlp_tr3_s0
+[wifirffi_bl wcbl_wavemlp_tr3_s0     10s] mean over the 4 other receivers: 75.22%; validation NLL 0.0158
+== 2026年 12月 09日 星期三 13:39:19 CST run wcbl_asknet_tr3_s0
+[wifirffi_bl wcbl_asknet_tr3_s0      5s] mean over the 4 other receivers: 77.88%; validation NLL 0.0377
+== 2026年 12月 09日 星期三 13:39:25 CST run wcbl_ibrff_tr3_a0.01_s0
+[wifirffi_bl wcbl_ibrff_tr3_a0.01_s0      8s] mean over the 4 other receivers: 83.87%; validation NLL 0.0146
+== 2026年 12月 09日 星期三 13:39:34 CST run wcbl_fan_tr4_s0
+[wifirffi_bl wcbl_fan_tr4_s0      5s] mean over the 4 other receivers: 67.52%; validation NLL 0.0229
+== 2026年 12月 09日 星期三 13:39:40 CST run wcbl_wavemlp_tr4_s0
+[wifirffi_bl wcbl_wavemlp_tr4_s0      9s] mean over the 4 other receivers: 63.32%; validation NLL 0.0252
+== 2026年 12月 09日 星期三 13:39:50 CST run wcbl_asknet_tr4_s0
+[wifirffi_bl wcbl_asknet_tr4_s0      4s] mean over the 4 other receivers: 66.95%; validation NLL 0.0391
+== 2026年 12月 09日 星期三 13:39:56 CST run wcbl_ibrff_tr4_a0.01_s0
+[wifirffi_bl wcbl_ibrff_tr4_a0.01_s0      3s] mean over the 4 other receivers: 69.01%; validation NLL 0.0203
+== 2026年 12月 09日 星期三 13:39:59 CST run wcbl_fan_tr5_s0
+[wifirffi_bl wcbl_fan_tr5_s0      4s] mean over the 4 other receivers: 77.40%; validation NLL 0.0200
+== 2026年 12月 09日 星期三 13:40:05 CST run wcbl_wavemlp_tr5_s0
+[wifirffi_bl wcbl_wavemlp_tr5_s0      9s] mean over the 4 other receivers: 55.06%; validation NLL 0.0185
+== 2026年 12月 09日 星期三 13:40:14 CST run wcbl_asknet_tr5_s0
+[wifirffi_bl wcbl_asknet_tr5_s0      5s] mean over the 4 other receivers: 71.76%; validation NLL 0.0184
+== 2026年 12月 09日 星期三 13:40:20 CST run wcbl_ibrff_tr5_a0.01_s0
+[wifirffi_bl wcbl_ibrff_tr5_a0.01_s0      3s] mean over the 4 other receivers: 74.49%; validation NLL 0.0188
+== 2026年 12月 09日 星期三 13:40:25 CST run wcbl_fan_tr1_s1
+[wifirffi_bl wcbl_fan_tr1_s1      8s] mean over the 4 other receivers: 70.10%; validation NLL 0.0148
+== 2026年 12月 09日 星期三 13:40:33 CST run wcbl_wavemlp_tr1_s1
+[wifirffi_bl wcbl_wavemlp_tr1_s1      9s] mean over the 4 other receivers: 50.53%; validation NLL 0.0146
+== 2026年 12月 09日 星期三 13:40:44 CST run wcbl_asknet_tr1_s1
+[wifirffi_bl wcbl_asknet_tr1_s1      5s] mean over the 4 other receivers: 59.97%; validation NLL 0.0356
+== 2026年 12月 09日 星期三 13:40:50 CST run wcbl_ibrff_tr1_a0.01_s1
+[wifirffi_bl wcbl_ibrff_tr1_a0.01_s1      3s] mean over the 4 other receivers: 69.63%; validation NLL 0.0105
+== 2026年 12月 09日 星期三 13:40:53 CST run wcbl_fan_tr2_s1
+[wifirffi_bl wcbl_fan_tr2_s1      5s] mean over the 4 other receivers: 74.12%; validation NLL 0.0106
+== 2026年 12月 09日 星期三 13:40:59 CST run wcbl_wavemlp_tr2_s1
+[wifirffi_bl wcbl_wavemlp_tr2_s1      7s] mean over the 4 other receivers: 61.99%; validation NLL 0.0213
+== 2026年 12月 09日 星期三 13:41:07 CST run wcbl_asknet_tr2_s1
+[wifirffi_bl wcbl_asknet_tr2_s1     14s] mean over the 4 other receivers: 71.00%; validation NLL 0.0194
+== 2026年 12月 09日 星期三 13:41:22 CST run wcbl_ibrff_tr2_a0.01_s1
+[wifirffi_bl wcbl_ibrff_tr2_a0.01_s1      3s] mean over the 4 other receivers: 74.64%; validation NLL 0.0141
+== 2026年 12月 09日 星期三 13:41:26 CST run wcbl_fan_tr3_s1
+[wifirffi_bl wcbl_fan_tr3_s1      6s] mean over the 4 other receivers: 81.49%; validation NLL 0.0395
+== 2026年 12月 09日 星期三 13:41:32 CST run wcbl_wavemlp_tr3_s1
+[wifirffi_bl wcbl_wavemlp_tr3_s1      8s] mean over the 4 other receivers: 74.86%; validation NLL 0.0342
+== 2026年 12月 09日 星期三 13:41:42 CST run wcbl_asknet_tr3_s1
+[wifirffi_bl wcbl_asknet_tr3_s1      6s] mean over the 4 other receivers: 80.21%; validation NLL 0.0311
+== 2026年 12月 09日 星期三 13:41:49 CST run wcbl_ibrff_tr3_a0.01_s1
+[wifirffi_bl wcbl_ibrff_tr3_a0.01_s1      3s] mean over the 4 other receivers: 80.33%; validation NLL 0.0337
+== 2026年 12月 09日 星期三 13:41:53 CST run wcbl_fan_tr4_s1
+[wifirffi_bl wcbl_fan_tr4_s1      6s] mean over the 4 other receivers: 66.68%; validation NLL 0.0340
+== 2026年 12月 09日 星期三 13:42:00 CST run wcbl_wavemlp_tr4_s1
+[wifirffi_bl wcbl_wavemlp_tr4_s1      7s] mean over the 4 other receivers: 67.43%; validation NLL 0.0322
+== 2026年 12月 09日 星期三 13:42:08 CST run wcbl_asknet_tr4_s1
+[wifirffi_bl wcbl_asknet_tr4_s1     13s] mean over the 4 other receivers: 66.53%; validation NLL 0.0338
+== 2026年 12月 09日 星期三 13:42:23 CST run wcbl_ibrff_tr4_a0.01_s1
+[wifirffi_bl wcbl_ibrff_tr4_a0.01_s1      4s] mean over the 4 other receivers: 65.80%; validation NLL 0.0277
+== 2026年 12月 09日 星期三 13:42:28 CST run wcbl_fan_tr5_s1
+[wifirffi_bl wcbl_fan_tr5_s1      4s] mean over the 4 other receivers: 76.26%; validation NLL 0.0288
+== 2026年 12月 09日 星期三 13:42:33 CST run wcbl_wavemlp_tr5_s1
+[wifirffi_bl wcbl_wavemlp_tr5_s1     12s] mean over the 4 other receivers: 61.97%; validation NLL 0.0195
+== 2026年 12月 09日 星期三 13:42:46 CST run wcbl_asknet_tr5_s1
+[wifirffi_bl wcbl_asknet_tr5_s1      3s] mean over the 4 other receivers: 69.06%; validation NLL 0.0375
+== 2026年 12月 09日 星期三 13:42:51 CST run wcbl_ibrff_tr5_a0.01_s1
+[wifirffi_bl wcbl_ibrff_tr5_a0.01_s1      3s] mean over the 4 other receivers: 77.04%; validation NLL 0.0261
+== 2026年 12月 09日 星期三 13:42:54 CST run wcbl_fan_tr1_s2
+[wifirffi_bl wcbl_fan_tr1_s2      6s] mean over the 4 other receivers: 66.96%; validation NLL 0.0041
+== 2026年 12月 09日 星期三 13:43:02 CST run wcbl_wavemlp_tr1_s2
+[wifirffi_bl wcbl_wavemlp_tr1_s2      8s] mean over the 4 other receivers: 59.98%; validation NLL 0.0136
+== 2026年 12月 09日 星期三 13:43:10 CST run wcbl_asknet_tr1_s2
+[wifirffi_bl wcbl_asknet_tr1_s2      6s] mean over the 4 other receivers: 58.31%; validation NLL 0.0152
+== 2026年 12月 09日 星期三 13:43:18 CST run wcbl_ibrff_tr1_a0.01_s2
+[wifirffi_bl wcbl_ibrff_tr1_a0.01_s2      3s] mean over the 4 other receivers: 65.51%; validation NLL 0.0042
+== 2026年 12月 09日 星期三 13:43:22 CST run wcbl_fan_tr2_s2
+[wifirffi_bl wcbl_fan_tr2_s2      5s] mean over the 4 other receivers: 75.28%; validation NLL 0.0172
+== 2026年 12月 09日 星期三 13:43:28 CST run wcbl_wavemlp_tr2_s2
+[wifirffi_bl wcbl_wavemlp_tr2_s2      7s] mean over the 4 other receivers: 65.17%; validation NLL 0.0366
+== 2026年 12月 09日 星期三 13:43:36 CST run wcbl_asknet_tr2_s2
+[wifirffi_bl wcbl_asknet_tr2_s2      4s] mean over the 4 other receivers: 72.80%; validation NLL 0.1657
+== 2026年 12月 09日 星期三 13:43:41 CST run wcbl_ibrff_tr2_a0.01_s2
+[wifirffi_bl wcbl_ibrff_tr2_a0.01_s2      4s] mean over the 4 other receivers: 74.33%; validation NLL 0.0180
+== 2026年 12月 09日 星期三 13:43:46 CST run wcbl_fan_tr3_s2
+[wifirffi_bl wcbl_fan_tr3_s2      7s] mean over the 4 other receivers: 82.80%; validation NLL 0.0272
+== 2026年 12月 09日 星期三 13:43:54 CST run wcbl_wavemlp_tr3_s2
+[wifirffi_bl wcbl_wavemlp_tr3_s2      9s] mean over the 4 other receivers: 77.66%; validation NLL 0.0388
+== 2026年 12月 09日 星期三 13:44:03 CST run wcbl_asknet_tr3_s2
+[wifirffi_bl wcbl_asknet_tr3_s2      9s] mean over the 4 other receivers: 79.64%; validation NLL 0.0440
+== 2026年 12月 09日 星期三 13:44:13 CST run wcbl_ibrff_tr3_a0.01_s2
+[wifirffi_bl wcbl_ibrff_tr3_a0.01_s2      4s] mean over the 4 other receivers: 81.30%; validation NLL 0.0261
+== 2026年 12月 09日 星期三 13:44:18 CST run wcbl_fan_tr4_s2
+[wifirffi_bl wcbl_fan_tr4_s2      6s] mean over the 4 other receivers: 67.60%; validation NLL 0.0241
+== 2026年 12月 09日 星期三 13:44:25 CST run wcbl_wavemlp_tr4_s2
+[wifirffi_bl wcbl_wavemlp_tr4_s2     12s] mean over the 4 other receivers: 63.29%; validation NLL 0.0275
+== 2026年 12月 09日 星期三 13:44:38 CST run wcbl_asknet_tr4_s2
+[wifirffi_bl wcbl_asknet_tr4_s2      5s] mean over the 4 other receivers: 65.74%; validation NLL 0.0447
+== 2026年 12月 09日 星期三 13:44:45 CST run wcbl_ibrff_tr4_a0.01_s2
+[wifirffi_bl wcbl_ibrff_tr4_a0.01_s2      4s] mean over the 4 other receivers: 67.44%; validation NLL 0.0227
+== 2026年 12月 09日 星期三 13:44:50 CST run wcbl_fan_tr5_s2
+[wifirffi_bl wcbl_fan_tr5_s2      5s] mean over the 4 other receivers: 74.89%; validation NLL 0.0277
+== 2026年 12月 09日 星期三 13:44:57 CST run wcbl_wavemlp_tr5_s2
+[wifirffi_bl wcbl_wavemlp_tr5_s2      8s] mean over the 4 other receivers: 63.51%; validation NLL 0.0461
+== 2026年 12月 09日 星期三 13:45:06 CST run wcbl_asknet_tr5_s2
+[wifirffi_bl wcbl_asknet_tr5_s2      6s] mean over the 4 other receivers: 69.85%; validation NLL 0.0305
+== 2026年 12月 09日 星期三 13:45:13 CST run wcbl_ibrff_tr5_a0.01_s2
+[wifirffi_bl wcbl_ibrff_tr5_a0.01_s2      4s] mean over the 4 other receivers: 74.33%; validation NLL 0.0243
+== 2026年 12月 09日 星期三 13:45:17 CST run wcbl_fan_tr1_s3
+[wifirffi_bl wcbl_fan_tr1_s3      6s] mean over the 4 other receivers: 64.91%; validation NLL 0.0386
+== 2026年 12月 09日 星期三 13:45:25 CST run wcbl_wavemlp_tr1_s3
+[wifirffi_bl wcbl_wavemlp_tr1_s3     14s] mean over the 4 other receivers: 55.41%; validation NLL 0.0372
+== 2026年 12月 09日 星期三 13:45:40 CST run wcbl_asknet_tr1_s3
+[wifirffi_bl wcbl_asknet_tr1_s3      6s] mean over the 4 other receivers: 61.99%; validation NLL 0.0616
+== 2026年 12月 09日 星期三 13:45:47 CST run wcbl_ibrff_tr1_a0.01_s3
+[wifirffi_bl wcbl_ibrff_tr1_a0.01_s3      3s] mean over the 4 other receivers: 70.79%; validation NLL 0.0362
+== 2026年 12月 09日 星期三 13:45:51 CST run wcbl_fan_tr2_s3
+[wifirffi_bl wcbl_fan_tr2_s3      4s] mean over the 4 other receivers: 79.70%; validation NLL 0.0254
+== 2026年 12月 09日 星期三 13:45:56 CST run wcbl_wavemlp_tr2_s3
+[wifirffi_bl wcbl_wavemlp_tr2_s3      8s] mean over the 4 other receivers: 63.27%; validation NLL 0.0307
+== 2026年 12月 09日 星期三 13:46:05 CST run wcbl_asknet_tr2_s3
+[wifirffi_bl wcbl_asknet_tr2_s3      9s] mean over the 4 other receivers: 72.64%; validation NLL 0.0293
+== 2026年 12月 09日 星期三 13:46:16 CST run wcbl_ibrff_tr2_a0.01_s3
+[wifirffi_bl wcbl_ibrff_tr2_a0.01_s3      3s] mean over the 4 other receivers: 79.60%; validation NLL 0.0225
+== 2026年 12月 09日 星期三 13:46:20 CST run wcbl_fan_tr3_s3
+[wifirffi_bl wcbl_fan_tr3_s3      6s] mean over the 4 other receivers: 80.56%; validation NLL 0.0287
+== 2026年 12月 09日 星期三 13:46:27 CST run wcbl_wavemlp_tr3_s3
+[wifirffi_bl wcbl_wavemlp_tr3_s3     26s] mean over the 4 other receivers: 76.73%; validation NLL 0.0207
+== 2026年 12月 09日 星期三 13:46:54 CST run wcbl_asknet_tr3_s3
+[wifirffi_bl wcbl_asknet_tr3_s3      4s] mean over the 4 other receivers: 75.62%; validation NLL 0.0561
+== 2026年 12月 09日 星期三 13:46:59 CST run wcbl_ibrff_tr3_a0.01_s3
+[wifirffi_bl wcbl_ibrff_tr3_a0.01_s3      3s] mean over the 4 other receivers: 80.53%; validation NLL 0.0264
+== 2026年 12月 09日 星期三 13:47:03 CST run wcbl_fan_tr4_s3
+[wifirffi_bl wcbl_fan_tr4_s3     10s] mean over the 4 other receivers: 67.56%; validation NLL 0.0311
+== 2026年 12月 09日 星期三 13:47:14 CST run wcbl_wavemlp_tr4_s3
+[wifirffi_bl wcbl_wavemlp_tr4_s3     13s] mean over the 4 other receivers: 65.11%; validation NLL 0.0279
+== 2026年 12月 09日 星期三 13:47:27 CST run wcbl_asknet_tr4_s3
+[wifirffi_bl wcbl_asknet_tr4_s3     13s] mean over the 4 other receivers: 64.16%; validation NLL 0.0349
+== 2026年 12月 09日 星期三 13:47:41 CST run wcbl_ibrff_tr4_a0.01_s3
+[wifirffi_bl wcbl_ibrff_tr4_a0.01_s3      4s] mean over the 4 other receivers: 66.84%; validation NLL 0.0279
+== 2026年 12月 09日 星期三 13:47:46 CST run wcbl_fan_tr5_s3
+[wifirffi_bl wcbl_fan_tr5_s3      6s] mean over the 4 other receivers: 74.99%; validation NLL 0.0258
+== 2026年 12月 09日 星期三 13:47:53 CST run wcbl_wavemlp_tr5_s3
+[wifirffi_bl wcbl_wavemlp_tr5_s3     10s] mean over the 4 other receivers: 72.88%; validation NLL 0.0249
+== 2026年 12月 09日 星期三 13:48:04 CST run wcbl_asknet_tr5_s3
+[wifirffi_bl wcbl_asknet_tr5_s3      5s] mean over the 4 other receivers: 71.10%; validation NLL 0.0301
+== 2026年 12月 09日 星期三 13:48:10 CST run wcbl_ibrff_tr5_a0.01_s3
+[wifirffi_bl wcbl_ibrff_tr5_a0.01_s3      4s] mean over the 4 other receivers: 76.52%; validation NLL 0.0246
+== 2026年 12月 09日 星期三 13:48:15 CST run wcbl_fan_tr1_s4
+[wifirffi_bl wcbl_fan_tr1_s4      6s] mean over the 4 other receivers: 68.20%; validation NLL 0.0121
+== 2026年 12月 09日 星期三 13:48:22 CST run wcbl_wavemlp_tr1_s4
+[wifirffi_bl wcbl_wavemlp_tr1_s4      6s] mean over the 4 other receivers: 52.62%; validation NLL 0.0157
+== 2026年 12月 09日 星期三 13:48:29 CST run wcbl_asknet_tr1_s4
+[wifirffi_bl wcbl_asknet_tr1_s4      7s] mean over the 4 other receivers: 58.93%; validation NLL 0.0111
+== 2026年 12月 09日 星期三 13:48:37 CST run wcbl_ibrff_tr1_a0.01_s4
+[wifirffi_bl wcbl_ibrff_tr1_a0.01_s4      5s] mean over the 4 other receivers: 68.56%; validation NLL 0.0088
+== 2026年 12月 09日 星期三 13:48:43 CST run wcbl_fan_tr2_s4
+[wifirffi_bl wcbl_fan_tr2_s4      4s] mean over the 4 other receivers: 79.99%; validation NLL 0.0215
+== 2026年 12月 09日 星期三 13:48:48 CST run wcbl_wavemlp_tr2_s4
+[wifirffi_bl wcbl_wavemlp_tr2_s4     10s] mean over the 4 other receivers: 62.80%; validation NLL 0.0312
+== 2026年 12月 09日 星期三 13:49:00 CST run wcbl_asknet_tr2_s4
+[wifirffi_bl wcbl_asknet_tr2_s4     12s] mean over the 4 other receivers: 73.24%; validation NLL 0.0464
+== 2026年 12月 09日 星期三 13:49:12 CST run wcbl_ibrff_tr2_a0.01_s4
+[wifirffi_bl wcbl_ibrff_tr2_a0.01_s4      3s] mean over the 4 other receivers: 78.54%; validation NLL 0.0201
+== 2026年 12月 09日 星期三 13:49:16 CST run wcbl_fan_tr3_s4
+[wifirffi_bl wcbl_fan_tr3_s4      7s] mean over the 4 other receivers: 81.32%; validation NLL 0.0300
+== 2026年 12月 09日 星期三 13:49:24 CST run wcbl_wavemlp_tr3_s4
+[wifirffi_bl wcbl_wavemlp_tr3_s4      9s] mean over the 4 other receivers: 72.45%; validation NLL 0.0253
+== 2026年 12月 09日 星期三 13:49:34 CST run wcbl_asknet_tr3_s4
+[wifirffi_bl wcbl_asknet_tr3_s4      5s] mean over the 4 other receivers: 76.82%; validation NLL 0.0343
+== 2026年 12月 09日 星期三 13:49:40 CST run wcbl_ibrff_tr3_a0.01_s4
+[wifirffi_bl wcbl_ibrff_tr3_a0.01_s4      5s] mean over the 4 other receivers: 79.57%; validation NLL 0.0281
+== 2026年 12月 09日 星期三 13:49:46 CST run wcbl_fan_tr4_s4
+[wifirffi_bl wcbl_fan_tr4_s4      6s] mean over the 4 other receivers: 70.80%; validation NLL 0.0511
+== 2026年 12月 09日 星期三 13:49:53 CST run wcbl_wavemlp_tr4_s4
+[wifirffi_bl wcbl_wavemlp_tr4_s4      8s] mean over the 4 other receivers: 62.17%; validation NLL 0.0429
+== 2026年 12月 09日 星期三 13:50:02 CST run wcbl_asknet_tr4_s4
+[wifirffi_bl wcbl_asknet_tr4_s4      4s] mean over the 4 other receivers: 64.46%; validation NLL 0.0623
+== 2026年 12月 09日 星期三 13:50:07 CST run wcbl_ibrff_tr4_a0.01_s4
+[wifirffi_bl wcbl_ibrff_tr4_a0.01_s4      5s] mean over the 4 other receivers: 75.95%; validation NLL 0.0392
+== 2026年 12月 09日 星期三 13:50:13 CST run wcbl_fan_tr5_s4
+[wifirffi_bl wcbl_fan_tr5_s4      4s] mean over the 4 other receivers: 77.44%; validation NLL 0.0261
+== 2026年 12月 09日 星期三 13:50:18 CST run wcbl_wavemlp_tr5_s4
+[wifirffi_bl wcbl_wavemlp_tr5_s4      7s] mean over the 4 other receivers: 59.10%; validation NLL 0.0263
+== 2026年 12月 09日 星期三 13:50:26 CST run wcbl_asknet_tr5_s4
+[wifirffi_bl wcbl_asknet_tr5_s4      4s] mean over the 4 other receivers: 66.56%; validation NLL 0.0317
+== 2026年 12月 09日 星期三 13:50:32 CST run wcbl_ibrff_tr5_a0.01_s4
+[wifirffi_bl wcbl_ibrff_tr5_a0.01_s4      4s] mean over the 4 other receivers: 77.95%; validation NLL 0.0229
+== 2026年 12月 09日 星期三 13:50:36 CST block C: baselines done
+== 2026年 12月 09日 星期三 13:50:36 CST run wo_P_tr1_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfobt5_s0     36s] mean over the 4 other receivers: 89.35%
+== 2026年 12月 09日 星期三 13:51:13 CST run wo_P_tr1_pk9sr3-20_osup_cfob_s0
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfob_s0     17s] mean over the 4 other receivers: 89.21%
+== 2026年 12月 09日 星期三 13:51:31 CST run wo_T_tr1_cfob_s0
+[wifirffi wo_T_tr1_cfob_s0     11s] mean over the 4 other receivers: 88.23%
+== 2026年 12月 09日 星期三 13:51:43 CST run wo_T_tr1_cfobt5_s0
+[wifirffi wo_T_tr1_cfobt5_s0      9s] mean over the 4 other receivers: 86.09%
+== 2026年 12月 09日 星期三 13:51:53 CST run wo_P_tr1_pk9sr3-20_osup_s0
+[wifirffi wo_P_tr1_pk9sr3-20_osup_s0     20s] mean over the 4 other receivers: 66.23%
+== 2026年 12月 09日 星期三 13:52:14 CST run wo_T_tr1_s0
+[wifirffi wo_T_tr1_s0      4s] mean over the 4 other receivers: 65.95%
+== 2026年 12月 09日 星期三 13:52:19 CST run wo_P_tr2_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfobt5_s0     60s] mean over the 4 other receivers: 91.47%
+== 2026年 12月 09日 星期三 13:53:20 CST run wo_P_tr2_pk9sr3-20_osup_cfob_s0
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfob_s0     73s] mean over the 4 other receivers: 90.70%
+== 2026年 12月 09日 星期三 13:54:34 CST run wo_T_tr2_cfob_s0
+[wifirffi wo_T_tr2_cfob_s0      6s] mean over the 4 other receivers: 89.16%
+== 2026年 12月 09日 星期三 13:54:41 CST run wo_T_tr2_cfobt5_s0
+[wifirffi wo_T_tr2_cfobt5_s0      5s] mean over the 4 other receivers: 89.79%
+== 2026年 12月 09日 星期三 13:54:47 CST run wo_P_tr2_pk9sr3-20_osup_s0
+[wifirffi wo_P_tr2_pk9sr3-20_osup_s0     29s] mean over the 4 other receivers: 67.69%
+== 2026年 12月 09日 星期三 13:55:17 CST run wo_T_tr2_s0
+[wifirffi wo_T_tr2_s0      5s] mean over the 4 other receivers: 63.24%
+== 2026年 12月 09日 星期三 13:55:23 CST run wo_P_tr3_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfobt5_s0     40s] mean over the 4 other receivers: 93.53%
+== 2026年 12月 09日 星期三 13:56:03 CST run wo_P_tr3_pk9sr3-20_osup_cfob_s0
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfob_s0     39s] mean over the 4 other receivers: 93.17%
+== 2026年 12月 09日 星期三 13:56:44 CST run wo_T_tr3_cfob_s0
+[wifirffi wo_T_tr3_cfob_s0      6s] mean over the 4 other receivers: 92.19%
+== 2026年 12月 09日 星期三 13:56:51 CST run wo_T_tr3_cfobt5_s0
+[wifirffi wo_T_tr3_cfobt5_s0      7s] mean over the 4 other receivers: 89.62%
+== 2026年 12月 09日 星期三 13:56:59 CST run wo_P_tr3_pk9sr3-20_osup_s0
+[wifirffi wo_P_tr3_pk9sr3-20_osup_s0     15s] mean over the 4 other receivers: 72.22%
+== 2026年 12月 09日 星期三 13:57:15 CST run wo_T_tr3_s0
+[wifirffi wo_T_tr3_s0      5s] mean over the 4 other receivers: 76.39%
+== 2026年 12月 09日 星期三 13:57:22 CST run wo_P_tr4_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfobt5_s0     36s] mean over the 4 other receivers: 92.89%
+== 2026年 12月 09日 星期三 13:57:59 CST run wo_P_tr4_pk9sr3-20_osup_cfob_s0
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfob_s0     30s] mean over the 4 other receivers: 91.85%
+== 2026年 12月 09日 星期三 13:58:31 CST run wo_T_tr4_cfob_s0
+[wifirffi wo_T_tr4_cfob_s0      6s] mean over the 4 other receivers: 96.33%
+== 2026年 12月 09日 星期三 13:58:37 CST run wo_T_tr4_cfobt5_s0
+[wifirffi wo_T_tr4_cfobt5_s0      6s] mean over the 4 other receivers: 93.69%
+== 2026年 12月 09日 星期三 13:58:45 CST run wo_P_tr4_pk9sr3-20_osup_s0
+[wifirffi wo_P_tr4_pk9sr3-20_osup_s0     16s] mean over the 4 other receivers: 84.87%
+== 2026年 12月 09日 星期三 13:59:02 CST run wo_T_tr4_s0
+[wifirffi wo_T_tr4_s0      7s] mean over the 4 other receivers: 88.33%
+== 2026年 12月 09日 星期三 13:59:10 CST run wo_P_tr5_pk9sr3-20_osup_cfobt5_s0
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfobt5_s0     42s] mean over the 4 other receivers: 87.76%
+== 2026年 12月 09日 星期三 13:59:54 CST run wo_P_tr5_pk9sr3-20_osup_cfob_s0
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfob_s0     52s] mean over the 4 other receivers: 90.67%
+== 2026年 12月 09日 星期三 14:00:47 CST run wo_T_tr5_cfob_s0
+[wifirffi wo_T_tr5_cfob_s0      7s] mean over the 4 other receivers: 83.94%
+== 2026年 12月 09日 星期三 14:00:55 CST run wo_T_tr5_cfobt5_s0
+[wifirffi wo_T_tr5_cfobt5_s0      7s] mean over the 4 other receivers: 84.48%
+== 2026年 12月 09日 星期三 14:01:03 CST run wo_P_tr5_pk9sr3-20_osup_s0
+[wifirffi wo_P_tr5_pk9sr3-20_osup_s0     30s] mean over the 4 other receivers: 62.70%
+== 2026年 12月 09日 星期三 14:01:34 CST run wo_T_tr5_s0
+[wifirffi wo_T_tr5_s0      5s] mean over the 4 other receivers: 57.62%
+== 2026年 12月 09日 星期三 14:01:40 CST run wo_P_tr1_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfobt5_s1     51s] mean over the 4 other receivers: 90.03%
+== 2026年 12月 09日 星期三 14:02:32 CST run wo_P_tr1_pk9sr3-20_osup_cfob_s1
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfob_s1     35s] mean over the 4 other receivers: 91.16%
+== 2026年 12月 09日 星期三 14:03:08 CST run wo_T_tr1_cfob_s1
+[wifirffi wo_T_tr1_cfob_s1      9s] mean over the 4 other receivers: 88.70%
+== 2026年 12月 09日 星期三 14:03:18 CST run wo_T_tr1_cfobt5_s1
+[wifirffi wo_T_tr1_cfobt5_s1     13s] mean over the 4 other receivers: 85.45%
+== 2026年 12月 09日 星期三 14:03:32 CST run wo_P_tr1_pk9sr3-20_osup_s1
+[wifirffi wo_P_tr1_pk9sr3-20_osup_s1     22s] mean over the 4 other receivers: 66.34%
+== 2026年 12月 09日 星期三 14:03:56 CST run wo_T_tr1_s1
+[wifirffi wo_T_tr1_s1      9s] mean over the 4 other receivers: 59.44%
+== 2026年 12月 09日 星期三 14:04:06 CST run wo_P_tr2_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfobt5_s1     42s] mean over the 4 other receivers: 90.15%
+== 2026年 12月 09日 星期三 14:04:48 CST run wo_P_tr2_pk9sr3-20_osup_cfob_s1
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfob_s1     52s] mean over the 4 other receivers: 90.75%
+== 2026年 12月 09日 星期三 14:05:41 CST run wo_T_tr2_cfob_s1
+[wifirffi wo_T_tr2_cfob_s1     10s] mean over the 4 other receivers: 89.65%
+== 2026年 12月 09日 星期三 14:05:52 CST run wo_T_tr2_cfobt5_s1
+[wifirffi wo_T_tr2_cfobt5_s1     11s] mean over the 4 other receivers: 87.54%
+== 2026年 12月 09日 星期三 14:06:04 CST run wo_P_tr2_pk9sr3-20_osup_s1
+[wifirffi wo_P_tr2_pk9sr3-20_osup_s1     62s] mean over the 4 other receivers: 64.00%
+== 2026年 12月 09日 星期三 14:07:07 CST run wo_T_tr2_s1
+[wifirffi wo_T_tr2_s1      7s] mean over the 4 other receivers: 64.70%
+== 2026年 12月 09日 星期三 14:07:15 CST run wo_P_tr3_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfobt5_s1     31s] mean over the 4 other receivers: 92.90%
+== 2026年 12月 09日 星期三 14:07:48 CST run wo_P_tr3_pk9sr3-20_osup_cfob_s1
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfob_s1     25s] mean over the 4 other receivers: 94.53%
+== 2026年 12月 09日 星期三 14:08:13 CST run wo_T_tr3_cfob_s1
+[wifirffi wo_T_tr3_cfob_s1      8s] mean over the 4 other receivers: 83.33%
+== 2026年 12月 09日 星期三 14:08:22 CST run wo_T_tr3_cfobt5_s1
+[wifirffi wo_T_tr3_cfobt5_s1      7s] mean over the 4 other receivers: 83.07%
+== 2026年 12月 09日 星期三 14:08:30 CST run wo_P_tr3_pk9sr3-20_osup_s1
+[wifirffi wo_P_tr3_pk9sr3-20_osup_s1     15s] mean over the 4 other receivers: 71.61%
+== 2026年 12月 09日 星期三 14:08:47 CST run wo_T_tr3_s1
+[wifirffi wo_T_tr3_s1      6s] mean over the 4 other receivers: 74.93%
+== 2026年 12月 09日 星期三 14:08:54 CST run wo_P_tr4_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfobt5_s1     33s] mean over the 4 other receivers: 93.64%
+== 2026年 12月 09日 星期三 14:09:28 CST run wo_P_tr4_pk9sr3-20_osup_cfob_s1
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfob_s1     43s] mean over the 4 other receivers: 92.43%
+== 2026年 12月 09日 星期三 14:10:12 CST run wo_T_tr4_cfob_s1
+[wifirffi wo_T_tr4_cfob_s1      7s] mean over the 4 other receivers: 95.07%
+== 2026年 12月 09日 星期三 14:10:19 CST run wo_T_tr4_cfobt5_s1
+[wifirffi wo_T_tr4_cfobt5_s1      9s] mean over the 4 other receivers: 91.54%
+== 2026年 12月 09日 星期三 14:10:29 CST run wo_P_tr4_pk9sr3-20_osup_s1
+[wifirffi wo_P_tr4_pk9sr3-20_osup_s1     54s] mean over the 4 other receivers: 85.33%
+== 2026年 12月 09日 星期三 14:11:25 CST run wo_T_tr4_s1
+[wifirffi wo_T_tr4_s1      5s] mean over the 4 other receivers: 84.56%
+== 2026年 12月 09日 星期三 14:11:30 CST run wo_P_tr5_pk9sr3-20_osup_cfobt5_s1
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfobt5_s1     50s] mean over the 4 other receivers: 89.29%
+== 2026年 12月 09日 星期三 14:12:22 CST run wo_P_tr5_pk9sr3-20_osup_cfob_s1
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfob_s1     45s] mean over the 4 other receivers: 89.13%
+== 2026年 12月 09日 星期三 14:13:08 CST run wo_T_tr5_cfob_s1
+[wifirffi wo_T_tr5_cfob_s1      9s] mean over the 4 other receivers: 88.20%
+== 2026年 12月 09日 星期三 14:13:18 CST run wo_T_tr5_cfobt5_s1
+[wifirffi wo_T_tr5_cfobt5_s1      7s] mean over the 4 other receivers: 85.43%
+== 2026年 12月 09日 星期三 14:13:26 CST run wo_P_tr5_pk9sr3-20_osup_s1
+[wifirffi wo_P_tr5_pk9sr3-20_osup_s1     21s] mean over the 4 other receivers: 54.09%
+== 2026年 12月 09日 星期三 14:13:47 CST run wo_T_tr5_s1
+[wifirffi wo_T_tr5_s1      4s] mean over the 4 other receivers: 60.92%
+== 2026年 12月 09日 星期三 14:13:53 CST run wo_P_tr1_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfobt5_s2     69s] mean over the 4 other receivers: 91.62%
+== 2026年 12月 09日 星期三 14:15:02 CST run wo_P_tr1_pk9sr3-20_osup_cfob_s2
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfob_s2     15s] mean over the 4 other receivers: 89.51%
+== 2026年 12月 09日 星期三 14:15:19 CST run wo_T_tr1_cfob_s2
+[wifirffi wo_T_tr1_cfob_s2     11s] mean over the 4 other receivers: 87.69%
+== 2026年 12月 09日 星期三 14:15:31 CST run wo_T_tr1_cfobt5_s2
+[wifirffi wo_T_tr1_cfobt5_s2      9s] mean over the 4 other receivers: 86.81%
+== 2026年 12月 09日 星期三 14:15:40 CST run wo_P_tr1_pk9sr3-20_osup_s2
+[wifirffi wo_P_tr1_pk9sr3-20_osup_s2     43s] mean over the 4 other receivers: 66.85%
+== 2026年 12月 09日 星期三 14:16:24 CST run wo_T_tr1_s2
+[wifirffi wo_T_tr1_s2      5s] mean over the 4 other receivers: 70.17%
+== 2026年 12月 09日 星期三 14:16:30 CST run wo_P_tr2_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfobt5_s2     53s] mean over the 4 other receivers: 88.41%
+== 2026年 12月 09日 星期三 14:17:25 CST run wo_P_tr2_pk9sr3-20_osup_cfob_s2
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfob_s2     40s] mean over the 4 other receivers: 89.57%
+== 2026年 12月 09日 星期三 14:18:05 CST run wo_T_tr2_cfob_s2
+[wifirffi wo_T_tr2_cfob_s2      7s] mean over the 4 other receivers: 90.66%
+== 2026年 12月 09日 星期三 14:18:13 CST run wo_T_tr2_cfobt5_s2
+[wifirffi wo_T_tr2_cfobt5_s2      8s] mean over the 4 other receivers: 91.89%
+== 2026年 12月 09日 星期三 14:18:23 CST run wo_P_tr2_pk9sr3-20_osup_s2
+[wifirffi wo_P_tr2_pk9sr3-20_osup_s2     25s] mean over the 4 other receivers: 66.58%
+== 2026年 12月 09日 星期三 14:18:49 CST run wo_T_tr2_s2
+[wifirffi wo_T_tr2_s2      5s] mean over the 4 other receivers: 63.57%
+== 2026年 12月 09日 星期三 14:18:55 CST run wo_P_tr3_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfobt5_s2     33s] mean over the 4 other receivers: 88.90%
+== 2026年 12月 09日 星期三 14:19:29 CST run wo_P_tr3_pk9sr3-20_osup_cfob_s2
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfob_s2     35s] mean over the 4 other receivers: 90.93%
+== 2026年 12月 09日 星期三 14:20:05 CST run wo_T_tr3_cfob_s2
+[wifirffi wo_T_tr3_cfob_s2      7s] mean over the 4 other receivers: 89.36%
+== 2026年 12月 09日 星期三 14:20:13 CST run wo_T_tr3_cfobt5_s2
+[wifirffi wo_T_tr3_cfobt5_s2      5s] mean over the 4 other receivers: 87.81%
+== 2026年 12月 09日 星期三 14:20:20 CST run wo_P_tr3_pk9sr3-20_osup_s2
+[wifirffi wo_P_tr3_pk9sr3-20_osup_s2     36s] mean over the 4 other receivers: 75.22%
+== 2026年 12月 09日 星期三 14:20:57 CST run wo_T_tr3_s2
+[wifirffi wo_T_tr3_s2      6s] mean over the 4 other receivers: 72.78%
+== 2026年 12月 09日 星期三 14:21:03 CST run wo_P_tr4_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfobt5_s2     29s] mean over the 4 other receivers: 92.10%
+== 2026年 12月 09日 星期三 14:21:33 CST run wo_P_tr4_pk9sr3-20_osup_cfob_s2
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfob_s2     32s] mean over the 4 other receivers: 92.75%
+== 2026年 12月 09日 星期三 14:22:07 CST run wo_T_tr4_cfob_s2
+[wifirffi wo_T_tr4_cfob_s2      8s] mean over the 4 other receivers: 95.88%
+== 2026年 12月 09日 星期三 14:22:15 CST run wo_T_tr4_cfobt5_s2
+[wifirffi wo_T_tr4_cfobt5_s2      7s] mean over the 4 other receivers: 96.62%
+== 2026年 12月 09日 星期三 14:22:24 CST run wo_P_tr4_pk9sr3-20_osup_s2
+[wifirffi wo_P_tr4_pk9sr3-20_osup_s2     15s] mean over the 4 other receivers: 82.67%
+== 2026年 12月 09日 星期三 14:22:39 CST run wo_T_tr4_s2
+[wifirffi wo_T_tr4_s2      7s] mean over the 4 other receivers: 85.01%
+== 2026年 12月 09日 星期三 14:22:47 CST run wo_P_tr5_pk9sr3-20_osup_cfobt5_s2
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfobt5_s2     64s] mean over the 4 other receivers: 90.11%
+== 2026年 12月 09日 星期三 14:23:52 CST run wo_P_tr5_pk9sr3-20_osup_cfob_s2
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfob_s2     82s] mean over the 4 other receivers: 89.50%
+== 2026年 12月 09日 星期三 14:25:15 CST run wo_T_tr5_cfob_s2
+[wifirffi wo_T_tr5_cfob_s2      5s] mean over the 4 other receivers: 88.81%
+== 2026年 12月 09日 星期三 14:25:21 CST run wo_T_tr5_cfobt5_s2
+[wifirffi wo_T_tr5_cfobt5_s2      5s] mean over the 4 other receivers: 86.88%
+== 2026年 12月 09日 星期三 14:25:27 CST run wo_P_tr5_pk9sr3-20_osup_s2
+[wifirffi wo_P_tr5_pk9sr3-20_osup_s2     26s] mean over the 4 other receivers: 60.90%
+== 2026年 12月 09日 星期三 14:25:54 CST run wo_T_tr5_s2
+[wifirffi wo_T_tr5_s2      4s] mean over the 4 other receivers: 68.47%
+== 2026年 12月 09日 星期三 14:25:59 CST run wo_P_tr1_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfobt5_s3     21s] mean over the 4 other receivers: 90.80%
+== 2026年 12月 09日 星期三 14:26:21 CST run wo_P_tr1_pk9sr3-20_osup_cfob_s3
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfob_s3     28s] mean over the 4 other receivers: 89.99%
+== 2026年 12月 09日 星期三 14:26:50 CST run wo_T_tr1_cfob_s3
+[wifirffi wo_T_tr1_cfob_s3      8s] mean over the 4 other receivers: 90.13%
+== 2026年 12月 09日 星期三 14:26:59 CST run wo_T_tr1_cfobt5_s3
+[wifirffi wo_T_tr1_cfobt5_s3      7s] mean over the 4 other receivers: 88.14%
+== 2026年 12月 09日 星期三 14:27:07 CST run wo_P_tr1_pk9sr3-20_osup_s3
+[wifirffi wo_P_tr1_pk9sr3-20_osup_s3     51s] mean over the 4 other receivers: 62.36%
+== 2026年 12月 09日 星期三 14:27:59 CST run wo_T_tr1_s3
+[wifirffi wo_T_tr1_s3     11s] mean over the 4 other receivers: 62.40%
+== 2026年 12月 09日 星期三 14:28:12 CST run wo_P_tr2_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfobt5_s3     36s] mean over the 4 other receivers: 90.80%
+== 2026年 12月 09日 星期三 14:28:49 CST run wo_P_tr2_pk9sr3-20_osup_cfob_s3
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfob_s3     30s] mean over the 4 other receivers: 91.53%
+== 2026年 12月 09日 星期三 14:29:20 CST run wo_T_tr2_cfob_s3
+[wifirffi wo_T_tr2_cfob_s3      7s] mean over the 4 other receivers: 90.54%
+== 2026年 12月 09日 星期三 14:29:27 CST run wo_T_tr2_cfobt5_s3
+[wifirffi wo_T_tr2_cfobt5_s3      8s] mean over the 4 other receivers: 91.14%
+== 2026年 12月 09日 星期三 14:29:36 CST run wo_P_tr2_pk9sr3-20_osup_s3
+[wifirffi wo_P_tr2_pk9sr3-20_osup_s3     22s] mean over the 4 other receivers: 64.21%
+== 2026年 12月 09日 星期三 14:29:59 CST run wo_T_tr2_s3
+[wifirffi wo_T_tr2_s3      8s] mean over the 4 other receivers: 58.93%
+== 2026年 12月 09日 星期三 14:30:08 CST run wo_P_tr3_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfobt5_s3     39s] mean over the 4 other receivers: 93.24%
+== 2026年 12月 09日 星期三 14:30:48 CST run wo_P_tr3_pk9sr3-20_osup_cfob_s3
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfob_s3     34s] mean over the 4 other receivers: 94.36%
+== 2026年 12月 09日 星期三 14:31:23 CST run wo_T_tr3_cfob_s3
+[wifirffi wo_T_tr3_cfob_s3      6s] mean over the 4 other receivers: 85.49%
+== 2026年 12月 09日 星期三 14:31:30 CST run wo_T_tr3_cfobt5_s3
+[wifirffi wo_T_tr3_cfobt5_s3      7s] mean over the 4 other receivers: 86.12%
+== 2026年 12月 09日 星期三 14:31:37 CST run wo_P_tr3_pk9sr3-20_osup_s3
+[wifirffi wo_P_tr3_pk9sr3-20_osup_s3     23s] mean over the 4 other receivers: 70.13%
+== 2026年 12月 09日 星期三 14:32:01 CST run wo_T_tr3_s3
+[wifirffi wo_T_tr3_s3      4s] mean over the 4 other receivers: 76.85%
+== 2026年 12月 09日 星期三 14:32:06 CST run wo_P_tr4_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfobt5_s3     34s] mean over the 4 other receivers: 92.04%
+== 2026年 12月 09日 星期三 14:32:41 CST run wo_P_tr4_pk9sr3-20_osup_cfob_s3
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfob_s3     28s] mean over the 4 other receivers: 92.30%
+== 2026年 12月 09日 星期三 14:33:10 CST run wo_T_tr4_cfob_s3
+[wifirffi wo_T_tr4_cfob_s3      8s] mean over the 4 other receivers: 96.83%
+== 2026年 12月 09日 星期三 14:33:19 CST run wo_T_tr4_cfobt5_s3
+[wifirffi wo_T_tr4_cfobt5_s3      7s] mean over the 4 other receivers: 94.70%
+== 2026年 12月 09日 星期三 14:33:26 CST run wo_P_tr4_pk9sr3-20_osup_s3
+[wifirffi wo_P_tr4_pk9sr3-20_osup_s3     24s] mean over the 4 other receivers: 83.89%
+== 2026年 12月 09日 星期三 14:33:52 CST run wo_T_tr4_s3
+[wifirffi wo_T_tr4_s3      4s] mean over the 4 other receivers: 82.37%
+== 2026年 12月 09日 星期三 14:33:56 CST run wo_P_tr5_pk9sr3-20_osup_cfobt5_s3
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfobt5_s3     53s] mean over the 4 other receivers: 87.31%
+== 2026年 12月 09日 星期三 14:34:51 CST run wo_P_tr5_pk9sr3-20_osup_cfob_s3
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfob_s3     84s] mean over the 4 other receivers: 88.02%
+== 2026年 12月 09日 星期三 14:36:16 CST run wo_T_tr5_cfob_s3
+[wifirffi wo_T_tr5_cfob_s3      6s] mean over the 4 other receivers: 90.84%
+== 2026年 12月 09日 星期三 14:36:22 CST run wo_T_tr5_cfobt5_s3
+[wifirffi wo_T_tr5_cfobt5_s3      6s] mean over the 4 other receivers: 88.31%
+== 2026年 12月 09日 星期三 14:36:29 CST run wo_P_tr5_pk9sr3-20_osup_s3
+[wifirffi wo_P_tr5_pk9sr3-20_osup_s3     24s] mean over the 4 other receivers: 54.94%
+== 2026年 12月 09日 星期三 14:36:54 CST run wo_T_tr5_s3
+[wifirffi wo_T_tr5_s3      4s] mean over the 4 other receivers: 57.70%
+== 2026年 12月 09日 星期三 14:36:59 CST run wo_P_tr1_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfobt5_s4     37s] mean over the 4 other receivers: 89.50%
+== 2026年 12月 09日 星期三 14:37:36 CST run wo_P_tr1_pk9sr3-20_osup_cfob_s4
+[wifirffi wo_P_tr1_pk9sr3-20_osup_cfob_s4     43s] mean over the 4 other receivers: 87.12%
+== 2026年 12月 09日 星期三 14:38:20 CST run wo_T_tr1_cfob_s4
+[wifirffi wo_T_tr1_cfob_s4     11s] mean over the 4 other receivers: 88.82%
+== 2026年 12月 09日 星期三 14:38:32 CST run wo_T_tr1_cfobt5_s4
+[wifirffi wo_T_tr1_cfobt5_s4      9s] mean over the 4 other receivers: 84.60%
+== 2026年 12月 09日 星期三 14:38:42 CST run wo_P_tr1_pk9sr3-20_osup_s4
+[wifirffi wo_P_tr1_pk9sr3-20_osup_s4     38s] mean over the 4 other receivers: 68.28%
+== 2026年 12月 09日 星期三 14:39:21 CST run wo_T_tr1_s4
+[wifirffi wo_T_tr1_s4      5s] mean over the 4 other receivers: 72.27%
+== 2026年 12月 09日 星期三 14:39:26 CST run wo_P_tr2_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfobt5_s4     36s] mean over the 4 other receivers: 90.33%
+== 2026年 12月 09日 星期三 14:40:03 CST run wo_P_tr2_pk9sr3-20_osup_cfob_s4
+[wifirffi wo_P_tr2_pk9sr3-20_osup_cfob_s4     51s] mean over the 4 other receivers: 90.37%
+== 2026年 12月 09日 星期三 14:40:55 CST run wo_T_tr2_cfob_s4
+[wifirffi wo_T_tr2_cfob_s4      7s] mean over the 4 other receivers: 89.61%
+== 2026年 12月 09日 星期三 14:41:03 CST run wo_T_tr2_cfobt5_s4
+[wifirffi wo_T_tr2_cfobt5_s4      6s] mean over the 4 other receivers: 87.78%
+== 2026年 12月 09日 星期三 14:41:10 CST run wo_P_tr2_pk9sr3-20_osup_s4
+[wifirffi wo_P_tr2_pk9sr3-20_osup_s4     27s] mean over the 4 other receivers: 68.96%
+== 2026年 12月 09日 星期三 14:41:38 CST run wo_T_tr2_s4
+[wifirffi wo_T_tr2_s4      5s] mean over the 4 other receivers: 65.74%
+== 2026年 12月 09日 星期三 14:41:43 CST run wo_P_tr3_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfobt5_s4     38s] mean over the 4 other receivers: 85.66%
+== 2026年 12月 09日 星期三 14:42:22 CST run wo_P_tr3_pk9sr3-20_osup_cfob_s4
+[wifirffi wo_P_tr3_pk9sr3-20_osup_cfob_s4     32s] mean over the 4 other receivers: 92.27%
+== 2026年 12月 09日 星期三 14:42:55 CST run wo_T_tr3_cfob_s4
+[wifirffi wo_T_tr3_cfob_s4      7s] mean over the 4 other receivers: 81.69%
+== 2026年 12月 09日 星期三 14:43:03 CST run wo_T_tr3_cfobt5_s4
+[wifirffi wo_T_tr3_cfobt5_s4      7s] mean over the 4 other receivers: 84.33%
+== 2026年 12月 09日 星期三 14:43:11 CST run wo_P_tr3_pk9sr3-20_osup_s4
+[wifirffi wo_P_tr3_pk9sr3-20_osup_s4     16s] mean over the 4 other receivers: 75.52%
+== 2026年 12月 09日 星期三 14:43:28 CST run wo_T_tr3_s4
+[wifirffi wo_T_tr3_s4      6s] mean over the 4 other receivers: 79.96%
+== 2026年 12月 09日 星期三 14:43:35 CST run wo_P_tr4_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfobt5_s4     32s] mean over the 4 other receivers: 93.45%
+== 2026年 12月 09日 星期三 14:44:08 CST run wo_P_tr4_pk9sr3-20_osup_cfob_s4
+[wifirffi wo_P_tr4_pk9sr3-20_osup_cfob_s4     40s] mean over the 4 other receivers: 95.07%
+== 2026年 12月 09日 星期三 14:44:50 CST run wo_T_tr4_cfob_s4
+[wifirffi wo_T_tr4_cfob_s4      6s] mean over the 4 other receivers: 94.90%
+== 2026年 12月 09日 星期三 14:44:57 CST run wo_T_tr4_cfobt5_s4
+[wifirffi wo_T_tr4_cfobt5_s4      6s] mean over the 4 other receivers: 93.40%
+== 2026年 12月 09日 星期三 14:45:03 CST run wo_P_tr4_pk9sr3-20_osup_s4
+[wifirffi wo_P_tr4_pk9sr3-20_osup_s4     19s] mean over the 4 other receivers: 82.72%
+== 2026年 12月 09日 星期三 14:45:23 CST run wo_T_tr4_s4
+[wifirffi wo_T_tr4_s4      5s] mean over the 4 other receivers: 86.76%
+== 2026年 12月 09日 星期三 14:45:29 CST run wo_P_tr5_pk9sr3-20_osup_cfobt5_s4
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfobt5_s4     36s] mean over the 4 other receivers: 89.12%
+== 2026年 12月 09日 星期三 14:46:06 CST run wo_P_tr5_pk9sr3-20_osup_cfob_s4
+[wifirffi wo_P_tr5_pk9sr3-20_osup_cfob_s4     35s] mean over the 4 other receivers: 88.81%
+== 2026年 12月 09日 星期三 14:46:43 CST run wo_T_tr5_cfob_s4
+[wifirffi wo_T_tr5_cfob_s4      6s] mean over the 4 other receivers: 86.85%
+== 2026年 12月 09日 星期三 14:46:50 CST run wo_T_tr5_cfobt5_s4
+[wifirffi wo_T_tr5_cfobt5_s4      6s] mean over the 4 other receivers: 85.17%
+== 2026年 12月 09日 星期三 14:46:57 CST run wo_P_tr5_pk9sr3-20_osup_s4
+[wifirffi wo_P_tr5_pk9sr3-20_osup_s4     18s] mean over the 4 other receivers: 55.46%
+== 2026年 12月 09日 星期三 14:47:16 CST run wo_T_tr5_s4
+[wifirffi wo_T_tr5_s4      4s] mean over the 4 other receivers: 66.60%
+== 2026年 12月 09日 星期三 14:47:21 CST block O: our models done
+== 2026年 12月 09日 星期三 14:47:21 CST run wobl_fan_tr1_s0
+[wifirffi_bl wobl_fan_tr1_s0      5s] mean over the 4 other receivers: 55.77%; validation NLL 0.0127
+== 2026年 12月 09日 星期三 14:47:27 CST run wobl_wavemlp_tr1_s0
+[wifirffi_bl wobl_wavemlp_tr1_s0     12s] mean over the 4 other receivers: 53.89%; validation NLL 0.0162
+== 2026年 12月 09日 星期三 14:47:40 CST run wobl_asknet_tr1_s0
+[wifirffi_bl wobl_asknet_tr1_s0      6s] mean over the 4 other receivers: 54.52%; validation NLL 0.0282
+== 2026年 12月 09日 星期三 14:47:48 CST run wobl_ibrff_tr1_a0.01_s0
+[wifirffi_bl wobl_ibrff_tr1_a0.01_s0      4s] mean over the 4 other receivers: 54.42%; validation NLL 0.0103
+== 2026年 12月 09日 星期三 14:47:52 CST run wobl_fan_tr2_s0
+[wifirffi_bl wobl_fan_tr2_s0      7s] mean over the 4 other receivers: 54.32%; validation NLL 0.0042
+== 2026年 12月 09日 星期三 14:48:00 CST run wobl_wavemlp_tr2_s0
+[wifirffi_bl wobl_wavemlp_tr2_s0     11s] mean over the 4 other receivers: 57.49%; validation NLL 0.0046
+== 2026年 12月 09日 星期三 14:48:13 CST run wobl_asknet_tr2_s0
+[wifirffi_bl wobl_asknet_tr2_s0     10s] mean over the 4 other receivers: 59.55%; validation NLL 0.0117
+== 2026年 12月 09日 星期三 14:48:23 CST run wobl_ibrff_tr2_a0.01_s0
+[wifirffi_bl wobl_ibrff_tr2_a0.01_s0      7s] mean over the 4 other receivers: 61.04%; validation NLL 0.0007
+== 2026年 12月 09日 星期三 14:48:31 CST run wobl_fan_tr3_s0
+[wifirffi_bl wobl_fan_tr3_s0      6s] mean over the 4 other receivers: 68.95%; validation NLL 0.0004
+== 2026年 12月 09日 星期三 14:48:38 CST run wobl_wavemlp_tr3_s0
+[wifirffi_bl wobl_wavemlp_tr3_s0      9s] mean over the 4 other receivers: 53.30%; validation NLL 0.0210
+== 2026年 12月 09日 星期三 14:48:48 CST run wobl_asknet_tr3_s0
+[wifirffi_bl wobl_asknet_tr3_s0     17s] mean over the 4 other receivers: 75.39%; validation NLL 0.0022
+== 2026年 12月 09日 星期三 14:49:06 CST run wobl_ibrff_tr3_a0.01_s0
+[wifirffi_bl wobl_ibrff_tr3_a0.01_s0      3s] mean over the 4 other receivers: 78.73%; validation NLL 0.0001
+== 2026年 12月 09日 星期三 14:49:11 CST run wobl_fan_tr4_s0
+[wifirffi_bl wobl_fan_tr4_s0      7s] mean over the 4 other receivers: 87.82%; validation NLL 0.0073
+== 2026年 12月 09日 星期三 14:49:19 CST run wobl_wavemlp_tr4_s0
+[wifirffi_bl wobl_wavemlp_tr4_s0     22s] mean over the 4 other receivers: 78.49%; validation NLL 0.0110
+== 2026年 12月 09日 星期三 14:49:41 CST run wobl_asknet_tr4_s0
+[wifirffi_bl wobl_asknet_tr4_s0      5s] mean over the 4 other receivers: 79.70%; validation NLL 0.0326
+== 2026年 12月 09日 星期三 14:49:48 CST run wobl_ibrff_tr4_a0.01_s0
+[wifirffi_bl wobl_ibrff_tr4_a0.01_s0      3s] mean over the 4 other receivers: 87.44%; validation NLL 0.0094
+== 2026年 12月 09日 星期三 14:49:52 CST run wobl_fan_tr5_s0
+[wifirffi_bl wobl_fan_tr5_s0      3s] mean over the 4 other receivers: 48.72%; validation NLL 0.0498
+== 2026年 12月 09日 星期三 14:49:56 CST run wobl_wavemlp_tr5_s0
+[wifirffi_bl wobl_wavemlp_tr5_s0      7s] mean over the 4 other receivers: 52.27%; validation NLL 0.0402
+== 2026年 12月 09日 星期三 14:50:04 CST run wobl_asknet_tr5_s0
+[wifirffi_bl wobl_asknet_tr5_s0      4s] mean over the 4 other receivers: 52.23%; validation NLL 0.0331
+== 2026年 12月 09日 星期三 14:50:09 CST run wobl_ibrff_tr5_a0.01_s0
+[wifirffi_bl wobl_ibrff_tr5_a0.01_s0      4s] mean over the 4 other receivers: 49.99%; validation NLL 0.0394
+== 2026年 12月 09日 星期三 14:50:14 CST run wobl_fan_tr1_s1
+[wifirffi_bl wobl_fan_tr1_s1      7s] mean over the 4 other receivers: 62.84%; validation NLL 0.0061
+== 2026年 12月 09日 星期三 14:50:22 CST run wobl_wavemlp_tr1_s1
+[wifirffi_bl wobl_wavemlp_tr1_s1      7s] mean over the 4 other receivers: 50.52%; validation NLL 0.0205
+== 2026年 12月 09日 星期三 14:50:31 CST run wobl_asknet_tr1_s1
+[wifirffi_bl wobl_asknet_tr1_s1      8s] mean over the 4 other receivers: 53.89%; validation NLL 0.0321
+== 2026年 12月 09日 星期三 14:50:40 CST run wobl_ibrff_tr1_a0.01_s1
+[wifirffi_bl wobl_ibrff_tr1_a0.01_s1      3s] mean over the 4 other receivers: 62.95%; validation NLL 0.0020
+== 2026年 12月 09日 星期三 14:50:44 CST run wobl_fan_tr2_s1
+[wifirffi_bl wobl_fan_tr2_s1      6s] mean over the 4 other receivers: 53.50%; validation NLL 0.0000
+== 2026年 12月 09日 星期三 14:50:51 CST run wobl_wavemlp_tr2_s1
+[wifirffi_bl wobl_wavemlp_tr2_s1     11s] mean over the 4 other receivers: 50.02%; validation NLL 0.0060
+== 2026年 12月 09日 星期三 14:51:03 CST run wobl_asknet_tr2_s1
+[wifirffi_bl wobl_asknet_tr2_s1      5s] mean over the 4 other receivers: 55.00%; validation NLL 0.0028
+== 2026年 12月 09日 星期三 14:51:09 CST run wobl_ibrff_tr2_a0.01_s1
+[wifirffi_bl wobl_ibrff_tr2_a0.01_s1      3s] mean over the 4 other receivers: 58.28%; validation NLL 0.0001
+== 2026年 12月 09日 星期三 14:51:13 CST run wobl_fan_tr3_s1
+[wifirffi_bl wobl_fan_tr3_s1      6s] mean over the 4 other receivers: 74.02%; validation NLL 0.0012
+== 2026年 12月 09日 星期三 14:51:20 CST run wobl_wavemlp_tr3_s1
+[wifirffi_bl wobl_wavemlp_tr3_s1     15s] mean over the 4 other receivers: 53.35%; validation NLL 0.0317
+== 2026年 12月 09日 星期三 14:51:36 CST run wobl_asknet_tr3_s1
+[wifirffi_bl wobl_asknet_tr3_s1     17s] mean over the 4 other receivers: 70.87%; validation NLL 0.0068
+== 2026年 12月 09日 星期三 14:51:53 CST run wobl_ibrff_tr3_a0.01_s1
+[wifirffi_bl wobl_ibrff_tr3_a0.01_s1      4s] mean over the 4 other receivers: 74.42%; validation NLL 0.0006
+== 2026年 12月 09日 星期三 14:51:59 CST run wobl_fan_tr4_s1
+[wifirffi_bl wobl_fan_tr4_s1      5s] mean over the 4 other receivers: 87.80%; validation NLL 0.0043
+== 2026年 12月 09日 星期三 14:52:04 CST run wobl_wavemlp_tr4_s1
+[wifirffi_bl wobl_wavemlp_tr4_s1     18s] mean over the 4 other receivers: 79.25%; validation NLL 0.0054
+== 2026年 12月 09日 星期三 14:52:24 CST run wobl_asknet_tr4_s1
+[wifirffi_bl wobl_asknet_tr4_s1     11s] mean over the 4 other receivers: 83.22%; validation NLL 0.0107
+== 2026年 12月 09日 星期三 14:52:36 CST run wobl_ibrff_tr4_a0.01_s1
+[wifirffi_bl wobl_ibrff_tr4_a0.01_s1      3s] mean over the 4 other receivers: 88.02%; validation NLL 0.0008
+== 2026年 12月 09日 星期三 14:52:40 CST run wobl_fan_tr5_s1
+[wifirffi_bl wobl_fan_tr5_s1      5s] mean over the 4 other receivers: 51.65%; validation NLL 0.0263
+== 2026年 12月 09日 星期三 14:52:46 CST run wobl_wavemlp_tr5_s1
+[wifirffi_bl wobl_wavemlp_tr5_s1      9s] mean over the 4 other receivers: 49.60%; validation NLL 0.0470
+== 2026年 12月 09日 星期三 14:52:56 CST run wobl_asknet_tr5_s1
+[wifirffi_bl wobl_asknet_tr5_s1      8s] mean over the 4 other receivers: 52.72%; validation NLL 0.0083
+== 2026年 12月 09日 星期三 14:53:05 CST run wobl_ibrff_tr5_a0.01_s1
+[wifirffi_bl wobl_ibrff_tr5_a0.01_s1      3s] mean over the 4 other receivers: 47.28%; validation NLL 0.0247
+== 2026年 12月 09日 星期三 14:53:09 CST run wobl_fan_tr1_s2
+[wifirffi_bl wobl_fan_tr1_s2      9s] mean over the 4 other receivers: 69.15%; validation NLL 0.0082
+== 2026年 12月 09日 星期三 14:53:20 CST run wobl_wavemlp_tr1_s2
+[wifirffi_bl wobl_wavemlp_tr1_s2      7s] mean over the 4 other receivers: 50.30%; validation NLL 0.0201
+== 2026年 12月 09日 星期三 14:53:27 CST run wobl_asknet_tr1_s2
+[wifirffi_bl wobl_asknet_tr1_s2      5s] mean over the 4 other receivers: 59.07%; validation NLL 0.0381
+== 2026年 12月 09日 星期三 14:53:33 CST run wobl_ibrff_tr1_a0.01_s2
+[wifirffi_bl wobl_ibrff_tr1_a0.01_s2      4s] mean over the 4 other receivers: 68.19%; validation NLL 0.0067
+== 2026年 12月 09日 星期三 14:53:38 CST run wobl_fan_tr2_s2
+[wifirffi_bl wobl_fan_tr2_s2      4s] mean over the 4 other receivers: 52.96%; validation NLL 0.0122
+== 2026年 12月 09日 星期三 14:53:42 CST run wobl_wavemlp_tr2_s2
+[wifirffi_bl wobl_wavemlp_tr2_s2     10s] mean over the 4 other receivers: 54.58%; validation NLL 0.0074
+== 2026年 12月 09日 星期三 14:53:53 CST run wobl_asknet_tr2_s2
+[wifirffi_bl wobl_asknet_tr2_s2      5s] mean over the 4 other receivers: 57.43%; validation NLL 0.0095
+== 2026年 12月 09日 星期三 14:53:59 CST run wobl_ibrff_tr2_a0.01_s2
+[wifirffi_bl wobl_ibrff_tr2_a0.01_s2      3s] mean over the 4 other receivers: 53.63%; validation NLL 0.0131
+== 2026年 12月 09日 星期三 14:54:03 CST run wobl_fan_tr3_s2
+[wifirffi_bl wobl_fan_tr3_s2      5s] mean over the 4 other receivers: 73.39%; validation NLL 0.0208
+== 2026年 12月 09日 星期三 14:54:09 CST run wobl_wavemlp_tr3_s2
+[wifirffi_bl wobl_wavemlp_tr3_s2     10s] mean over the 4 other receivers: 63.93%; validation NLL 0.0050
+== 2026年 12月 09日 星期三 14:54:20 CST run wobl_asknet_tr3_s2
+[wifirffi_bl wobl_asknet_tr3_s2     14s] mean over the 4 other receivers: 70.80%; validation NLL 0.0151
+== 2026年 12月 09日 星期三 14:54:36 CST run wobl_ibrff_tr3_a0.01_s2
+[wifirffi_bl wobl_ibrff_tr3_a0.01_s2      3s] mean over the 4 other receivers: 74.64%; validation NLL 0.0220
+== 2026年 12月 09日 星期三 14:54:39 CST run wobl_fan_tr4_s2
+[wifirffi_bl wobl_fan_tr4_s2      4s] mean over the 4 other receivers: 88.85%; validation NLL 0.0170
+== 2026年 12月 09日 星期三 14:54:44 CST run wobl_wavemlp_tr4_s2
+[wifirffi_bl wobl_wavemlp_tr4_s2     11s] mean over the 4 other receivers: 79.49%; validation NLL 0.0128
+== 2026年 12月 09日 星期三 14:54:57 CST run wobl_asknet_tr4_s2
+[wifirffi_bl wobl_asknet_tr4_s2     14s] mean over the 4 other receivers: 84.80%; validation NLL 0.0067
+== 2026年 12月 09日 星期三 14:55:12 CST run wobl_ibrff_tr4_a0.01_s2
+[wifirffi_bl wobl_ibrff_tr4_a0.01_s2      3s] mean over the 4 other receivers: 89.67%; validation NLL 0.0174
+== 2026年 12月 09日 星期三 14:55:16 CST run wobl_fan_tr5_s2
+[wifirffi_bl wobl_fan_tr5_s2      7s] mean over the 4 other receivers: 55.36%; validation NLL 0.0095
+== 2026年 12月 09日 星期三 14:55:24 CST run wobl_wavemlp_tr5_s2
+[wifirffi_bl wobl_wavemlp_tr5_s2      9s] mean over the 4 other receivers: 51.48%; validation NLL 0.0667
+== 2026年 12月 09日 星期三 14:55:34 CST run wobl_asknet_tr5_s2
+[wifirffi_bl wobl_asknet_tr5_s2      5s] mean over the 4 other receivers: 54.30%; validation NLL 0.0242
+== 2026年 12月 09日 星期三 14:55:39 CST run wobl_ibrff_tr5_a0.01_s2
+[wifirffi_bl wobl_ibrff_tr5_a0.01_s2      3s] mean over the 4 other receivers: 52.74%; validation NLL 0.0122
+== 2026年 12月 09日 星期三 14:55:43 CST run wobl_fan_tr1_s3
+[wifirffi_bl wobl_fan_tr1_s3      6s] mean over the 4 other receivers: 61.72%; validation NLL 0.0006
+== 2026年 12月 09日 星期三 14:55:50 CST run wobl_wavemlp_tr1_s3
+[wifirffi_bl wobl_wavemlp_tr1_s3      9s] mean over the 4 other receivers: 61.24%; validation NLL 0.0009
+== 2026年 12月 09日 星期三 14:56:00 CST run wobl_asknet_tr1_s3
+[wifirffi_bl wobl_asknet_tr1_s3      5s] mean over the 4 other receivers: 55.42%; validation NLL 0.0125
+== 2026年 12月 09日 星期三 14:56:06 CST run wobl_ibrff_tr1_a0.01_s3
+[wifirffi_bl wobl_ibrff_tr1_a0.01_s3      3s] mean over the 4 other receivers: 66.98%; validation NLL 0.0011
+== 2026年 12月 09日 星期三 14:56:10 CST run wobl_fan_tr2_s3
+[wifirffi_bl wobl_fan_tr2_s3      5s] mean over the 4 other receivers: 54.04%; validation NLL 0.0062
+== 2026年 12月 09日 星期三 14:56:16 CST run wobl_wavemlp_tr2_s3
+[wifirffi_bl wobl_wavemlp_tr2_s3      8s] mean over the 4 other receivers: 52.20%; validation NLL 0.0344
+== 2026年 12月 09日 星期三 14:56:25 CST run wobl_asknet_tr2_s3
+[wifirffi_bl wobl_asknet_tr2_s3      5s] mean over the 4 other receivers: 59.23%; validation NLL 0.0199
+== 2026年 12月 09日 星期三 14:56:31 CST run wobl_ibrff_tr2_a0.01_s3
+[wifirffi_bl wobl_ibrff_tr2_a0.01_s3      3s] mean over the 4 other receivers: 54.98%; validation NLL 0.0048
+== 2026年 12月 09日 星期三 14:56:35 CST run wobl_fan_tr3_s3
+[wifirffi_bl wobl_fan_tr3_s3      5s] mean over the 4 other receivers: 72.07%; validation NLL 0.0053
+== 2026年 12月 09日 星期三 14:56:41 CST run wobl_wavemlp_tr3_s3
+[wifirffi_bl wobl_wavemlp_tr3_s3      9s] mean over the 4 other receivers: 65.71%; validation NLL 0.0122
+== 2026年 12月 09日 星期三 14:56:51 CST run wobl_asknet_tr3_s3
+[wifirffi_bl wobl_asknet_tr3_s3     12s] mean over the 4 other receivers: 66.75%; validation NLL 0.0247
+== 2026年 12月 09日 星期三 14:57:05 CST run wobl_ibrff_tr3_a0.01_s3
+[wifirffi_bl wobl_ibrff_tr3_a0.01_s3      3s] mean over the 4 other receivers: 79.67%; validation NLL 0.0054
+== 2026年 12月 09日 星期三 14:57:09 CST run wobl_fan_tr4_s3
+[wifirffi_bl wobl_fan_tr4_s3      5s] mean over the 4 other receivers: 87.37%; validation NLL 0.0004
+== 2026年 12月 09日 星期三 14:57:15 CST run wobl_wavemlp_tr4_s3
+[wifirffi_bl wobl_wavemlp_tr4_s3     11s] mean over the 4 other receivers: 81.27%; validation NLL 0.0045
+== 2026年 12月 09日 星期三 14:57:27 CST run wobl_asknet_tr4_s3
+[wifirffi_bl wobl_asknet_tr4_s3      6s] mean over the 4 other receivers: 78.29%; validation NLL 0.0216
+== 2026年 12月 09日 星期三 14:57:34 CST run wobl_ibrff_tr4_a0.01_s3
+[wifirffi_bl wobl_ibrff_tr4_a0.01_s3      4s] mean over the 4 other receivers: 85.42%; validation NLL 0.0005
+== 2026年 12月 09日 星期三 14:57:38 CST run wobl_fan_tr5_s3
+[wifirffi_bl wobl_fan_tr5_s3      5s] mean over the 4 other receivers: 49.38%; validation NLL 0.0187
+== 2026年 12月 09日 星期三 14:57:44 CST run wobl_wavemlp_tr5_s3
+[wifirffi_bl wobl_wavemlp_tr5_s3      6s] mean over the 4 other receivers: 50.93%; validation NLL 0.0576
+== 2026年 12月 09日 星期三 14:57:51 CST run wobl_asknet_tr5_s3
+[wifirffi_bl wobl_asknet_tr5_s3      5s] mean over the 4 other receivers: 51.63%; validation NLL 0.0165
+== 2026年 12月 09日 星期三 14:57:57 CST run wobl_ibrff_tr5_a0.01_s3
+[wifirffi_bl wobl_ibrff_tr5_a0.01_s3      4s] mean over the 4 other receivers: 54.42%; validation NLL 0.0093
+== 2026年 12月 09日 星期三 14:58:02 CST run wobl_fan_tr1_s4
+[wifirffi_bl wobl_fan_tr1_s4      6s] mean over the 4 other receivers: 59.00%; validation NLL 0.0237
+== 2026年 12月 09日 星期三 14:58:09 CST run wobl_wavemlp_tr1_s4
+[wifirffi_bl wobl_wavemlp_tr1_s4      8s] mean over the 4 other receivers: 57.75%; validation NLL 0.0147
+== 2026年 12月 09日 星期三 14:58:17 CST run wobl_asknet_tr1_s4
+[wifirffi_bl wobl_asknet_tr1_s4      6s] mean over the 4 other receivers: 57.00%; validation NLL 0.0416
+== 2026年 12月 09日 星期三 14:58:24 CST run wobl_ibrff_tr1_a0.01_s4
+[wifirffi_bl wobl_ibrff_tr1_a0.01_s4      3s] mean over the 4 other receivers: 61.67%; validation NLL 0.0197
+== 2026年 12月 09日 星期三 14:58:28 CST run wobl_fan_tr2_s4
+[wifirffi_bl wobl_fan_tr2_s4      6s] mean over the 4 other receivers: 60.19%; validation NLL 0.0030
+== 2026年 12月 09日 星期三 14:58:35 CST run wobl_wavemlp_tr2_s4
+[wifirffi_bl wobl_wavemlp_tr2_s4      6s] mean over the 4 other receivers: 49.48%; validation NLL 0.0158
+== 2026年 12月 09日 星期三 14:58:42 CST run wobl_asknet_tr2_s4
+[wifirffi_bl wobl_asknet_tr2_s4      4s] mean over the 4 other receivers: 54.66%; validation NLL 0.0142
+== 2026年 12月 09日 星期三 14:58:48 CST run wobl_ibrff_tr2_a0.01_s4
+[wifirffi_bl wobl_ibrff_tr2_a0.01_s4      5s] mean over the 4 other receivers: 61.31%; validation NLL 0.0023
+== 2026年 12月 09日 星期三 14:58:54 CST run wobl_fan_tr3_s4
+[wifirffi_bl wobl_fan_tr3_s4      5s] mean over the 4 other receivers: 72.71%; validation NLL 0.0047
+== 2026年 12月 09日 星期三 14:59:00 CST run wobl_wavemlp_tr3_s4
+[wifirffi_bl wobl_wavemlp_tr3_s4      9s] mean over the 4 other receivers: 59.84%; validation NLL 0.0233
+== 2026年 12月 09日 星期三 14:59:10 CST run wobl_asknet_tr3_s4
+[wifirffi_bl wobl_asknet_tr3_s4     12s] mean over the 4 other receivers: 68.79%; validation NLL 0.0079
+== 2026年 12月 09日 星期三 14:59:23 CST run wobl_ibrff_tr3_a0.01_s4
+[wifirffi_bl wobl_ibrff_tr3_a0.01_s4      4s] mean over the 4 other receivers: 76.59%; validation NLL 0.0058
+== 2026年 12月 09日 星期三 14:59:28 CST run wobl_fan_tr4_s4
+[wifirffi_bl wobl_fan_tr4_s4      7s] mean over the 4 other receivers: 86.38%; validation NLL 0.0235
+== 2026年 12月 09日 星期三 14:59:35 CST run wobl_wavemlp_tr4_s4
+[wifirffi_bl wobl_wavemlp_tr4_s4     12s] mean over the 4 other receivers: 76.09%; validation NLL 0.0330
+== 2026年 12月 09日 星期三 14:59:49 CST run wobl_asknet_tr4_s4
+[wifirffi_bl wobl_asknet_tr4_s4      7s] mean over the 4 other receivers: 81.29%; validation NLL 0.0649
+== 2026年 12月 09日 星期三 14:59:57 CST run wobl_ibrff_tr4_a0.01_s4
+[wifirffi_bl wobl_ibrff_tr4_a0.01_s4      3s] mean over the 4 other receivers: 86.20%; validation NLL 0.0178
+== 2026年 12月 09日 星期三 15:00:01 CST run wobl_fan_tr5_s4
+[wifirffi_bl wobl_fan_tr5_s4      6s] mean over the 4 other receivers: 51.54%; validation NLL 0.0015
+== 2026年 12月 09日 星期三 15:00:08 CST run wobl_wavemlp_tr5_s4
+[wifirffi_bl wobl_wavemlp_tr5_s4     10s] mean over the 4 other receivers: 53.12%; validation NLL 0.0029
+== 2026年 12月 09日 星期三 15:00:20 CST run wobl_asknet_tr5_s4
+[wifirffi_bl wobl_asknet_tr5_s4      4s] mean over the 4 other receivers: 50.60%; validation NLL 0.0157
+== 2026年 12月 09日 星期三 15:00:25 CST run wobl_ibrff_tr5_a0.01_s4
+[wifirffi_bl wobl_ibrff_tr5_a0.01_s4      3s] mean over the 4 other receivers: 53.03%; validation NLL 0.0019
+== 2026年 12月 09日 星期三 15:00:29 CST block O: baselines done
+== 2026年 12月 09日 星期三 15:00:29 CST EXP106_DONE

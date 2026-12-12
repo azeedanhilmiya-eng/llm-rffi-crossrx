@@ -1,0 +1,9 @@
+WiSig ManyRx CR {'n_pairs': 619, 'D': 1.46, 'Cw': 6.773, 'Cs': 4.859, 'Cs90': 3.543, 'S': 0.816, 'common': 1.154, 'residual': 0.971, 'q_D_gt_Cs': 0.036, 'q_D_gt_halfS': 0.774, 'sessions_per_device': 47.5}
+WiSig ManyRx CRD {'n_pairs': 621, 'D': 1.495, 'Cw': 6.773, 'Cs': 4.859, 'Cs90': 3.543, 'S': 0.816, 'common': 1.157, 'residual': 0.872, 'q_D_gt_Cs': 0.032, 'q_D_gt_halfS': 0.784, 'sessions_per_device': 47.5}
+WiSig ManySig CR {'n_pairs': 144, 'D': 1.41, 'Cw': 2.938, 'Cs': 3.605, 'Cs90': 2.866, 'S': 1.619, 'common': 1.36, 'residual': 0.68, 'q_D_gt_Cs': 0.083, 'q_D_gt_halfS': 0.611, 'sessions_per_device': 18.0}
+WiSig ManySig CRD {'n_pairs': 144, 'D': 1.45, 'Cw': 2.938, 'Cs': 3.605, 'Cs90': 2.866, 'S': 1.619, 'common': 1.521, 'residual': 0.622, 'q_D_gt_Cs': 0.083, 'q_D_gt_halfS': 0.618, 'sessions_per_device': 18.0}
+WiFi_RFFI wired 20240517 {'n_pairs': 200, 'D': 5.06, 'Cw': 1.192, 'Cs': 0.0, 'Cs90': 0.0, 'S': 5.235, 'common': 4.601, 'residual': 2.556, 'q_D_gt_Cs': 1.0, 'q_D_gt_halfS': 0.695, 'sessions_per_device': 1.0}
+WiFi_RFFI corridor 20251109 (T2) {'n_pairs': 160, 'D': 5.259, 'Cw': 4.098, 'Cs': 0.0, 'Cs90': 0.0, 'S': 6.076, 'common': 4.042, 'residual': 3.902, 'q_D_gt_Cs': 1.0, 'q_D_gt_halfS': 0.7, 'sessions_per_device': 1.0}
+WiFi_RFFI office 20240609 (T1) {'n_pairs': 200, 'D': 5.936, 'Cw': 2.409, 'Cs': 0.0, 'Cs90': 0.0, 'S': 3.621, 'common': 2.649, 'residual': 5.014, 'q_D_gt_Cs': 1.0, 'q_D_gt_halfS': 0.745, 'sessions_per_device': 1.0}
+WiFi_RFFI corridor -> office, all receivers (T3 + T3b) {'n_pairs': 200, 'D': 5.924, 'Cw': 4.098, 'Cs': 0.0, 'Cs90': 0.0, 'S': 6.076, 'common': 3.743, 'residual': 4.634, 'q_D_gt_Cs': 1.0, 'q_D_gt_halfS': 0.68, 'sessions_per_device': 1.0}
+DIAG106B_DONE
